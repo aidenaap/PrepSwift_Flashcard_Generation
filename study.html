@@ -7,92 +7,135 @@
 <style>
   :root {
     --ink: #1e2430;
+    --muted: #5c6270;
     --bg: #f2f2f2;
     --card: #ffffff;
     --accent: #2f6f5e;
     --wrong: #b3432b;
     --border: #dcdcdc;
+    --card-h: 340px;
   }
   * { box-sizing: border-box; }
   body {
     margin: 0; min-height: 100vh;
     background: var(--bg); color: var(--ink);
     font: 16px/1.5 Georgia, "Times New Roman", serif;
-    display: flex; flex-direction: column; align-items: center;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 24px 16px;
   }
-  header {
-    width: 100%; max-width: 640px; padding: 24px 16px 8px;
-    display: flex; justify-content: space-between; align-items: baseline;
+
+  /* Everything is centered in one column */
+  main { width: min(92vw, 560px); display: flex; flex-direction: column; align-items: center; text-align: center; }
+
+  h1 { font-size: 1.1rem; margin: 0 0 4px; font-weight: normal; letter-spacing: .02em; }
+  #set-name { font-weight: bold; }
+
+  /* Status bar: set / queued / retired + key hints, all above the card */
+  #statusbar {
+    font-family: ui-monospace, Menlo, Consolas, monospace;
+    font-size: .78rem; color: var(--muted);
+    display: none; flex-direction: column; gap: 4px; margin-bottom: 14px;
   }
-  h1 { font-size: 1.1rem; margin: 0; }
-  .stats { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.8rem; color: #5c6270; text-align: right; white-space: pre-line; }
+  #statusbar .keys { color: #8a8f9a; }
 
-  #loader { margin: 40px 16px; text-align: center; }
-  #loader input { margin-top: 12px; }
+  #loader { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  #loader p { margin: 0; }
+  .fineprint { font-size: .85rem; color: var(--muted); }
 
-  /* Plain white card */
+  /* Fixed-size card: height never changes between front and back */
   #card {
-    width: min(92vw, 560px); min-height: 300px; margin: 16px;
+    width: 100%; height: var(--card-h);
     background: var(--card);
     border: 1px solid var(--border); border-radius: 8px;
     box-shadow: 0 2px 8px rgba(30,36,48,.06);
-    padding: 28px 32px; cursor: pointer;
-    display: none; flex-direction: column; justify-content: center; text-align: center;
+    padding: 24px 32px; cursor: pointer;
+    display: none; flex-direction: column; align-items: center;
   }
-  #front { font-size: 2rem; font-weight: bold; }
-  #back  { font-size: 1.05rem; margin-top: 14px; display: none; text-align: left; }
-  #back .syns { margin-top: 8px; color: #5c6270; }
-  #hint  { font-size: 0.75rem; color: #8a8f9a; margin-top: 18px; font-family: ui-monospace, monospace; }
+  /* Word sits in a fixed-height band at the top, so it never moves on flip */
+  #front {
+    height: 96px; flex: 0 0 auto;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 2rem; font-weight: bold;
+  }
+  /* Answer fills the remaining space and scrolls if long — card stays put */
+  #back {
+    flex: 1 1 auto; width: 100%; overflow-y: auto;
+    text-align: left; font-size: 1.05rem;
+    visibility: hidden;                      /* hidden, not removed: no reflow */
+    border-top: 1px solid var(--border); padding-top: 14px;
+  }
+  #back .syns { margin-top: 8px; color: var(--muted); }
+  #back .notes { margin-top: 10px; font-size: .9rem; color: #8a8f9a; }
 
-  #controls { display: none; gap: 12px; margin-bottom: 24px; }
+  #controls { display: none; gap: 12px; margin-top: 16px; }
   button {
     font: inherit; padding: 10px 22px; border-radius: 6px; cursor: pointer;
-    border: 1px solid var(--border); background: var(--card);
+    border: 1px solid var(--border); background: var(--card); color: inherit;
   }
   button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
   #btn-right { background: var(--accent); border-color: var(--accent); color: #fff; }
   #btn-wrong { color: var(--wrong); border-color: var(--wrong); }
-  #done { display: none; margin: 40px; text-align: center; }
+
+  /* End screen keeps the same footprint as the card */
+  #done {
+    display: none; width: 100%; height: var(--card-h);
+    flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+  }
+
+  /* Swap sets at any time */
+  #swap { margin-top: 18px; display: none; }
+  #swap button { font-size: .85rem; padding: 6px 14px; color: var(--muted); }
+  #file { display: none; }
+  #file-visible { display: block; }
 </style>
 </head>
 <body>
-<header>
-  <h1 id="set-title">Vocab Flashcards</h1>
-  <div class="stats" id="stats"></div>
-</header>
+<main>
+  <h1>Vocab Flashcards<span id="set-name"></span></h1>
 
-<div id="loader">
-  <p>Load a study set (<strong>sets/*.json</strong>) or <strong>master.json</strong>.</p>
-  <p style="font-size:.85rem;color:#5c6270">Scores are saved separately for each file you load.</p>
-  <input type="file" id="file" accept=".json" />
-</div>
+  <div id="statusbar">
+    <div id="stats"></div>
+    <div class="keys">space = flip &middot; 1 = missed &middot; 2 = got it</div>
+  </div>
 
-<div id="card" tabindex="0" aria-label="Flashcard, press space to flip">
-  <div id="front"></div>
-  <div id="back"></div>
-  <div id="hint">space = flip &middot; 1 = missed &middot; 2 = got it</div>
-</div>
+  <div id="loader">
+    <p>Load a study set (<strong>sets/*.json</strong>) or <strong>sets/master.json</strong>.</p>
+    <p class="fineprint">Scores are saved separately for each file you load.</p>
+    <input type="file" id="file-visible" accept=".json" />
+  </div>
 
-<div id="controls">
-  <button id="btn-wrong">Missed it (1)</button>
-  <button id="btn-right">Got it (2)</button>
-</div>
+  <div id="card" tabindex="0" aria-label="Flashcard, press space to flip">
+    <div id="front"></div>
+    <div id="back"></div>
+  </div>
 
-<div id="done">
-  <p><strong>Session complete.</strong></p>
-  <button id="btn-restart">Study this set again</button>
-</div>
+  <div id="controls">
+    <button id="btn-wrong">Missed it (1)</button>
+    <button id="btn-right">Got it (2)</button>
+  </div>
+
+  <div id="done">
+    <p><strong>Session complete.</strong></p>
+    <button id="btn-restart">Study this set again</button>
+  </div>
+
+  <div id="swap">
+    <button id="btn-swap">Load a different set</button>
+    <input type="file" id="file" accept=".json" />
+  </div>
+</main>
 
 <script>
-// ------- per-set persistent scores -------
-// Each loaded file (group-4a.json, master.json, ...) gets its own score
-// bucket in localStorage under "vocab-scores:<setName>".
+// ---- state ----
+// box 0 = missed/unseen, 1 = correct once, 2 = retired (correct twice)
 let cards = [], queue = [], current = null, flipped = false;
 let setName = "", scores = {};
 
 const $ = (id) => document.getElementById(id);
 const scoreKey = () => "vocab-scores:" + setName;
 
+// ---- per-set persistent scores ----
 function loadScores() {
   try { scores = JSON.parse(localStorage.getItem(scoreKey())) || {}; }
   catch { scores = {}; }
@@ -107,17 +150,28 @@ function record(front, correct) {
   saveScores();
 }
 
-$("file").addEventListener("change", async (e) => {
-  const file = e.target.files[0];
+// ---- loading a set (works from either file input) ----
+async function loadSet(file) {
   if (!file) return;
-  setName = file.name.replace(/\.json$/i, "");
-  cards = JSON.parse(await file.text()).map((c) => ({ ...c, box: 0 }));
-  loadScores();
-  $("set-title").textContent = "Set: " + setName;
-  $("loader").style.display = "none";
-  startSession();
-});
+  let data;
+  try { data = JSON.parse(await file.text()); }
+  catch { alert("That file isn't valid JSON."); return; }
+  if (!Array.isArray(data) || !data.length) { alert("That file has no cards."); return; }
 
+  setName = file.name.replace(/\.json$/i, "");
+  cards = data.map((c) => ({ ...c, box: 0 }));
+  loadScores();
+  $("set-name").textContent = " — " + setName;
+  $("loader").style.display = "none";
+  $("statusbar").style.display = "flex";
+  $("swap").style.display = "block";
+  startSession();
+}
+$("file-visible").addEventListener("change", (e) => loadSet(e.target.files[0]));
+$("file").addEventListener("change", (e) => { loadSet(e.target.files[0]); e.target.value = ""; });
+$("btn-swap").addEventListener("click", () => $("file").click());
+
+// ---- session ----
 function startSession() {
   cards.forEach((c) => (c.box = 0));
   queue = shuffle([...cards]);
@@ -128,10 +182,10 @@ function startSession() {
 }
 
 function next() {
-  updateStats();
   if (!queue.length) {
-    const missed = cards.filter((c) => c.box === 0);
-    if (missed.length) queue = shuffle(missed);   // second pass over misses
+    // Requeue anything not yet retired: misses AND cards answered right only once
+    const pending = cards.filter((c) => c.box < 2);
+    if (pending.length) queue = shuffle(pending);
     else return endSession();
   }
   current = queue.shift();
@@ -141,14 +195,18 @@ function next() {
     escapeHtml(current.back || "(no definition — edit the JSON)") +
     (current.synonyms && current.synonyms.length
       ? '<div class="syns">Synonyms: ' + escapeHtml(current.synonyms.join(", ")) + "</div>"
-      : "");
-  $("back").style.display = "none";
+      : "") +
+    (current.notes ? '<div class="notes">' + escapeHtml(current.notes) + "</div>" : "");
+  $("back").style.visibility = "hidden";
+  $("back").scrollTop = 0;
+  updateStats();
   $("card").focus();
 }
 
 function flip() {
+  if (!current) return;
   flipped = !flipped;
-  $("back").style.display = flipped ? "block" : "none";
+  $("back").style.visibility = flipped ? "visible" : "hidden";
 }
 
 function grade(correct) {
@@ -163,7 +221,7 @@ function endSession() {
   current = null;
   $("card").style.display = "none";
   $("controls").style.display = "none";
-  $("done").style.display = "block";
+  $("done").style.display = "flex";
   updateStats();
 }
 
@@ -173,8 +231,8 @@ function updateStats() {
   for (const f in scores) { right += scores[f].right; wrong += scores[f].wrong; }
   const acc = right + wrong ? Math.round((100 * right) / (right + wrong)) : 0;
   $("stats").textContent =
-    retired + "/" + cards.length + " retired · " + queue.length + " queued\n" +
-    "lifetime: " + right + "✓ " + wrong + "✗ (" + acc + "%)";
+    retired + "/" + cards.length + " retired · " + queue.length + " queued · " +
+    "lifetime " + right + "\u2713 " + wrong + "\u2717 (" + acc + "%)";
 }
 
 function shuffle(a) {
@@ -185,7 +243,7 @@ function shuffle(a) {
   return a;
 }
 function escapeHtml(s) {
-  return s.replace(/[&<>"']/g, (c) =>
+  return String(s).replace(/[&<>"']/g, (c) =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
 
