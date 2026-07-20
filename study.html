@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vocab Flashcards</title>
+<style>
+  :root {
+    --ink: #1e2430;
+    --bg: #f2f2f2;
+    --card: #ffffff;
+    --accent: #2f6f5e;
+    --wrong: #b3432b;
+    --border: #dcdcdc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    background: var(--bg); color: var(--ink);
+    font: 16px/1.5 Georgia, "Times New Roman", serif;
+    display: flex; flex-direction: column; align-items: center;
+  }
+  header {
+    width: 100%; max-width: 640px; padding: 24px 16px 8px;
+    display: flex; justify-content: space-between; align-items: baseline;
+  }
+  h1 { font-size: 1.1rem; margin: 0; }
+  .stats { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.8rem; color: #5c6270; text-align: right; white-space: pre-line; }
+
+  #loader { margin: 40px 16px; text-align: center; }
+  #loader input { margin-top: 12px; }
+
+  /* Plain white card */
+  #card {
+    width: min(92vw, 560px); min-height: 300px; margin: 16px;
+    background: var(--card);
+    border: 1px solid var(--border); border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(30,36,48,.06);
+    padding: 28px 32px; cursor: pointer;
+    display: none; flex-direction: column; justify-content: center; text-align: center;
+  }
+  #front { font-size: 2rem; font-weight: bold; }
+  #back  { font-size: 1.05rem; margin-top: 14px; display: none; text-align: left; }
+  #back .syns { margin-top: 8px; color: #5c6270; }
+  #hint  { font-size: 0.75rem; color: #8a8f9a; margin-top: 18px; font-family: ui-monospace, monospace; }
+
+  #controls { display: none; gap: 12px; margin-bottom: 24px; }
+  button {
+    font: inherit; padding: 10px 22px; border-radius: 6px; cursor: pointer;
+    border: 1px solid var(--border); background: var(--card);
+  }
+  button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  #btn-right { background: var(--accent); border-color: var(--accent); color: #fff; }
+  #btn-wrong { color: var(--wrong); border-color: var(--wrong); }
+  #done { display: none; margin: 40px; text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="set-title">Vocab Flashcards</h1>
+  <div class="stats" id="stats"></div>
+</header>
+
+<div id="loader">
+  <p>Load a study set (<strong>sets/*.json</strong>) or <strong>master.json</strong>.</p>
+  <p style="font-size:.85rem;color:#5c6270">Scores are saved separately for each file you load.</p>
+  <input type="file" id="file" accept=".json" />
+</div>
+
+<div id="card" tabindex="0" aria-label="Flashcard, press space to flip">
+  <div id="front"></div>
+  <div id="back"></div>
+  <div id="hint">space = flip &middot; 1 = missed &middot; 2 = got it</div>
+</div>
+
+<div id="controls">
+  <button id="btn-wrong">Missed it (1)</button>
+  <button id="btn-right">Got it (2)</button>
+</div>
+
+<div id="done">
+  <p><strong>Session complete.</strong></p>
+  <button id="btn-restart">Study this set again</button>
+</div>
+
+<script>
+// ------- per-set persistent scores -------
+// Each loaded file (group-4a.json, master.json, ...) gets its own score
+// bucket in localStorage under "vocab-scores:<setName>".
+let cards = [], queue = [], current = null, flipped = false;
+let setName = "", scores = {};
+
+const $ = (id) => document.getElementById(id);
+const scoreKey = () => "vocab-scores:" + setName;
+
+function loadScores() {
+  try { scores = JSON.parse(localStorage.getItem(scoreKey())) || {}; }
+  catch { scores = {}; }
+}
+function saveScores() {
+  try { localStorage.setItem(scoreKey(), JSON.stringify(scores)); }
+  catch (e) { console.warn("Could not save scores:", e); }
+}
+function record(front, correct) {
+  const s = scores[front] || (scores[front] = { right: 0, wrong: 0 });
+  correct ? s.right++ : s.wrong++;
+  saveScores();
+}
+
+$("file").addEventListener("change", async (e) => {
+  const file = e.target.files[0];
+  if (!file) return;
+  setName = file.name.replace(/\.json$/i, "");
+  cards = JSON.parse(await file.text()).map((c) => ({ ...c, box: 0 }));
+  loadScores();
+  $("set-title").textContent = "Set: " + setName;
+  $("loader").style.display = "none";
+  startSession();
+});
+
+function startSession() {
+  cards.forEach((c) => (c.box = 0));
+  queue = shuffle([...cards]);
+  $("done").style.display = "none";
+  $("card").style.display = "flex";
+  $("controls").style.display = "flex";
+  next();
+}
+
+function next() {
+  updateStats();
+  if (!queue.length) {
+    const missed = cards.filter((c) => c.box === 0);
+    if (missed.length) queue = shuffle(missed);   // second pass over misses
+    else return endSession();
+  }
+  current = queue.shift();
+  flipped = false;
+  $("front").textContent = current.front;
+  $("back").innerHTML =
+    escapeHtml(current.back || "(no definition — edit the JSON)") +
+    (current.synonyms && current.synonyms.length
+      ? '<div class="syns">Synonyms: ' + escapeHtml(current.synonyms.join(", ")) + "</div>"
+      : "");
+  $("back").style.display = "none";
+  $("card").focus();
+}
+
+function flip() {
+  flipped = !flipped;
+  $("back").style.display = flipped ? "block" : "none";
+}
+
+function grade(correct) {
+  if (!current) return;
+  if (!flipped) flip();
+  record(current.front, correct);
+  current.box = correct ? Math.min(current.box + 1, 2) : 0;
+  setTimeout(next, correct ? 150 : 600);
+}
+
+function endSession() {
+  current = null;
+  $("card").style.display = "none";
+  $("controls").style.display = "none";
+  $("done").style.display = "block";
+  updateStats();
+}
+
+function updateStats() {
+  const retired = cards.filter((c) => c.box === 2).length;
+  let right = 0, wrong = 0;
+  for (const f in scores) { right += scores[f].right; wrong += scores[f].wrong; }
+  const acc = right + wrong ? Math.round((100 * right) / (right + wrong)) : 0;
+  $("stats").textContent =
+    retired + "/" + cards.length + " retired · " + queue.length + " queued\n" +
+    "lifetime: " + right + "✓ " + wrong + "✗ (" + acc + "%)";
+}
+
+function shuffle(a) {
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+function escapeHtml(s) {
+  return s.replace(/[&<>"']/g, (c) =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+$("card").addEventListener("click", flip);
+$("btn-right").addEventListener("click", () => grade(true));
+$("btn-wrong").addEventListener("click", () => grade(false));
+$("btn-restart").addEventListener("click", startSession);
+
+document.addEventListener("keydown", (e) => {
+  if (!current) return;
+  if (e.code === "Space") { e.preventDefault(); flip(); }
+  if (e.key === "1") grade(false);
+  if (e.key === "2") grade(true);
+});
+</script>
+</body>
+</html>
