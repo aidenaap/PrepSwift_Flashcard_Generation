@@ -26,6 +26,11 @@ WORDLIST_FILE = "words.txt"
 WORDLIST_URL = "https://raw.githubusercontent.com/dwyl/english-words/master/words_alpha.txt"
 MASTER_FILE = os.path.join("sets", "master.json")
 
+FLAT_DEF = re.compile(
+    r"\b([a-zA-Z][a-zA-Z\-']{2,})\s+(?:means|refers to|has two mee?[ta]ings)\b", re.I)
+SKIP = {"which", "something", "someone", "somebody", "that", "this", "one",
+        "what", "word", "also", "they", "you", "there", "it"}
+
 
 # ---------- word cleanup ----------
 
@@ -72,6 +77,47 @@ def clean_word(word, corrections, wordlist):
     corrections[key] = result          # remembered for every future set
     return result
 
+# ----- fallback parser -----
+def _stream(cues):
+    stream, offsets = "", []
+    for cue in cues:
+        offsets.append((len(stream), cue["index"], cue.get("time")))
+        stream += cue["text"].strip() + " "
+
+    def cue_at(pos):
+        for start, idx, time in reversed(offsets):
+            if pos >= start:
+                return idx, time
+        return offsets[0][1], offsets[0][2]
+    return stream, cue_at
+
+
+def build_cards_flat(cues, set_name):
+    """For transcripts shaped '<word> means <definition>' with no intro phrases."""
+    stream, cue_at = _stream(cues)
+    hits = []
+    for m in FLAT_DEF.finditer(stream):
+        word = m.group(1)
+        if word.lower() in SKIP:                      # "aloof which means" -> aloof
+            p = re.search(r"([a-zA-Z\-']+)\s*$", stream[:m.start(1)])
+            if not p or p.group(1).lower() in SKIP:
+                continue
+            word, start = p.group(1), p.start(1)
+        else:
+            start = m.start(1)
+        hits.append((start, word, m.end()))
+
+    cards = []
+    for i, (start, word, def_start) in enumerate(hits):
+        end = hits[i + 1][0] if i + 1 < len(hits) else len(stream)
+        body = re.sub(r"\s+", " ", stream[def_start:end])
+        body = re.sub(r"\byou know,?\s*", "", body, flags=re.I).strip(" .,")
+        first, _, rest = body.partition(". ")
+        idx, time = cue_at(start)
+        cards.append({"front": word.strip(",.").capitalize(), "back": first.strip(" .,"),
+                      "synonyms": [], "notes": rest.strip(" .,"), "set": set_name,
+                      "time": time, "source_cue": idx})
+    return cards
 
 # ---------- parsing ----------
 
@@ -123,6 +169,50 @@ def clean_cards(cards, corrections, wordlist):
         ]
     return cards
 
+def _in_order_mask(keys):
+    """Longest non-decreasing subsequence -> True for cards that fit the sequence."""
+    n = len(keys)
+    if not n:
+        return []
+    best, prev = [1] * n, [-1] * n
+    for i in range(n):
+        for j in range(i):
+            if keys[j] <= keys[i] and best[j] + 1 > best[i]:
+                best[i], prev[i] = best[j] + 1, j
+    i = max(range(n), key=lambda k: best[k])
+    mask = [False] * n
+    while i != -1:
+        mask[i], i = True, prev[i]
+    return mask
+
+def check_order(cards, corrections, wordlist):
+    """Flag cards that break alphabetical order; offer to fix, keep, or drop."""
+    keys = [c["front"].lower() for c in cards]
+    mask = _in_order_mask(keys)
+    bad = [i for i, ok in enumerate(mask) if not ok]
+    if not bad:
+        return cards
+
+    drop = set()
+    for i in bad:
+        before = next((cards[j]["front"] for j in range(i - 1, -1, -1) if mask[j]), "-")
+        after = next((cards[j]["front"] for j in range(i + 1, len(cards)) if mask[j]), "-")
+        print(f'\nOut of alphabetical order: "{cards[i]["front"]}"  (between {before} and {after})')
+        if wordlist:
+            near = [w for w in difflib.get_close_matches(keys[i], wordlist, n=8, cutoff=0.5)
+                    if before.lower() <= w <= after.lower() or "-" in (before, after)]
+            if near:
+                print("  Suggestions in range:", ", ".join(near[:5]))
+        if not sys.stdin.isatty():
+            continue
+        fix = input("  Correct spelling (Enter=keep, d=drop card): ").strip()
+        if fix.lower() == "d":
+            drop.add(i)
+        elif fix:
+            corrections[keys[i]] = fix.capitalize()
+            cards[i]["front"] = fix.capitalize()
+    return [c for i, c in enumerate(cards) if i not in drop]
+
 
 # ---------- master list ----------
 
@@ -162,7 +252,11 @@ def main():
     wordlist = load_wordlist()
 
     cards = build_cards(cues, set_name)
+    if len(cards) < 3:
+        print("Few intro-phrase matches; using flat '<word> means ...' parser.")
+        cards = build_cards_flat(cues, set_name)
     cards = clean_cards(cards, corrections, wordlist)
+    cards = check_order(cards, corrections, wordlist)
     save_corrections(corrections)
 
     set_path = os.path.join("sets", f"{set_name}.json")

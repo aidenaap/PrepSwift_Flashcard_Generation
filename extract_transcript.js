@@ -13,10 +13,12 @@
 
   // Find the real scrollable ancestor (previous guess often matched nothing)
   let scroller = list;
-  while (scroller && scroller.scrollHeight <= scroller.clientHeight + 5) {
+  while (scroller && scroller !== document.body) {
+    const oy = getComputedStyle(scroller).overflowY;
+    if (/(auto|scroll)/.test(oy) && scroller.scrollHeight > scroller.clientHeight + 5) break;
     scroller = scroller.parentElement;
   }
-  if (!scroller) scroller = document.scrollingElement;
+  if (!scroller || scroller === document.body) scroller = document.scrollingElement;
   console.log("Scrolling:", scroller);
 
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -37,13 +39,25 @@
 
   // Virtualized list: items unmount when off-screen, so collect WHILE scrolling
   scroller.scrollTop = 0;
+  await sleep(400);
   collect();
-  let lastTop = -1;
-  while (scroller.scrollTop !== lastTop) {
-    lastTop = scroller.scrollTop;
-    scroller.scrollTop += scroller.clientHeight * 0.8;
-    await sleep(200);
+
+  let stagnant = 0;
+  while (stagnant < 5) {
+    const before = collected.size, top = scroller.scrollTop;
+    scroller.scrollBy(0, scroller.clientHeight * 0.5);   // 50% overlap, not 80%
+    await sleep(400);
     collect();
+
+    if (collected.size > before || scroller.scrollTop !== top) {
+      stagnant = 0;
+    } else {
+      stagnant++;
+      const last = list.querySelector("li[id^='transcript-cue-']:last-child");
+      if (last) last.scrollIntoView({ block: "end" });   // nudge past a capped scrollTop
+      await sleep(400);
+      collect();
+    }
   }
 
   const data = [...collected.values()].sort((a, b) => a.index - b.index);
