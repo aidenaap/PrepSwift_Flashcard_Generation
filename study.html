@@ -63,6 +63,7 @@
     text-align: left; font-size: 1.05rem;
     visibility: hidden;                      /* hidden, not removed: no reflow */
     border-top: 1px solid var(--border); padding-top: 14px;
+    display: block;
   }
   #back .syns { margin-top: 8px; color: var(--muted); }
   #back .notes { margin-top: 10px; font-size: .9rem; color: #8a8f9a; }
@@ -303,7 +304,7 @@ function next() {
   renderBack();
   try { fillEditor(); } catch (e) { console.warn("Editor unavailable:", e); }
   show("editor", false);
-  $("back").style.display = "none";
+  $("back").style.visibility = "hidden";
   $("card")?.focus();
 }
 
@@ -378,7 +379,7 @@ function flip() {
   const el = $("back");
   if (!el || !current) return;
   flipped = !flipped;
-  el.style.display = flipped ? "block" : "none";
+  el.style.visibility = flipped ? "visible" : "hidden";
 }
 
 function grade(correct) {
