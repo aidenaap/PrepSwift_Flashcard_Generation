@@ -88,6 +88,17 @@
   #swap button { font-size: .85rem; padding: 6px 14px; color: var(--muted); }
   #file { display: none; }
   #file-visible { display: block; }
+
+  #editor { display:none; width:min(92vw,560px); margin:0 16px 24px; text-align:left; }
+  #editor label { display:block; font-size:.78rem; color:#5c6270; margin:10px 0 4px; }
+  #editor input, #editor textarea {
+    width:100%; font:inherit; padding:8px;
+    border:1px solid var(--border); border-radius:6px; background:var(--card);
+  }
+  #editor textarea { resize:vertical; min-height:60px; }
+  #edit-actions { margin-top:12px; display:flex; align-items:center; gap:10px; }
+  #save-status { font-size:.75rem; color:var(--accent); }
+  #set-picker { margin-top:10px; font:inherit; padding:6px; }
 </style>
 </head>
 <body>
@@ -100,8 +111,12 @@
   </div>
 
   <div id="loader">
-    <p>Load a study set (<strong>sets/*.json</strong>) or <strong>sets/master.json</strong>.</p>
-    <p class="fineprint">Scores are saved separately for each file you load.</p>
+    <p>Open your <strong>sets/</strong> folder to study <em>and</em> save edits.</p>
+    <button id="btn-folder">Open sets folder…</button>
+    <select id="set-picker" style="display:none"></select>
+    <p style="font-size:.85rem;color:#5c6270">
+      Or load a single file (edits must be downloaded manually).
+    </p>
     <input type="file" id="file-visible" accept=".json" />
   </div>
 
@@ -113,27 +128,43 @@
   <div id="controls">
     <button id="btn-wrong">Missed it (1)</button>
     <button id="btn-right">Got it (2)</button>
+    <button id="btn-edit">Edit (e)</button>
   </div>
 
-  <div id="done">
-    <p><strong>Session complete.</strong></p>
-    <button id="btn-restart">Study this set again</button>
+  <div id="editor">
+    <label for="edit-back">Definition</label>
+    <textarea id="edit-back"></textarea>
+    <label for="edit-syns">Synonyms (comma-separated)</label>
+    <input id="edit-syns" />
+    <label for="edit-notes">Notes</label>
+    <textarea id="edit-notes"></textarea>
+    <div id="edit-actions">
+      <button id="btn-save">Save changes</button>
+      <button id="btn-download" style="display:none">Download set</button>
+      <span id="save-status"></span>
+    </div>
   </div>
 
-  <div id="swap">
-    <button id="btn-swap">Load a different set</button>
-    <input type="file" id="file" accept=".json" />
-  </div>
+    <div id="done">
+      <p><strong>Session complete.</strong></p>
+      <button id="btn-restart">Study this set again</button>
+    </div>
+
+    <div id="swap">
+      <button id="btn-swap">Load a different set</button>
+      <input type="file" id="file" accept=".json" />
+    </div>
 </main>
 
 <script>
 // ---- state ----
 // box 0 = missed/unseen, 1 = correct once, 2 = retired (correct twice)
 let cards = [], queue = [], current = null, flipped = false;
-let setName = "", scores = {};
+let setName = "", scores = {}, dirHandle = null;
 
 const $ = (id) => document.getElementById(id);
 const scoreKey = () => "vocab-scores:" + setName;
+const strip = (arr) => arr.map(({ box, ...c }) => c);
 
 // ---- per-set persistent scores ----
 function loadScores() {
@@ -150,26 +181,104 @@ function record(front, correct) {
   saveScores();
 }
 
-// ---- loading a set (works from either file input) ----
+// ---- folder access (Chrome/Edge) ----
+async function readJSON(name) {
+  const fh = await dirHandle.getFileHandle(name);
+  return JSON.parse(await (await fh.getFile()).text());
+}
+async function writeJSON(name, data) {
+  const fh = await dirHandle.getFileHandle(name, { create: true });
+  const w = await fh.createWritable();
+  await w.write(JSON.stringify(data, null, 2));
+  await w.close();
+}
+
+async function pickFolder() {
+  if (!window.isSecureContext || !window.showDirectoryPicker) {
+    alert("Direct saving needs a local server.\n\n" +
+          "Run:  python -m http.server 8000\n" +
+          "Then open:  http://localhost:8000/study.html\n\n" +
+          "For now, load a single file — edits download instead.");
+    return;
+  }
+  try { dirHandle = await window.showDirectoryPicker({ mode: "readwrite" }); }
+  catch { return; }
+
+  const picker = $("set-picker");
+  picker.innerHTML = '<option value="">— choose a set —</option>';
+  for await (const [name, h] of dirHandle.entries())
+    if (h.kind === "file" && name.endsWith(".json")) picker.add(new Option(name, name));
+  picker.style.display = "inline-block";
+}
+
+// ---- loading a set (file input OR folder handle) ----
+function applyCards(data, name) {
+  if (!Array.isArray(data) || !data.length) { alert("That file has no cards."); return false; }
+  setName = name.replace(/\.json$/i, "");
+  cards = data.map((c) => ({ ...c, box: 0 }));
+  loadScores();
+  $("set-name").textContent = " — " + setName + (dirHandle ? " (saving on)" : "");
+  $("loader").style.display = "none";
+  show("statusbar", true, "flex");
+  show("swap", true);
+  show("editor", false);                        // stays closed on load
+  show("btn-download", !dirHandle, "inline-block");
+  startSession();
+  return true;
+}
+
+function toggleEditor(forceOpen) {
+  const el = $("editor");
+  if (!el || !current) return;
+  const open = forceOpen === true ? true : el.style.display !== "block";
+  el.style.display = open ? "block" : "none";
+  if (open) { fillEditor(); $("edit-back")?.focus(); }
+}
+
 async function loadSet(file) {
   if (!file) return;
   let data;
   try { data = JSON.parse(await file.text()); }
   catch { alert("That file isn't valid JSON."); return; }
-  if (!Array.isArray(data) || !data.length) { alert("That file has no cards."); return; }
-
-  setName = file.name.replace(/\.json$/i, "");
-  cards = data.map((c) => ({ ...c, box: 0 }));
-  loadScores();
-  $("set-name").textContent = " — " + setName;
-  $("loader").style.display = "none";
-  $("statusbar").style.display = "flex";
-  $("swap").style.display = "block";
-  startSession();
+  applyCards(data, file.name);
 }
-$("file-visible").addEventListener("change", (e) => loadSet(e.target.files[0]));
-$("file").addEventListener("change", (e) => { loadSet(e.target.files[0]); e.target.value = ""; });
-$("btn-swap").addEventListener("click", () => $("file").click());
+
+async function loadFromFolder(name) {
+  if (!name) return;
+  try { applyCards(await readJSON(name), name); }
+  catch (e) { alert("Couldn't read " + name + ": " + e.message); }
+}
+
+// $("btn-folder").addEventListener("click", pickFolder);
+// $("set-picker").addEventListener("change", (e) => loadFromFolder(e.target.value));
+// $("file-visible").addEventListener("change", (e) => loadSet(e.target.files[0]));
+// $("file").addEventListener("change", (e) => { loadSet(e.target.files[0]); e.target.value = ""; });
+// $("btn-swap").addEventListener("click", () => {
+//   dirHandle ? $("set-picker").focus() : $("file").click();
+// });
+
+function on(id, evt, fn) {
+  const el = $(id);
+  if (el) el.addEventListener(evt, fn);
+  else console.warn("Missing element:", id);
+}
+function show(id, visible, mode = "block") {
+  const el = $(id);
+  if (el) el.style.display = visible ? mode : "none";
+}
+
+on("btn-folder",   "click",  pickFolder);
+on("set-picker",   "change", (e) => loadFromFolder(e.target.value));
+on("file-visible", "change", (e) => loadSet(e.target.files[0]));
+on("file",         "change", (e) => { loadSet(e.target.files[0]); e.target.value = ""; });
+on("btn-swap",     "click",  () => dirHandle ? $("set-picker").focus() : $("file").click());
+on("card",         "click",  flip);
+on("btn-right",    "click",  () => grade(true));
+on("btn-wrong",    "click",  () => grade(false));
+on("btn-restart",  "click",  startSession);
+on("btn-edit",     "click",  toggleEditor);
+on("btn-save",     "click",  saveEdit);
+on("btn-download", "click",  downloadSet);
 
 // ---- session ----
 function startSession() {
@@ -182,31 +291,94 @@ function startSession() {
 }
 
 function next() {
+  updateStats();
   if (!queue.length) {
-    // Requeue anything not yet retired: misses AND cards answered right only once
-    const pending = cards.filter((c) => c.box < 2);
-    if (pending.length) queue = shuffle(pending);
+    const missed = cards.filter((c) => c.box === 0);
+    if (missed.length) queue = shuffle(missed);   // second pass over misses
     else return endSession();
   }
   current = queue.shift();
   flipped = false;
   $("front").textContent = current.front;
-  $("back").innerHTML =
-    escapeHtml(current.back || "(no definition — edit the JSON)") +
-    (current.synonyms && current.synonyms.length
-      ? '<div class="syns">Synonyms: ' + escapeHtml(current.synonyms.join(", ")) + "</div>"
-      : "") +
-    (current.notes ? '<div class="notes">' + escapeHtml(current.notes) + "</div>" : "");
-  $("back").style.visibility = "hidden";
-  $("back").scrollTop = 0;
-  updateStats();
-  $("card").focus();
+  renderBack();
+  try { fillEditor(); } catch (e) { console.warn("Editor unavailable:", e); }
+  show("editor", false);
+  $("back").style.display = "none";
+  $("card")?.focus();
+}
+
+const val = (id, v) => { const el = $(id); if (el && v !== undefined) el.value = v; return el ? el.value : ""; };
+
+function fillEditor() {
+  if (!current) return;
+  val("edit-back",  current.back || "");
+  val("edit-syns",  (current.synonyms || []).join(", "));
+  val("edit-notes", current.notes || "");
+  const s = $("save-status"); if (s) s.textContent = "";
+}
+
+function renderBack() {
+  const el = $("back");
+  if (!el || !current) return;
+  el.innerHTML =
+    escapeHtml(current.back || "(no definition — press e to edit)") +
+    (current.synonyms?.length
+      ? '<div class="syns">Synonyms: ' + escapeHtml(current.synonyms.join(", ")) + "</div>" : "") +
+    (current.notes ? '<div class="syns">' + escapeHtml(current.notes) + "</div>" : "");
+}
+
+async function saveEdit() {
+  if (!current) return;
+  current.back = $("edit-back").value.trim();
+  current.synonyms = $("edit-syns").value.split(",").map(s => s.trim()).filter(Boolean);
+  current.notes = $("edit-notes").value.trim();
+  renderBack();
+  await persist(current);
+}
+
+// Writes the open set, then mirrors the same card into its counterpart file.
+async function persist(card) {
+  const status = $("save-status");
+  if (!dirHandle) {
+    status.textContent = "saved in memory — click Download set";
+    return;
+  }
+  try {
+    await writeJSON(setName + ".json", strip(cards));
+    const other = setName === "master"
+      ? (card.set ? card.set + ".json" : null)
+      : "master.json";
+    if (other) await patchFile(other, card);
+    status.textContent = "saved ✓ (" + setName + (other ? " + " + other : "") + ")";
+  } catch (e) {
+    status.textContent = "save failed: " + e.message;
+  }
+}
+
+async function patchFile(name, card) {
+  let list;
+  try { list = await readJSON(name); } catch { list = []; }
+  if (!Array.isArray(list)) return;
+  const hit = list.find((c) => c.front.toLowerCase() === card.front.toLowerCase());
+  if (hit) Object.assign(hit, { back: card.back, synonyms: card.synonyms, notes: card.notes });
+  else list.push(strip([card])[0]);
+  await writeJSON(name, list);
+}
+
+function downloadSet() {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(
+    new Blob([JSON.stringify(strip(cards), null, 2)], { type: "application/json" }));
+  a.download = setName + ".json";
+  a.click();
+  URL.revokeObjectURL(a.href);
 }
 
 function flip() {
-  if (!current) return;
+  const el = $("back");
+  if (!el || !current) return;
   flipped = !flipped;
-  $("back").style.visibility = flipped ? "visible" : "hidden";
+  el.style.display = flipped ? "block" : "none";
 }
 
 function grade(correct) {
@@ -242,21 +414,29 @@ function shuffle(a) {
   }
   return a;
 }
+
 function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, (c) =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
 
-$("card").addEventListener("click", flip);
-$("btn-right").addEventListener("click", () => grade(true));
-$("btn-wrong").addEventListener("click", () => grade(false));
-$("btn-restart").addEventListener("click", startSession);
+// $("card").addEventListener("click", flip);
+// $("btn-right").addEventListener("click", () => grade(true));
+// $("btn-wrong").addEventListener("click", () => grade(false));
+// $("btn-restart").addEventListener("click", startSession);
+// $("btn-save").addEventListener("click", saveEdit);
+// $("btn-download").addEventListener("click", downloadSet);
+// $("btn-edit").addEventListener("click", () => $("edit-back").focus());
 
 document.addEventListener("keydown", (e) => {
-  if (!current) return;
+  const typing = e.target.matches("input, textarea, select");
+  if (typing && e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); return saveEdit(); }
+  if (typing && e.key === "Escape") { e.target.blur(); return show("editor", false); }
+  if (typing || !current) return;
   if (e.code === "Space") { e.preventDefault(); flip(); }
   if (e.key === "1") grade(false);
   if (e.key === "2") grade(true);
+  if (e.key.toLowerCase() === "e") { e.preventDefault(); toggleEditor(true); }
 });
 </script>
 </body>
