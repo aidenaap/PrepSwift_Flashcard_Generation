@@ -1,16 +1,39 @@
 [
   {
+    "front": "Abate",
+    "back": "to decrease something goes down something dwindles",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_3",
+    "time": "00:06",
+    "source_cue": 1
+  },
+  {
+    "front": "Abjure",
+    "back": "to renounce or go against",
+    "synonyms": [],
+    "notes": "if I objure a formerly held belief, I renounce it",
+    "set": "group_3",
+    "time": "00:06",
+    "source_cue": 1
+  },
+  {
+    "front": "Abound",
+    "back": "to increase rapidly or to be present in large numbers",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_1",
+    "time": "00:06",
+    "source_cue": 1
+  },
+  {
     "front": "Abstain",
-    "back": "to avoid taking part in something",
-    "synonyms": [
-      "refrain",
-      "Forbear",
-      "restrain"
-    ],
-    "notes": "Some This sentence is, he has abstained from alcohol for over three years. It can also be used in its noun form, abstinence, uh, that means to not do something. It's often related to drugs or alcohol",
-    "set": "group_4a",
-    "time": "00:00",
-    "source_cue": 0
+    "back": "to not do something",
+    "synonyms": [],
+    "notes": "abstain from drugs and alcohol",
+    "set": "group_4",
+    "time": "00:06",
+    "source_cue": 1
   },
   {
     "front": "Accentuate",
@@ -22,13 +45,22 @@
     "source_cue": 0
   },
   {
-    "front": "Actually",
-    "back": "fake or false",
+    "front": "Adulterate",
+    "back": "to corrupt it or to make it impure to think about",
     "synonyms": [],
-    "notes": "So for example, If somebody has a specious argument, that's a fake argument or a false argument and believe it or not. Spurious has the exact same meaning. So",
-    "set": "group_6",
-    "time": "02:36",
-    "source_cue": 18
+    "notes": "poison in the water",
+    "set": "group_2",
+    "time": "00:06",
+    "source_cue": 1
+  },
+  {
+    "front": "Advocate",
+    "back": "to support them or to be a supporter",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_2",
+    "time": "00:12",
+    "source_cue": 2
   },
   {
     "front": "Affectation",
@@ -38,6 +70,24 @@
     "set": "group_6",
     "time": "00:09",
     "source_cue": 1
+  },
+  {
+    "front": "Aggrandize",
+    "back": "If you want to aggrandize something you are increasing the power or the wealth of it",
+    "synonyms": [],
+    "notes": "Self-aggrandizement means somebody who is just trying to increase their own power",
+    "set": "group_2",
+    "time": "00:21",
+    "source_cue": 3
+  },
+  {
+    "front": "Alacrity",
+    "back": "the eagerness or the willingness to do something",
+    "synonyms": [],
+    "notes": "So imagine you have someone who's very keen on working so they would do it with a lot of alacrity, a lot of eagerness",
+    "set": "group_2",
+    "time": "00:21",
+    "source_cue": 3
   },
   {
     "front": "Alleviate",
@@ -58,6 +108,51 @@
     "source_cue": 0
   },
   {
+    "front": "Ambivalent",
+    "back": "you have mixed emotions about something, you don't really hate it or love it",
+    "synonyms": [],
+    "notes": "You're kind of mixed",
+    "set": "group_2",
+    "time": "00:41",
+    "source_cue": 5
+  },
+  {
+    "front": "Ameliorate",
+    "back": "to make somebody feel better",
+    "synonyms": [],
+    "notes": "Calm them down, soothe someone",
+    "set": "group_2",
+    "time": "00:47",
+    "source_cue": 6
+  },
+  {
+    "front": "Amenable",
+    "back": "that someone's open to something open to suggestion",
+    "synonyms": [],
+    "notes": "So if you're amenable to something you're willing to do it, you're willing to be persuaded",
+    "set": "group_2",
+    "time": "00:53",
+    "source_cue": 7
+  },
+  {
+    "front": "Amorphous",
+    "back": "shapeless or lacking a definite shape",
+    "synonyms": [],
+    "notes": "It can also mean kind of unstructured or unorganized think about any government or bureaucracy",
+    "set": "group_1",
+    "time": "00:06",
+    "source_cue": 1
+  },
+  {
+    "front": "Anachronistic",
+    "back": "something is out of time out of place",
+    "synonyms": [],
+    "notes": "Imagine you were watching a movie from the past and you accidentally see a car, I'm talking about like 500 years ago obviously cars didn't exist. That's anachronistic",
+    "set": "group_2",
+    "time": "01:12",
+    "source_cue": 9
+  },
+  {
     "front": "Analogous",
     "back": "similar like this thing is analogous to this thing",
     "synonyms": [],
@@ -65,6 +160,24 @@
     "set": "group_6",
     "time": "00:42",
     "source_cue": 5
+  },
+  {
+    "front": "Anomalous",
+    "back": "irregular something that's kind of out of the ordinary",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_3",
+    "time": "00:15",
+    "source_cue": 2
+  },
+  {
+    "front": "Antipathy",
+    "back": "hatred",
+    "synonyms": [],
+    "notes": "So if you have an antipathy for something you have a strong dislike for it",
+    "set": "group_3",
+    "time": "00:15",
+    "source_cue": 2
   },
   {
     "front": "Antithesis",
@@ -88,15 +201,12 @@
   },
   {
     "front": "Approbation",
-    "back": "appreciation towards someone",
-    "synonyms": [
-      "praise",
-      "endorsement"
-    ],
-    "notes": "Uh, some Roman leaders thrived on a approbation from the masses. That's a true story. The verb is aro",
-    "set": "group_4a",
-    "time": "00:15",
-    "source_cue": 2
+    "back": "praise or approval, kind of what a lot of people seek",
+    "synonyms": [],
+    "notes": "They want approbation to cherish something",
+    "set": "group_4",
+    "time": "00:06",
+    "source_cue": 1
   },
   {
     "front": "Arbitrary",
@@ -108,6 +218,15 @@
     "source_cue": 1
   },
   {
+    "front": "Arcane",
+    "back": "something that is mysterious or difficult to understand",
+    "synonyms": [],
+    "notes": "Think about like an ancient language, it's very Arcane",
+    "set": "group_3",
+    "time": "00:24",
+    "source_cue": 3
+  },
+  {
     "front": "Archaic",
     "back": "old",
     "synonyms": [],
@@ -115,6 +234,33 @@
     "set": "group_7",
     "time": "00:09",
     "source_cue": 1
+  },
+  {
+    "front": "Arduous",
+    "back": "Something that is very difficult",
+    "synonyms": [],
+    "notes": "It requires a lot of effort in order to get it done",
+    "set": "group_3",
+    "time": "00:33",
+    "source_cue": 4
+  },
+  {
+    "front": "Artless",
+    "back": "Very plain or naive, lacking experience",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_3",
+    "time": "00:33",
+    "source_cue": 4
+  },
+  {
+    "front": "Ascetic",
+    "back": "depriving yourself of luxury",
+    "synonyms": [],
+    "notes": "So think about a monk for example a monk would live in acetic lifestyle. So, not have a great many luxuries in that person's life",
+    "set": "group_3",
+    "time": "00:57",
+    "source_cue": 7
   },
   {
     "front": "Ascribe",
@@ -127,6 +273,69 @@
     "set": "group_10",
     "time": "01:05",
     "source_cue": 7
+  },
+  {
+    "front": "Assuage",
+    "back": "to decrease bad feelings",
+    "synonyms": [],
+    "notes": "So imagine somebody's angry. If you assuage them you kind of make them feel better to betray",
+    "set": "group_3",
+    "time": "01:06",
+    "source_cue": 8
+  },
+  {
+    "front": "Audacious",
+    "back": "very bold almost maybe even infeasible",
+    "synonyms": [],
+    "notes": "it's like it's not going to happen, an audacious move or an audacious movement",
+    "set": "group_2",
+    "time": "01:26",
+    "source_cue": 11
+  },
+  {
+    "front": "Austere",
+    "back": "very simple, very plain, very severe very strict depriving yourself of luxury think about the life of a monk or something like that",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_1",
+    "time": "00:15",
+    "source_cue": 2
+  },
+  {
+    "front": "Banal",
+    "back": "boring",
+    "synonyms": [],
+    "notes": "insipid not really interesting",
+    "set": "group_2",
+    "time": "01:35",
+    "source_cue": 12
+  },
+  {
+    "front": "Belie",
+    "back": "a couple of meanings one meaning is to contradict to go against the other meaning would be to mask or to give a false impression",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_1",
+    "time": "00:15",
+    "source_cue": 2
+  },
+  {
+    "front": "Benign",
+    "back": "Harmless, not causing harm. Gentle person when described as benign.",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_2",
+    "time": "01:35",
+    "source_cue": 12
+  },
+  {
+    "front": "Betray",
+    "back": "to stab somebody in the back, or unintentionally reveal something",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_3",
+    "time": "01:15",
+    "source_cue": 9
   },
   {
     "front": "Bolster",
@@ -147,6 +356,15 @@
     "source_cue": 0
   },
   {
+    "front": "Brazen",
+    "back": "Shameless",
+    "synonyms": [],
+    "notes": "It has a very negative connotation. If someone is, speaking with a Brazen attitude, they're kind of running their mouth",
+    "set": "group_2",
+    "time": "01:59",
+    "source_cue": 15
+  },
+  {
     "front": "Brook",
     "back": "to tolerate it or to accept it",
     "synonyms": [],
@@ -156,16 +374,130 @@
     "source_cue": 1
   },
   {
+    "front": "Bucolic",
+    "back": "Countryside",
+    "synonyms": [],
+    "notes": "A very positive connotation kind of think about the bucolic Countryside, it's very peaceful",
+    "set": "group_3",
+    "time": "01:42",
+    "source_cue": 12
+  },
+  {
+    "front": "Burgeon",
+    "back": "to increase rapidly just to increase at a very rapid clip",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_3",
+    "time": "01:51",
+    "source_cue": 13
+  },
+  {
+    "front": "Cacophonous",
+    "back": "very noisy",
+    "synonyms": [],
+    "notes": "Think about if somebody's playing the drums, near you or playing an instrument very loudly",
+    "set": "group_3",
+    "time": "01:51",
+    "source_cue": 13
+  },
+  {
+    "front": "Calumny",
+    "back": "Means slander or defamation to Obviously try to hurt somebody's reputation",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_2",
+    "time": "01:59",
+    "source_cue": 15
+  },
+  {
+    "front": "Candid",
+    "back": "honest telling the truth",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_2",
+    "time": "02:14",
+    "source_cue": 17
+  },
+  {
+    "front": "Canonize",
+    "back": "to essentially Elevate somebody to a god-like status ",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_3",
+    "time": "02:06",
+    "source_cue": 15
+  },
+  {
+    "front": "Capricious",
+    "back": "very volatile, unpredictable",
+    "synonyms": [],
+    "notes": "A wealthy man will be wearing torn clothes one day and a suit the next, his wealth is capricious",
+    "set": "group_1",
+    "time": "00:48",
+    "source_cue": 6
+  },
+  {
+    "front": "Castigate",
+    "back": "to reprimand or basically to yell at somebody if they do something bad you're going to castigate them",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_2",
+    "time": "02:14",
+    "source_cue": 17
+  },
+  {
+    "front": "Caustic",
+    "back": "to have a very bitter attitude",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_2",
+    "time": "02:14",
+    "source_cue": 17
+  },
+  {
+    "front": "Censure",
+    "back": "To reprimand somebody",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_3",
+    "time": "02:15",
+    "source_cue": 16
+  },
+  {
+    "front": "Cerebral",
+    "back": "Intellectual related to the brain",
+    "synonyms": [],
+    "notes": "Related to mood think something cerebral, of course Professor X, from X-Men",
+    "set": "group_1",
+    "time": "00:57",
+    "source_cue": 7
+  },
+  {
+    "front": "Chauvinistic",
+    "back": "someone who sexist, maybe someone who looks down on women, but on the GRE what it means is overly nationalistic somebody who is a little bit too in love with their country and a little bit too nationalistic",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_6",
+    "time": "00:59",
+    "source_cue": 7
+  },
+  {
     "front": "Cherish",
-    "back": "to greatly love or protect something or someone",
-    "synonyms": [
-      "treasure",
-      "adore"
-    ],
-    "notes": "Some We must cherish the memories of youth because it does go quickly",
-    "set": "group_4a",
-    "time": "00:35",
-    "source_cue": 4
+    "back": "to want something deeply or to really treasure something",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_4",
+    "time": "00:06",
+    "source_cue": 1
+  },
+  {
+    "front": "Chicanery",
+    "back": "like trickery or deception in order to maybe Swindle somebody",
+    "synonyms": [],
+    "notes": "Or to kind of get them, get their money or trick them",
+    "set": "group_3",
+    "time": "02:24",
+    "source_cue": 17
   },
   {
     "front": "Circumspect",
@@ -195,6 +527,24 @@
     "source_cue": 1
   },
   {
+    "front": "Coalesce",
+    "back": "things come together, basically things are very spread out and they kind of come together",
+    "synonyms": [],
+    "notes": "They coalesce in the middle",
+    "set": "group_3",
+    "time": "02:33",
+    "source_cue": 18
+  },
+  {
+    "front": "Cogent",
+    "back": "clear but it can also mean persuasive",
+    "synonyms": [],
+    "notes": "a cogent argument would be persuasive and logical",
+    "set": "group_3",
+    "time": "02:33",
+    "source_cue": 18
+  },
+  {
     "front": "Comity",
     "back": "friendliness or good naturedness comity between two people",
     "synonyms": [],
@@ -211,6 +561,24 @@
     "set": "group_9",
     "time": "00:28",
     "source_cue": 3
+  },
+  {
+    "front": "Compelling",
+    "back": "something is very interesting but it can also be used to describe an argument that is persuasive and logical",
+    "synonyms": [],
+    "notes": "a compelling argument would be persuasive and logical",
+    "set": "group_3",
+    "time": "02:33",
+    "source_cue": 18
+  },
+  {
+    "front": "Congenial",
+    "back": "It means friendly nice, but it can also mean kind of two things go together. Well, they're congenial with one another",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_1",
+    "time": "00:15",
+    "source_cue": 2
   },
   {
     "front": "Conjectural",
@@ -231,6 +599,42 @@
     "source_cue": 9
   },
   {
+    "front": "Conspicuous",
+    "back": "easily noticed",
+    "synonyms": [],
+    "notes": "think about the color red and AC of white",
+    "set": "group_1",
+    "time": "01:06",
+    "source_cue": 8
+  },
+  {
+    "front": "Construe",
+    "back": "to interpret something in a particular way",
+    "synonyms": [],
+    "notes": "It's kind of a personalized thing",
+    "set": "group_2",
+    "time": "02:43",
+    "source_cue": 20
+  },
+  {
+    "front": "Contend",
+    "back": "compete like to challenge somebody, or to strongly assert something",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_3",
+    "time": "02:33",
+    "source_cue": 18
+  },
+  {
+    "front": "Contrite",
+    "back": "you're very remorseful, maybe you committed a crime or something and you're contrite that's remorseful",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_2",
+    "time": "02:43",
+    "source_cue": 20
+  },
+  {
     "front": "Conventional",
     "back": "common normal ordinary following the crowd",
     "synonyms": [],
@@ -249,6 +653,24 @@
     "source_cue": 1
   },
   {
+    "front": "Convoluted",
+    "back": "very complex very difficult to understand to",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_2",
+    "time": "02:52",
+    "source_cue": 21
+  },
+  {
+    "front": "Copious",
+    "back": "a lot something that exists in great abundance",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_3",
+    "time": "03:16",
+    "source_cue": 24
+  },
+  {
     "front": "Cordial",
     "back": "friendly good natured kind of similar to that comity word up there",
     "synonyms": [],
@@ -259,24 +681,66 @@
   },
   {
     "front": "Corroborate",
-    "back": "to lend support to or bolster",
-    "synonyms": [
-      "validate",
-      "confirm"
-    ],
-    "notes": "Some We've yet to find evidence that corroborates our hypothesis. You might see it in the form of corroboration, which is the noun or corroborating, often corroborating evidence, which is the adjective",
-    "set": "group_4a",
-    "time": "00:43",
-    "source_cue": 5
+    "back": "to support something often with evidence",
+    "synonyms": [],
+    "notes": "So you'll often hear corroborating evidence. You need to corroborate your hypothesis, for example",
+    "set": "group_4",
+    "time": "00:21",
+    "source_cue": 3
   },
   {
-    "front": "Course",
-    "back": "open to interpretation",
+    "front": "Cosmopolitan",
+    "back": "Describe either a city or a person who's very sophisticated has a lot of different cultures",
     "synonyms": [],
-    "notes": "So maybe your opinion of the Mona Lisa is different than my opinion of the Mona Lisa. It's very subjective to",
-    "set": "group_6",
-    "time": "02:58",
-    "source_cue": 21
+    "notes": "Maybe it's a very worldly think about New York, for example",
+    "set": "group_3",
+    "time": "03:16",
+    "source_cue": 24
+  },
+  {
+    "front": "Covet",
+    "back": "to strongly desire it",
+    "synonyms": [],
+    "notes": "one of the 10 commandments is, Thou shalt not covet thy's wife.",
+    "set": "group_2",
+    "time": "03:01",
+    "source_cue": 22
+  },
+  {
+    "front": "Craven",
+    "back": "cowardly, you're avoiding conflict",
+    "synonyms": [],
+    "notes": "It has a negative connotation, basically, you're a coward",
+    "set": "group_2",
+    "time": "03:10",
+    "source_cue": 23
+  },
+  {
+    "front": "Cursory",
+    "back": "to do something without a lot of effort",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_1",
+    "time": "01:15",
+    "source_cue": 9
+  },
+  {
+    "front": "Daunting",
+    "back": "intimidating not easy",
+    "synonyms": [],
+    "notes": "scary stranger things",
+    "set": "group_1",
+    "time": "01:21",
+    "source_cue": 10
+  },
+  {
+    "front": "Dearth",
+    "back": "a lack of something",
+    "synonyms": [],
+    "notes": "So a dearth of money would mean a lack of money",
+    "set": "group_7",
+    "time": "00:28",
+    "source_cue": 3
   },
   {
     "front": "Debunk",
@@ -297,13 +761,130 @@
     "source_cue": 1
   },
   {
+    "front": "Decorum",
+    "back": "politeness or propriety, having the correct manners",
+    "synonyms": [],
+    "notes": "the correct table manners",
+    "set": "group_2",
+    "time": "03:19",
+    "source_cue": 24
+  },
+  {
+    "front": "Deference",
+    "back": "politeness",
+    "synonyms": [],
+    "notes": "So if you Were to defer to somebody you're basically giving them respect and authority",
+    "set": "group_3",
+    "time": "03:25",
+    "source_cue": 25
+  },
+  {
+    "front": "Deft",
+    "back": "Very skilled",
+    "synonyms": [],
+    "notes": "You might see someone being described as a Deft piano player",
+    "set": "group_2",
+    "time": "03:19",
+    "source_cue": 24
+  },
+  {
+    "front": "Deify",
+    "back": "to treat somebody like a god if you deify someone you you respect them greatly",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_1",
+    "time": "01:21",
+    "source_cue": 10
+  },
+  {
     "front": "Deleterious",
     "back": "that something is harmful or causes injury or reduces",
     "synonyms": [],
-    "notes": "The quality of something a dichotomy is a difference or a split or a Schism, so kind of a dichotomy between two things, it's almost like they're on two opposite sides to edify. Somebody means to instruct them or to Lighten them to give them instruction. It has a slight connotation of kind of moral instruction, teaching somebody between right and wrong that's not always the case. But sometimes you see it like that to",
+    "notes": " edify. . It has a slight connotation of kind of moral instruction, teaching somebody between right and wrong that's not always the case. But sometimes you see it like that to",
     "set": "group_9",
     "time": "00:49",
     "source_cue": 5
+  },
+  {
+    "front": "Demur",
+    "back": "to hesitate or to object kind of like, oh no",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_2",
+    "time": "03:28",
+    "source_cue": 25
+  },
+  {
+    "front": "Derivative",
+    "back": "to copy something, something that is based on something else",
+    "synonyms": [],
+    "notes": "It can have either a neutral definition or a negative connotation",
+    "set": "group_2",
+    "time": "03:37",
+    "source_cue": 26
+  },
+  {
+    "front": "Desiccate",
+    "back": "to dry something out, remove all of the water think about the desert",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_2",
+    "time": "03:46",
+    "source_cue": 27
+  },
+  {
+    "front": "Desultory",
+    "back": "to do something carelessly without a lot of effort to do something in a cursory manner",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_3",
+    "time": "03:42",
+    "source_cue": 27
+  },
+  {
+    "front": "Diatribe",
+    "back": "an angry rant, someone just like yelling at the microphone, the angry at all of life's ills for example",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_2",
+    "time": "03:46",
+    "source_cue": 27
+  },
+  {
+    "front": "Dichotomy",
+    "back": "The quality of something a dichotomy is a difference or a split or a Schism",
+    "synonyms": [],
+    "notes": "so kind of a dichotomy between two things, it's almost like they're on two opposite sides",
+    "set": "group_9",
+    "time": "00:49",
+    "source_cue": 5
+  },
+  {
+    "front": "Didactic",
+    "back": "educational related to teaching it also has a subtext of being kind of condescending or patronizing kind of like talking down to your students",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_1",
+    "time": "01:33",
+    "source_cue": 11
+  },
+  {
+    "front": "Diffident",
+    "back": "very shy very reserved",
+    "synonyms": [],
+    "notes": "You don't really talk a lot at a party",
+    "set": "group_3",
+    "time": "03:42",
+    "source_cue": 27
+  },
+  {
+    "front": "Dilatory",
+    "back": "very slow",
+    "synonyms": [],
+    "notes": "So think about like a turtle a slow moving Turtle",
+    "set": "group_3",
+    "time": "03:57",
+    "source_cue": 29
   },
   {
     "front": "Diminutive",
@@ -312,15 +893,6 @@
     "notes": "The Napoleon Bonaparte was often described as diminutive. Although that probably wasn't true",
     "set": "group_5",
     "time": "00:29",
-    "source_cue": 3
-  },
-  {
-    "front": "Dirt",
-    "back": "a lack of something",
-    "synonyms": [],
-    "notes": "So a dearth of money would mean a lack of money",
-    "set": "group_7",
-    "time": "00:28",
     "source_cue": 3
   },
   {
@@ -334,15 +906,12 @@
   },
   {
     "front": "Disparate",
-    "back": "different or contrasting",
-    "synonyms": [
-      "dissimilar",
-      "heterogeneous"
-    ],
-    "notes": "or disparate. I think it's disparate, Some The politician's disparate viewpoints could not be reconciled. Probably sounds like something you are familiar with in your own country, wherever that is",
-    "set": "group_4a",
-    "time": "01:02",
-    "source_cue": 7
+    "back": "different or Divergent",
+    "synonyms": [],
+    "notes": "So for example, if a brother and another brother go on disparate paths, they're going on different paths",
+    "set": "group_4",
+    "time": "00:30",
+    "source_cue": 4
   },
   {
     "front": "Dissemble",
@@ -352,6 +921,15 @@
     "set": "group_6",
     "time": "01:24",
     "source_cue": 10
+  },
+  {
+    "front": "Disseminate",
+    "back": "to spread something often rapidly",
+    "synonyms": [],
+    "notes": "Think about like the printing press for example",
+    "set": "group_1",
+    "time": "01:41",
+    "source_cue": 12
   },
   {
     "front": "Dogged",
@@ -372,6 +950,15 @@
     "source_cue": 12
   },
   {
+    "front": "Edify",
+    "back": "Somebody means to instruct them or to Lighten them to give them instruction",
+    "synonyms": [],
+    "notes": "It has a slight connotation of kind of moral instruction, teaching somebody between right and wrong that's not always the case. But sometimes you see it like that to",
+    "set": "group_9",
+    "time": "00:49",
+    "source_cue": 5
+  },
+  {
     "front": "Egregious",
     "back": "just blatantly bad",
     "synonyms": [],
@@ -379,15 +966,6 @@
     "set": "group_8",
     "time": "00:35",
     "source_cue": 3
-  },
-  {
-    "front": "Elicit",
-    "back": "to call it out or to bring it out of somebody, to elicit an answer",
-    "synonyms": [],
-    "notes": "",
-    "set": "group_9",
-    "time": "01:19",
-    "source_cue": 8
   },
   {
     "front": "Empirical",
@@ -400,28 +978,21 @@
   },
   {
     "front": "Emulate",
-    "back": "to imitate someone or something",
-    "synonyms": [
-      "mimic",
-      "mirror"
-    ],
-    "notes": "Some To improve in a specific field, simply emulate the actions of the experts. You might see it in the noun form as in emulation. You might also see that in technology and emulation, which means to kind of copy an earlier version of a software or something like that",
-    "set": "group_4a",
-    "time": "01:20",
-    "source_cue": 9
+    "back": "to copy something",
+    "synonyms": [],
+    "notes": "maybe you would emulate somebody else's design for example to",
+    "set": "group_4",
+    "time": "00:42",
+    "source_cue": 5
   },
   {
     "front": "Enervate",
-    "back": "to sap the energy out of someone or fatigue",
-    "synonyms": [
-      "drain",
-      "exhaust",
-      "weaken"
-    ],
-    "notes": "Some The coach took pride in inner innovating the players. I don't think that coach is going to have his job very long",
-    "set": "group_4a",
-    "time": "01:47",
-    "source_cue": 12
+    "back": "to suck out the energy from somebody, after a hard practice or something",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_4",
+    "time": "00:50",
+    "source_cue": 6
   },
   {
     "front": "Engender",
@@ -452,15 +1023,21 @@
   },
   {
     "front": "Ephemeral",
-    "back": "extremely short lasting",
-    "synonyms": [
-      "transitory",
-      "fleeting"
-    ],
-    "notes": "Some It was an ephemeral thought that quickly melted away",
-    "set": "group_4a",
-    "time": "02:02",
-    "source_cue": 14
+    "back": "it's going to disappear in the shortest of moments, short-lasting",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_4",
+    "time": "00:50",
+    "source_cue": 6
+  },
+  {
+    "front": "Equivocate",
+    "back": "to not give a clear answer so it could be this way or it could be that way",
+    "synonyms": [],
+    "notes": "you're kind of wavering between two things",
+    "set": "group_3",
+    "time": "03:57",
+    "source_cue": 29
   },
   {
     "front": "Erudite",
@@ -517,6 +1094,15 @@
     "source_cue": 6
   },
   {
+    "front": "Feasible",
+    "back": "possible practical you can definitely do it",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_1",
+    "time": "01:50",
+    "source_cue": 13
+  },
+  {
     "front": "Fecund",
     "back": "very fertile able to be planted and grow, very productive",
     "synonyms": [],
@@ -536,24 +1122,21 @@
   },
   {
     "front": "Felicitous",
-    "back": "by chance or or kind of good luck or fortunate to for bear",
+    "back": "to call it out or to bring it out of somebody, to elicit an answer",
     "synonyms": [],
     "notes": "",
     "set": "group_9",
-    "time": "01:46",
-    "source_cue": 11
+    "time": "01:19",
+    "source_cue": 8
   },
   {
     "front": "Fervid",
-    "back": "excessively energetic or eager",
-    "synonyms": [
-      "zealous",
-      "Ardent"
-    ],
-    "notes": "Some The leader's vid, please did not go unheard",
-    "set": "group_4a",
-    "time": "02:09",
-    "source_cue": 15
+    "back": "a lot of passion",
+    "synonyms": [],
+    "notes": "A lot of energy",
+    "set": "group_4",
+    "time": "00:59",
+    "source_cue": 7
   },
   {
     "front": "Flamboyant",
@@ -563,6 +1146,15 @@
     "set": "group_8",
     "time": "00:44",
     "source_cue": 4
+  },
+  {
+    "front": "Flout",
+    "back": "you are breaking the rules flouting the rules, you're teenager",
+    "synonyms": [],
+    "notes": "Ah, there we go, the theme of the day teenager",
+    "set": "group_1",
+    "time": "01:50",
+    "source_cue": 13
   },
   {
     "front": "Forestall",
@@ -602,22 +1194,18 @@
   },
   {
     "front": "Garrulous",
-    "back": "tending to talk",
-    "synonyms": [
-      "verbose",
-      "chatty",
-      "loquacious"
-    ],
-    "notes": "Too much wordy. Some This meeting will take forever. The entire purpose of Prep Swift is to not be careless, to give you prepped in as quick of a version as we can",
-    "set": "group_4a",
-    "time": "02:26",
-    "source_cue": 17
+    "back": "you talk a lot",
+    "synonyms": [],
+    "notes": "You're very sociable you like to be at parties ",
+    "set": "group_4",
+    "time": "00:59",
+    "source_cue": 7
   },
   {
     "front": "Haphazard",
     "back": "without a plan random kind of sporadic, if you were to jump around haphazardly, you're basically doing it without a plan or without care",
     "synonyms": [],
-    "notes": "Okay. Let's go ahead and scroll down. So a hodgepodge of something is a mixture. So a hodgepodge of whatever various elements. So kind of a diverse mixture of things to",
+    "notes": "So a hodgepodge of something is a mixture. So a hodgepodge of whatever various elements. So kind of a diverse mixture of things to",
     "set": "group_9",
     "time": "01:55",
     "source_cue": 12
@@ -630,6 +1218,33 @@
     "set": "group_5",
     "time": "01:18",
     "source_cue": 8
+  },
+  {
+    "front": "Hodgepodge",
+    "back": "A hodgepodge of something is a mixture",
+    "synonyms": [],
+    "notes": "A hodgepodge of whatever various elements. So kind of a diverse mixture of things to",
+    "set": "group_9",
+    "time": "01:55",
+    "source_cue": 12
+  },
+  {
+    "front": "Homogenous",
+    "back": "similar, two things or many things are very similar very uniform",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_1",
+    "time": "01:59",
+    "source_cue": 14
+  },
+  {
+    "front": "Humdrum",
+    "back": "boring, mundane",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_1",
+    "time": "02:06",
+    "source_cue": 15
   },
   {
     "front": "Hyperbole",
@@ -677,6 +1292,24 @@
     "source_cue": 11
   },
   {
+    "front": "Incendiary",
+    "back": "To cause a fire, like a fire causing device, but it can also mean provocative speech",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_4",
+    "time": "00:59",
+    "source_cue": 7
+  },
+  {
+    "front": "Incredulous",
+    "back": "it is not believable",
+    "synonyms": [],
+    "notes": "If somebody's incredulous, they don't believe you you're saying something that's incredulous",
+    "set": "group_2",
+    "time": "03:56",
+    "source_cue": 28
+  },
+  {
     "front": "Indefatigable",
     "back": "not getting fatigued not getting tired",
     "synonyms": [],
@@ -704,6 +1337,24 @@
     "source_cue": 7
   },
   {
+    "front": "Ingenuous",
+    "back": "Not genius, naive and lacking experience",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_2",
+    "time": "04:05",
+    "source_cue": 29
+  },
+  {
+    "front": "Inimical",
+    "back": "something that causes harm or something that causes damage",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_4",
+    "time": "01:14",
+    "source_cue": 9
+  },
+  {
     "front": "Innocuous",
     "back": "harmless, with not causing harm not damaging anything",
     "synonyms": [],
@@ -713,6 +1364,15 @@
     "source_cue": 8
   },
   {
+    "front": "Insipid",
+    "back": "Boring, mundane",
+    "synonyms": [],
+    "notes": "It's almost a synonym of humdrum",
+    "set": "group_1",
+    "time": "02:15",
+    "source_cue": 16
+  },
+  {
     "front": "Insular",
     "back": "narrow-minded only hanging out in your hometown never going abroad never expanding your horizons",
     "synonyms": [],
@@ -720,6 +1380,15 @@
     "set": "group_7",
     "time": "01:14",
     "source_cue": 8
+  },
+  {
+    "front": "Intimate",
+    "back": "to hint or imply or suggest to say something in directly",
+    "synonyms": [],
+    "notes": "The next word",
+    "set": "group_4",
+    "time": "01:23",
+    "source_cue": 10
   },
   {
     "front": "Intransigent",
@@ -738,6 +1407,15 @@
     "set": "group_7",
     "time": "01:26",
     "source_cue": 9
+  },
+  {
+    "front": "Invigorate",
+    "back": "to give somebody Vigor to give somebody strength to give somebody energy",
+    "synonyms": [],
+    "notes": "It's really the opposite of our previous word innervate to mitigate. Means to decrease it to bring it down to a lower level. Usually your decreasing something negative like a negative feeling",
+    "set": "group_4",
+    "time": "01:32",
+    "source_cue": 11
   },
   {
     "front": "Irresolute",
@@ -785,6 +1463,15 @@
     "source_cue": 12
   },
   {
+    "front": "Loquacious",
+    "back": "to talk a lot, being very sociable",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_1",
+    "time": "02:24",
+    "source_cue": 17
+  },
+  {
     "front": "Malign",
     "back": "to basically treat someone badly or say bad things about somebody it can also be used as an adjective",
     "synonyms": [],
@@ -812,6 +1499,42 @@
     "source_cue": 16
   },
   {
+    "front": "Meticulous",
+    "back": "a greedy person",
+    "synonyms": [],
+    "notes": "If you are a meticulous, you are very careful you pay attention to details so good job a modern",
+    "set": "group_9",
+    "time": "02:48",
+    "source_cue": 18
+  },
+  {
+    "front": "Misanthropic",
+    "back": "The idea that you hate humans and a person who hates humans we refer to as a misanthrope",
+    "synonyms": [],
+    "notes": "So this is the adjective of that",
+    "set": "group_1",
+    "time": "02:24",
+    "source_cue": 17
+  },
+  {
+    "front": "Misnomer",
+    "back": "a wrong name, something that gives the false impression",
+    "synonyms": [],
+    "notes": "Something that has the wrong name to it, kind of gives the false impression of it",
+    "set": "group_1",
+    "time": "02:33",
+    "source_cue": 18
+  },
+  {
+    "front": "Mitigate",
+    "back": "Means to decrease it to bring it down to a lower level",
+    "synonyms": [],
+    "notes": "Usually your decreasing something negative like a negative feeling",
+    "set": "group_4",
+    "time": "01:32",
+    "source_cue": 11
+  },
+  {
     "front": "Momentary",
     "back": "again short-lasting temporary",
     "synonyms": [],
@@ -828,6 +1551,24 @@
     "set": "group_8",
     "time": "01:31",
     "source_cue": 9
+  },
+  {
+    "front": "Negligent",
+    "back": "to ignore something or to to not take proper care of it",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_1",
+    "time": "02:54",
+    "source_cue": 20
+  },
+  {
+    "front": "Neophyte",
+    "back": "An Amateur",
+    "synonyms": [],
+    "notes": "Somebody who's new to something",
+    "set": "group_7",
+    "time": "02:18",
+    "source_cue": 15
   },
   {
     "front": "Nettlesome",
@@ -860,6 +1601,24 @@
     "source_cue": 11
   },
   {
+    "front": "Obsequious",
+    "back": "to suck up to your boss or to suck up to someone in a position of authority",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_1",
+    "time": "03:03",
+    "source_cue": 21
+  },
+  {
+    "front": "Obsolete",
+    "back": "it's no longer useful in today's day and age, it's outmoded",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_4",
+    "time": "01:49",
+    "source_cue": 13
+  },
+  {
     "front": "Obviate",
     "back": "to prevent something or to at least slow it down, you're trying to obviate that thing from happening Omni",
     "synonyms": [],
@@ -885,6 +1644,15 @@
     "set": "group_8",
     "time": "02:10",
     "source_cue": 13
+  },
+  {
+    "front": "Opaque",
+    "back": "not transparent, think about an opaque window",
+    "synonyms": [],
+    "notes": "It can also mean something that's quite hard to understand like an opaque text",
+    "set": "group_4",
+    "time": "01:58",
+    "source_cue": 14
   },
   {
     "front": "Oust",
@@ -914,6 +1682,24 @@
     "source_cue": 17
   },
   {
+    "front": "Paradigmatic",
+    "back": "a typical example of something",
+    "synonyms": [],
+    "notes": "So if something's paradigmatic, it is representing the standard or the typical example",
+    "set": "group_4",
+    "time": "02:11",
+    "source_cue": 16
+  },
+  {
+    "front": "Pedantic",
+    "back": "overly concerned with details",
+    "synonyms": [],
+    "notes": "Maybe somebody makes a minor error and then you correct that person, you would be pedantic, it's kind of an annoying thing pedantic people",
+    "set": "group_4",
+    "time": "02:11",
+    "source_cue": 16
+  },
+  {
     "front": "Perfidy",
     "back": "treachery, deceit, to stab somebody in the back, your perfidy will not go unnoticed",
     "synonyms": [],
@@ -923,13 +1709,49 @@
     "source_cue": 15
   },
   {
-    "front": "Person",
-    "back": "a greedy person",
+    "front": "Pertinacious",
+    "back": "very determined dogged",
     "synonyms": [],
-    "notes": "If you are a meticulous, you are very careful you pay attention to details so good job a modern",
-    "set": "group_9",
-    "time": "02:48",
+    "notes": "You never give up",
+    "set": "group_6",
+    "time": "02:09",
+    "source_cue": 15
+  },
+  {
+    "front": "Placate",
+    "back": "to make somebody feel better",
+    "synonyms": [],
+    "notes": "Imagine. Somebody's very angry. If you placate them you make them feel better",
+    "set": "group_1",
+    "time": "03:09",
+    "source_cue": 22
+  },
+  {
+    "front": "Placid",
+    "back": "very calm",
+    "synonyms": [],
+    "notes": "Very tranquil think about a plastic cabin or Placid Lake",
+    "set": "group_4",
+    "time": "02:32",
     "source_cue": 18
+  },
+  {
+    "front": "Plastic",
+    "back": " flexible or able to be bent able to be persuaded, plastic can also mean fake",
+    "synonyms": [],
+    "notes": "think about a Barbie for example",
+    "set": "group_7",
+    "time": "02:18",
+    "source_cue": 15
+  },
+  {
+    "front": "Platitude",
+    "back": "Comment that is very trite with no meaning.",
+    "synonyms": [],
+    "notes": "It's a comment with no meaning, something we all say But we don't really mean it. For example, we often say let me know if there's anything I can do for you, ? Okay. Well you do my laundry and like nah, that wasn't serious about that",
+    "set": "group_7",
+    "time": "02:18",
+    "source_cue": 15
   },
   {
     "front": "Plotting",
@@ -941,12 +1763,39 @@
     "source_cue": 18
   },
   {
+    "front": "Polarized",
+    "back": "to push things to opposite extremes, like the political climate is very polarized and many countries",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_3",
+    "time": "04:09",
+    "source_cue": 31
+  },
+  {
+    "front": "Polemical",
+    "back": "a text or a work that is designed to give a really strong opinion",
+    "synonyms": [],
+    "notes": "It's designed to persuade but usually the opinions are quite strong",
+    "set": "group_4",
+    "time": "02:41",
+    "source_cue": 19
+  },
+  {
     "front": "Precarious",
     "back": "dangerous, think about your walking on a Ledge",
     "synonyms": [],
     "notes": "It's a very precarious thing because you could slip and fall. If you're a quirky person, you're very odd your idiosyncratic. You have a lot of quirks if you get repudiated, that means somebody is rejecting your idea or your behavior. If you have tact you're very polite, you're very nice person. You're very diplomatic. You're not borish, one of our previous words if it's a trifling matter, it's not important who cares. Why are we even talking about this? And then finally if it's a turbulent time, it's very volatile. It's very unpredictable. Who knows what's going on. In fact, I think a lot of you would agree we live in turbulent times right now",
     "set": "group_9",
     "time": "03:20",
+    "source_cue": 21
+  },
+  {
+    "front": "Precipitate",
+    "back": "to Cause something to happen or to bring to fruition or to materialize",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_4",
+    "time": "02:59",
     "source_cue": 21
   },
   {
@@ -986,6 +1835,42 @@
     "source_cue": 17
   },
   {
+    "front": "Proclivity",
+    "back": "a tendency or a likeness for something",
+    "synonyms": [],
+    "notes": "If you have a proclivity for apples, that means you often eat apples pure",
+    "set": "group_1",
+    "time": "03:17",
+    "source_cue": 23
+  },
+  {
+    "front": "Prodigal",
+    "back": "very wasteful expending resources in a very wasteful manner and then finally verbose which hopefully I'm not being because this is called prep Swift it means to talk a lot or to overtalk",
+    "synonyms": [],
+    "notes": "the return of the prodigal son",
+    "set": "group_3",
+    "time": "04:09",
+    "source_cue": 31
+  },
+  {
+    "front": "Profundity",
+    "back": "great wisdom great knowledge",
+    "synonyms": [],
+    "notes": "Think about Gandalf from Lord of the Rings for example",
+    "set": "group_4",
+    "time": "02:59",
+    "source_cue": 21
+  },
+  {
+    "front": "Profuse",
+    "back": "full of something, if it's profuse it's abundant",
+    "synonyms": [],
+    "notes": "It's there's a lot of it there",
+    "set": "group_8",
+    "time": "02:35",
+    "source_cue": 16
+  },
+  {
     "front": "Proliferate",
     "back": "something spreads very rapidly a species doesn't relate to species",
     "synonyms": [],
@@ -993,6 +1878,15 @@
     "set": "group_6",
     "time": "02:36",
     "source_cue": 18
+  },
+  {
+    "front": "Prophetic",
+    "back": "able to predict the future",
+    "synonyms": [],
+    "notes": "think about Nostradamus",
+    "set": "group_4",
+    "time": "03:08",
+    "source_cue": 22
   },
   {
     "front": "Prosaic",
@@ -1004,6 +1898,24 @@
     "source_cue": 18
   },
   {
+    "front": "Prudent",
+    "back": "smart",
+    "synonyms": [],
+    "notes": "It means wise it means hey, that was a good decision. Very prudent. Well done",
+    "set": "group_4",
+    "time": "03:17",
+    "source_cue": 23
+  },
+  {
+    "front": "Puerile",
+    "back": "immature",
+    "synonyms": [],
+    "notes": "acting like a child teenager",
+    "set": "group_1",
+    "time": "03:26",
+    "source_cue": 24
+  },
+  {
     "front": "Pugnacious",
     "back": "very aggressive very belligerent",
     "synonyms": [],
@@ -1013,13 +1925,31 @@
     "source_cue": 17
   },
   {
-    "front": "Refuse",
-    "back": "full of something, if it's profuse it's abundant",
+    "front": "Punctilious",
+    "back": "you're focusing too heavily on details",
     "synonyms": [],
-    "notes": "It's there's a lot of it there",
-    "set": "group_8",
-    "time": "02:35",
-    "source_cue": 16
+    "notes": "So you're very concerned with details and doing things the right way",
+    "set": "group_4",
+    "time": "03:17",
+    "source_cue": 23
+  },
+  {
+    "front": "Quixotic",
+    "back": "idealistic",
+    "synonyms": [],
+    "notes": "It's kind of the opposite of feasible, good idea but a little far out",
+    "set": "group_1",
+    "time": "03:26",
+    "source_cue": 24
+  },
+  {
+    "front": "Recondite",
+    "back": "very difficult to understand, obscure, abstruse, a recondite book for example",
+    "synonyms": [],
+    "notes": "a recondite book So one meaning is you're very moral. You're very you're an upstanding person you're very scrupulous, but I can mean you're quite careful you pay attention to details you're very meticulous. Tranquil is going to be a synonym of placid. It means calm relaxing peaceful. And then finally to",
+    "set": "group_4",
+    "time": "03:35",
+    "source_cue": 25
   },
   {
     "front": "Reproach",
@@ -1076,6 +2006,15 @@
     "source_cue": 20
   },
   {
+    "front": "Scrupulous",
+    "back": "So one meaning is you're very moral",
+    "synonyms": [],
+    "notes": "You're very you're an upstanding person you're very scrupulous",
+    "set": "group_4",
+    "time": "03:35",
+    "source_cue": 25
+  },
+  {
     "front": "Sedulous",
     "back": "very attentive to details very hard-working a sedgeless person",
     "synonyms": [],
@@ -1103,13 +2042,22 @@
     "source_cue": 26
   },
   {
-    "front": "Speech",
-    "back": "someone who sexist, maybe someone who looks down on women, but on the GRE what it means is overly nationalistic somebody who is a little bit too in love with their country and a little bit too nationalistic",
+    "front": "Specious",
+    "back": "fake or false",
     "synonyms": [],
-    "notes": "",
+    "notes": "So for example, If somebody has a specious argument, that's a fake argument or a false argument and believe it or not. Spurious has the exact same meaning. So",
     "set": "group_6",
-    "time": "00:59",
-    "source_cue": 7
+    "time": "02:36",
+    "source_cue": 18
+  },
+  {
+    "front": "Spendthrift",
+    "back": "Bad with money",
+    "synonyms": [],
+    "notes": "They're spending a lot of money like crazy",
+    "set": "group_1",
+    "time": "03:35",
+    "source_cue": 25
   },
   {
     "front": "Sporadic",
@@ -1148,6 +2096,15 @@
     "source_cue": 22
   },
   {
+    "front": "Subjective",
+    "back": "open to interpretation",
+    "synonyms": [],
+    "notes": "So maybe your opinion of the Mona Lisa is different than my opinion of the Mona Lisa. It's very subjective to",
+    "set": "group_6",
+    "time": "02:58",
+    "source_cue": 21
+  },
+  {
     "front": "Subvert",
     "back": "to undermine or to weaken",
     "synonyms": [],
@@ -1157,13 +2114,13 @@
     "source_cue": 22
   },
   {
-    "front": "Tenacious",
-    "back": "very determined dogged",
+    "front": "Taciturn",
+    "back": "to not say a lot",
     "synonyms": [],
-    "notes": "You never give up",
-    "set": "group_6",
-    "time": "02:09",
-    "source_cue": 15
+    "notes": "It's kind of the opposite of loquacious. It means to be very quiet",
+    "set": "group_1",
+    "time": "03:53",
+    "source_cue": 28
   },
   {
     "front": "Tendentious",
@@ -1191,6 +2148,15 @@
     "set": "group_6",
     "time": "03:37",
     "source_cue": 26
+  },
+  {
+    "front": "Tranquil",
+    "back": "It means calm relaxing peaceful",
+    "synonyms": [],
+    "notes": "synonym of placid.",
+    "set": "group_4",
+    "time": "03:35",
+    "source_cue": 25
   },
   {
     "front": "Transient",
@@ -1241,10 +2207,10 @@
     "front": "Utilitarian",
     "back": "very practical very useful",
     "synonyms": [],
-    "notes": "It's kind of the opposite of decorative and then finally vapid has a couple of definitions if you were to describe an idea as vapid, it doesn't have a lot of substance. Maybe there's not a lot of weight to it. If you were to describe a person as vapid, they're very superficial surface level that kind of thing",
-    "set": "group_8",
+    "notes": "It's kind of the opposite of decorative",
     "time": "03:41",
-    "source_cue": 23
+    "source_cue": 23,
+    "set": "group_8"
   },
   {
     "front": "Utterly",
@@ -1253,6 +2219,24 @@
     "notes": "Completely disgusting",
     "set": "group_5",
     "time": "03:43",
+    "source_cue": 24
+  },
+  {
+    "front": "Vacillate",
+    "back": "to basically go from one stance to another stance to not give a clear answer",
+    "synonyms": [],
+    "notes": "You're not really saying what's on your mind",
+    "set": "group_4",
+    "time": "03:56",
+    "source_cue": 28
+  },
+  {
+    "front": "Vapid",
+    "back": "if you were to describe an idea as vapid, it doesn't have a lot of substance. Maybe there's not a lot of weight to it. If you were to describe a person as vapid, they're very superficial",
+    "synonyms": [],
+    "notes": "surface level that kind of thing",
+    "set": "group_8",
+    "time": "02:18",
     "source_cue": 24
   },
   {
@@ -1271,6 +2255,24 @@
     "notes": "",
     "set": "group_6",
     "time": "04:04",
+    "source_cue": 29
+  },
+  {
+    "front": "Verbose",
+    "back": "To talk a lot or to overtalk",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_3",
+    "time": "04:09",
+    "source_cue": 31
+  },
+  {
+    "front": "Wary",
+    "back": "cautious",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_1",
+    "time": "03:59",
     "source_cue": 29
   },
   {
