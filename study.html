@@ -88,7 +88,6 @@
   #swap { margin-top: 18px; display: none; }
   #swap button { font-size: .85rem; padding: 6px 14px; color: var(--muted); }
   #file { display: none; }
-  #file-visible { display: block; }
 
   #editor { display:none; width:min(92vw,560px); margin:0 16px 24px; text-align:left; }
   #editor label { display:block; font-size:.78rem; color:#5c6270; margin:10px 0 4px; }
@@ -99,7 +98,11 @@
   #editor textarea { resize:vertical; min-height:60px; }
   #edit-actions { margin-top:12px; display:flex; align-items:center; gap:10px; }
   #save-status { font-size:.75rem; color:var(--accent); }
-  #set-picker { margin-top:10px; font:inherit; padding:6px; }
+  #set-picker { display: none; margin: 0 0 14px; font: inherit; padding: 6px; }
+
+  #btn-delete { font-size:.72rem; padding:4px 9px; color:var(--wrong); border-color:var(--wrong); }
+  #btn-back   { font-size:.78rem; padding:5px 10px; color:var(--muted); }
+  #btn-back:disabled, #controls button:disabled { opacity:.4; cursor:default; }
 </style>
 </head>
 <body>
@@ -108,18 +111,16 @@
 
   <div id="statusbar">
     <div id="stats"></div>
-    <div class="keys">space = flip &middot; 1 = missed &middot; 2 = got it</div>
+    <div class="keys">space = flip &middot; 1 = missed &middot; 2 = got it &middot; b = back &middot; e = edit &middot; d = delete</div>
   </div>
 
   <div id="loader">
     <p>Open your <strong>sets/</strong> folder to study <em>and</em> save edits.</p>
     <button id="btn-folder">Open sets folder…</button>
-    <select id="set-picker" style="display:none"></select>
-    <p style="font-size:.85rem;color:#5c6270">
-      Or load a single file (edits must be downloaded manually).
-    </p>
-    <input type="file" id="file-visible" accept=".json" />
+    <p class="fineprint">Or load a single file (edits must be downloaded manually).</p>
   </div>
+
+  <select id="set-picker"></select>
 
   <div id="card" tabindex="0" aria-label="Flashcard, press space to flip">
     <div id="front"></div>
@@ -127,9 +128,11 @@
   </div>
 
   <div id="controls">
+    <button id="btn-back" disabled>&larr; Back (b)</button>
     <button id="btn-wrong">Missed it (1)</button>
     <button id="btn-right">Got it (2)</button>
     <button id="btn-edit">Edit (e)</button>
+    <button id="btn-delete" title="Delete card from this set and master">Delete (d)</button>
   </div>
 
   <div id="editor">
@@ -153,7 +156,7 @@
 
     <div id="swap">
       <button id="btn-swap">Load a different set</button>
-      <input type="file" id="file" accept=".json" />
+      <input type="file" id="file" accept=".json" style="display:none" />
     </div>
 </main>
 
@@ -162,6 +165,7 @@
 // box 0 = missed/unseen, 1 = correct once, 2 = retired (correct twice)
 let cards = [], queue = [], current = null, flipped = false;
 let setName = "", scores = {}, dirHandle = null;
+let prev = null, resume = null, reviewing = false; 
 
 const $ = (id) => document.getElementById(id);
 const scoreKey = () => "vocab-scores:" + setName;
@@ -214,26 +218,26 @@ async function pickFolder() {
 
 // ---- loading a set (file input OR folder handle) ----
 function applyCards(data, name) {
-  if (!Array.isArray(data) || !data.length) { alert("That file has no cards."); return false; }
+  if (!Array.isArray(data) || !data.length) return alert("That file has no cards.");
   setName = name.replace(/\.json$/i, "");
   cards = data.map((c) => ({ ...c, box: 0 }));
   loadScores();
   $("set-name").textContent = " — " + setName + (dirHandle ? " (saving on)" : "");
-  $("loader").style.display = "none";
+  show("loader", false);
+  show("set-picker", !!dirHandle, "inline-block");   // dropdown = swap in folder mode
+  show("swap", !dirHandle);                          // file button = swap otherwise
   show("statusbar", true, "flex");
-  show("swap", true);
-  show("editor", false);                        // stays closed on load
+  show("editor", false);
   show("btn-download", !dirHandle, "inline-block");
   startSession();
-  return true;
 }
 
 function toggleEditor(forceOpen) {
   const el = $("editor");
   if (!el || !current) return;
-  const open = forceOpen === true ? true : el.style.display !== "block";
+  const open = forceOpen || el.style.display !== "block";
   el.style.display = open ? "block" : "none";
-  if (open) { fillEditor(); $("edit-back")?.focus(); }
+  if (open) { fillEditor(); $("edit-back").focus(); }
 }
 
 async function loadSet(file) {
@@ -250,14 +254,6 @@ async function loadFromFolder(name) {
   catch (e) { alert("Couldn't read " + name + ": " + e.message); }
 }
 
-// $("btn-folder").addEventListener("click", pickFolder);
-// $("set-picker").addEventListener("change", (e) => loadFromFolder(e.target.value));
-// $("file-visible").addEventListener("change", (e) => loadSet(e.target.files[0]));
-// $("file").addEventListener("change", (e) => { loadSet(e.target.files[0]); e.target.value = ""; });
-// $("btn-swap").addEventListener("click", () => {
-//   dirHandle ? $("set-picker").focus() : $("file").click();
-// });
-
 function on(id, evt, fn) {
   const el = $(id);
   if (el) el.addEventListener(evt, fn);
@@ -268,23 +264,26 @@ function show(id, visible, mode = "block") {
   if (el) el.style.display = visible ? mode : "none";
 }
 
-on("btn-folder",   "click",  pickFolder);
-on("set-picker",   "change", (e) => loadFromFolder(e.target.value));
-on("file-visible", "change", (e) => loadSet(e.target.files[0]));
-on("file",         "change", (e) => { loadSet(e.target.files[0]); e.target.value = ""; });
-on("btn-swap",     "click",  () => dirHandle ? $("set-picker").focus() : $("file").click());
-on("card",         "click",  flip);
-on("btn-right",    "click",  () => grade(true));
-on("btn-wrong",    "click",  () => grade(false));
-on("btn-restart",  "click",  startSession);
-on("btn-edit",     "click",  toggleEditor);
-on("btn-save",     "click",  saveEdit);
-on("btn-download", "click",  downloadSet);
+on("btn-folder",  "click",  pickFolder);
+on("set-picker",  "change", (e) => loadFromFolder(e.target.value));
+on("file",        "change", (e) => { loadSet(e.target.files[0]); e.target.value = ""; });
+on("btn-swap",    "click",  () => $("file").click());
+on("card",        "click",  flip);
+on("btn-right",   "click",  () => grade(true));
+on("btn-wrong",   "click",  () => grade(false));
+on("btn-back",    "click",  goBack);
+on("btn-delete",  "click",  deleteCurrent);
+on("btn-restart", "click",  startSession);
+on("btn-edit",    "click",  () => toggleEditor());
+on("btn-save",    "click",  saveEdit);
+on("btn-download","click",  downloadSet);
 
 // ---- session ----
 function startSession() {
   cards.forEach((c) => (c.box = 0));
   queue = shuffle([...cards]);
+  prev = resume = null; reviewing = false;
+  setReviewUI(false);
   $("done").style.display = "none";
   $("card").style.display = "flex";
   $("controls").style.display = "flex";
@@ -295,75 +294,117 @@ function next() {
   updateStats();
   if (!queue.length) {
     const missed = cards.filter((c) => c.box === 0);
-    if (missed.length) queue = shuffle(missed);   // second pass over misses
+    if (missed.length) queue = shuffle(missed);
     else return endSession();
   }
-  current = queue.shift();
-  flipped = false;
-  $("front").textContent = current.front;
+  reviewing = false;
+  showCard(queue.shift(), false);
+  setReviewUI(false);
+}
+
+function goBack() {
+  if (reviewing) {                       // second press returns to current card
+    reviewing = false;
+    showCard(resume, flipped);
+    return setReviewUI(false);
+  }
+  if (!prev || !current) return;
+  resume = current;
+  reviewing = true;
+  showCard(prev, true);                  // answer already given, so show the back
+  setReviewUI(true);
+}
+
+function showCard(card, revealBack) {
+  current = card;
+  flipped = !!revealBack;
+  $("front").textContent = card.front;
   renderBack();
-  try { fillEditor(); } catch (e) { console.warn("Editor unavailable:", e); }
+  fillEditor();
   show("editor", false);
-  $("back").style.visibility = "hidden";
-  $("card")?.focus();
+  $("back").style.visibility = flipped ? "visible" : "hidden";
+  $("card").focus();
+}
+
+// Locks grading/deleting while peeking at the previous card.
+function setReviewUI(on) {
+  const b = $("btn-back");
+  if (b) { b.textContent = on ? "Return \u2192" : "\u2190 Back"; b.disabled = !on && !prev; }
+  ["btn-wrong", "btn-right", "btn-delete"].forEach((id) => { const el = $(id); if (el) el.disabled = on; });
 }
 
 const val = (id, v) => { const el = $(id); if (el && v !== undefined) el.value = v; return el ? el.value : ""; };
 
 function fillEditor() {
   if (!current) return;
-  val("edit-back",  current.back || "");
-  val("edit-syns",  (current.synonyms || []).join(", "));
-  val("edit-notes", current.notes || "");
-  const s = $("save-status"); if (s) s.textContent = "";
+  $("edit-back").value  = current.back || "";
+  $("edit-syns").value  = (current.synonyms || []).join(", ");
+  $("edit-notes").value = current.notes || "";
+  $("save-status").textContent = "";
 }
 
 function renderBack() {
-  const el = $("back");
-  if (!el || !current) return;
-  el.innerHTML =
+  if (!current) return;
+  $("back").innerHTML =
     escapeHtml(current.back || "(no definition — press e to edit)") +
     (current.synonyms?.length
       ? '<div class="syns">Synonyms: ' + escapeHtml(current.synonyms.join(", ")) + "</div>" : "") +
-    (current.notes ? '<div class="syns">' + escapeHtml(current.notes) + "</div>" : "");
+    (current.notes ? '<div class="notes">' + escapeHtml(current.notes) + "</div>" : "");
 }
 
 async function saveEdit() {
   if (!current) return;
   current.back = $("edit-back").value.trim();
-  current.synonyms = $("edit-syns").value.split(",").map(s => s.trim()).filter(Boolean);
+  current.synonyms = $("edit-syns").value.split(",").map((s) => s.trim()).filter(Boolean);
   current.notes = $("edit-notes").value.trim();
   renderBack();
-  await persist(current);
+  await sync(current, "upsert");
 }
 
 // Writes the open set, then mirrors the same card into its counterpart file.
-async function persist(card) {
+const counterpart = (card) =>
+  setName === "master" ? (card.set ? card.set + ".json" : null) : "master.json";
+
+// Writes the open set, then mirrors or removes the card in its counterpart file.
+async function sync(card, mode) {
   const status = $("save-status");
-  if (!dirHandle) {
-    status.textContent = "saved in memory — click Download set";
-    return;
-  }
+  const verb = mode === "remove" ? "deleted" : "saved";
+  if (!dirHandle) { status.textContent = verb + " in memory — click Download set"; return; }
+  const other = counterpart(card);
   try {
     await writeJSON(setName + ".json", strip(cards));
-    const other = setName === "master"
-      ? (card.set ? card.set + ".json" : null)
-      : "master.json";
-    if (other) await patchFile(other, card);
-    status.textContent = "saved ✓ (" + setName + (other ? " + " + other : "") + ")";
-  } catch (e) {
-    status.textContent = "save failed: " + e.message;
-  }
+    if (other) {
+      let list;
+      try { list = await readJSON(other); } catch { list = []; }
+      if (Array.isArray(list)) {
+        const same = (c) => c.front.toLowerCase() === card.front.toLowerCase();
+        if (mode === "remove") list = list.filter((c) => !same(c));
+        else {
+          const hit = list.find(same);
+          if (hit) Object.assign(hit, { back: card.back, synonyms: card.synonyms, notes: card.notes });
+          else list.push(strip([card])[0]);
+        }
+        await writeJSON(other, list);
+      }
+    }
+    status.textContent = verb + " ✓ (" + setName + (other ? " + " + other : "") + ")";
+  } catch (e) { status.textContent = "failed: " + e.message; }
 }
 
-async function patchFile(name, card) {
-  let list;
-  try { list = await readJSON(name); } catch { list = []; }
-  if (!Array.isArray(list)) return;
-  const hit = list.find((c) => c.front.toLowerCase() === card.front.toLowerCase());
-  if (hit) Object.assign(hit, { back: card.back, synonyms: card.synonyms, notes: card.notes });
-  else list.push(strip([card])[0]);
-  await writeJSON(name, list);
+async function deleteCurrent() {
+  if (!current || reviewing) return;
+  const card = current;
+  if (!confirm('Delete "' + card.front + '" from ' + setName + ' and its counterpart?')) return;
+
+  cards = cards.filter((c) => c !== card);
+  queue = queue.filter((c) => c !== card);
+  if (prev === card) prev = null;
+  if (resume === card) resume = null;
+  delete scores[card.front]; saveScores();
+
+  await sync(card, "remove");
+  if (!cards.length) return endSession();
+  next();
 }
 
 function downloadSet() {
@@ -383,15 +424,17 @@ function flip() {
 }
 
 function grade(correct) {
-  if (!current) return;
+  if (!current || reviewing) return;
   if (!flipped) flip();
   record(current.front, correct);
   current.box = correct ? Math.min(current.box + 1, 2) : 0;
+  prev = current;
   setTimeout(next, correct ? 150 : 600);
 }
 
 function endSession() {
-  current = null;
+  current = null; reviewing = false; prev = resume = null;
+  setReviewUI(false);
   $("card").style.display = "none";
   $("controls").style.display = "none";
   $("done").style.display = "flex";
@@ -421,23 +464,18 @@ function escapeHtml(s) {
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
 
-// $("card").addEventListener("click", flip);
-// $("btn-right").addEventListener("click", () => grade(true));
-// $("btn-wrong").addEventListener("click", () => grade(false));
-// $("btn-restart").addEventListener("click", startSession);
-// $("btn-save").addEventListener("click", saveEdit);
-// $("btn-download").addEventListener("click", downloadSet);
-// $("btn-edit").addEventListener("click", () => $("edit-back").focus());
-
 document.addEventListener("keydown", (e) => {
   const typing = e.target.matches("input, textarea, select");
   if (typing && e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); return saveEdit(); }
   if (typing && e.key === "Escape") { e.target.blur(); return show("editor", false); }
   if (typing || !current) return;
   if (e.code === "Space") { e.preventDefault(); flip(); }
+  if (e.key.toLowerCase() === "b") { e.preventDefault(); return goBack(); }
+  if (reviewing) return;
   if (e.key === "1") grade(false);
   if (e.key === "2") grade(true);
   if (e.key.toLowerCase() === "e") { e.preventDefault(); toggleEditor(true); }
+  if (e.key.toLowerCase() === "d") { e.preventDefault(); deleteCurrent(); }
 });
 </script>
 </body>
