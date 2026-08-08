@@ -9,6 +9,20 @@
     "source_cue": 1
   },
   {
+    "front": "Abhor",
+    "back": "you just hate it",
+    "synonyms": [
+      "loathe",
+      "despise",
+      "abominate"
+    ],
+    "notes": "something, You, it's just awful. detest or regard with deep hatred. . She abhors cruelty in any form. That's a good person. Alright, moving on",
+    "set": "group_11",
+    "time": "00:16",
+    "source_cue": 2,
+    "confidence": 1
+  },
+  {
     "front": "Abjure",
     "back": "to renounce or go against",
     "synonyms": [],
@@ -338,6 +352,17 @@
     "source_cue": 9
   },
   {
+    "front": "Boisterous",
+    "back": "",
+    "synonyms": [
+      "animated"
+    ],
+    "notes": "So think about like a rowdy party. Boisterous, uh, energetic, noisy, and lively. Some Exuberant ebullient. The boisterous crowd cheered for their favorite team. Alright, moving on",
+    "set": "group_11",
+    "time": "00:36",
+    "source_cue": 4
+  },
+  {
     "front": "Bolster",
     "back": "to support or to provide Credence to so if you're going to bolster your argument, And maybe you provide corroborating evidence",
     "synonyms": [],
@@ -500,6 +525,29 @@
     "source_cue": 17
   },
   {
+    "front": "Chivalrous",
+    "back": "",
+    "synonyms": [
+      "gallant gallant",
+      "courteous",
+      "gentle"
+    ],
+    "notes": "So this comes from the word chivalry, which is a noun. Think about a knight in shining armor. So it means honorable or polite. It often has this connotation that it's towards women being polite towards women. Some He displayed chival risk behavior by holding the door open for her. That's nice. Next one is churlish. Churlish is literally the opposite of chival risk. It means rude or lacking good manners. Some synonyms are borish ungracious laish, I think is how you pronounce it. Uh, his churlish reply caught everyone off guard",
+    "set": "group_11",
+    "time": "00:44",
+    "source_cue": 5
+  },
+  {
+    "front": "Churlish",
+    "back": "rude or lacking good manners",
+    "synonyms": [],
+    "notes": "Churlish is literally the opposite of chival risk. . his churlish reply caught everyone off guard",
+    "set": "group_11",
+    "time": "01:11",
+    "source_cue": 8,
+    "confidence": 1
+  },
+  {
     "front": "Circumspect",
     "back": "you are very wary",
     "synonyms": [],
@@ -516,6 +564,19 @@
     "set": "group_7",
     "time": "00:19",
     "source_cue": 2
+  },
+  {
+    "front": "Clandestine",
+    "back": "",
+    "synonyms": [
+      "covert",
+      "furtive",
+      "stealthy"
+    ],
+    "notes": "So think about a James Bond movie or a spy movie. Clandestine. It means secretive, avoiding attention. Some GRE They held clandestine meetings to plan the surprise party. Do you guys like surprise parties? I don't know. I don't think I would like it that much. Next one is complacent. Uh, this is a feeling where you feel like you're better than other people or you don't need to improve. It means smug or self-Satisfied. Some synonyms are proud. Self-congratulatory, gloating. The team became complacent after their early successes. You can often see it in the noun form, which is complacency. Next word is cumbersome, uh, which is a great song by the way. Uh, it means large, heavy, slow, or complicated. As you can see in the picture, the guy's holding a big boulder on the back of his back, on the back of his back. Uh, some synonyms are unwieldy. Ungainly hefty. The old computer system was cumbersome and slow. Uh, you can see it sometimes in its verb form, which is to encumber somebody with something, you know, I am encumbered by my responsibilities or something like that",
+    "set": "group_11",
+    "time": "01:28",
+    "source_cue": 10
   },
   {
     "front": "Clangor",
@@ -570,6 +631,20 @@
     "set": "group_3",
     "time": "02:33",
     "source_cue": 18
+  },
+  {
+    "front": "Complacent",
+    "back": "smug or self-Satisfied",
+    "synonyms": [
+      "proud",
+      "Self-congratulatory",
+      "gloating"
+    ],
+    "notes": "this is a feeling where you feel like you're better than other people or you don't need to improve. . The team became complacent after their early successes. You can often see it in the noun form, which is complacency",
+    "set": "group_11",
+    "time": "01:48",
+    "source_cue": 12,
+    "confidence": 1
   },
   {
     "front": "Congenial",
@@ -716,6 +791,20 @@
     "source_cue": 23
   },
   {
+    "front": "Cumbersome",
+    "back": "large, heavy, slow, or complicated",
+    "synonyms": [
+      "unwieldy",
+      "Ungainly",
+      "hefty"
+    ],
+    "notes": "which is a great song by the way. As you can see in the picture, the guy's holding a big boulder on the back of his back, on the back of his back. . The old computer system was cumbersome and slow. you can see it sometimes in its verb form, which is to encumber somebody with something, I am encumbered by my responsibilities or something like that",
+    "set": "group_11",
+    "time": "02:14",
+    "source_cue": 15,
+    "confidence": 1
+  },
+  {
     "front": "Cursory",
     "back": "to do something without a lot of effort",
     "synonyms": [],
@@ -741,6 +830,18 @@
     "set": "group_7",
     "time": "00:28",
     "source_cue": 3
+  },
+  {
+    "front": "Debilitating",
+    "back": "",
+    "synonyms": [
+      "innervating in feeing",
+      "revitalizing the disease had a debilitating effect on him"
+    ],
+    "notes": "which comes from the verb to debilitate. It means to weaken or impair, you know, to weakening or impairing strength. Um, some I hope the g vocab is not having a debilitating effect on you. That would be not, that's not what we're going for here",
+    "set": "group_11",
+    "time": "02:37",
+    "source_cue": 18
   },
   {
     "front": "Debunk",
@@ -804,6 +905,19 @@
     "set": "group_9",
     "time": "00:49",
     "source_cue": 5
+  },
+  {
+    "front": "Deliberate",
+    "back": "to think over something carefully or to discuss it like, uh, you know, trying to come to a decision",
+    "synonyms": [
+      "ponder",
+      "contemplate",
+      "brood over"
+    ],
+    "notes": "not deliberate. That's the adjective. But the verb is to deliberate, Some The committee will deliberate on the matter before reaching a final decision. And of course, you often see it in its noun form of deliberation",
+    "set": "group_11",
+    "time": "03:03",
+    "source_cue": 21
   },
   {
     "front": "Demur",
@@ -941,6 +1055,19 @@
     "source_cue": 11
   },
   {
+    "front": "Droll",
+    "back": "the opposite of what you think it means when you first see the word drool",
+    "synonyms": [
+      "murir full",
+      "hilarious",
+      "humorous"
+    ],
+    "notes": "You can't help but assume dull, you know, DULL. But it's actually the opposite. It means amusing or funny in a quirky or unusual way. Some His droll anecdotes always made us chuckle. You might find it in its noun form called drollery, which again sounds like something that's bad, but it means just humor",
+    "set": "group_11",
+    "time": "03:26",
+    "source_cue": 24
+  },
+  {
     "front": "Dupe",
     "back": "to trick somebody or to Swindle them",
     "synonyms": [],
@@ -948,6 +1075,19 @@
     "set": "group_6",
     "time": "01:42",
     "source_cue": 12
+  },
+  {
+    "front": "Eccentric",
+    "back": "deviating from normal behavior",
+    "synonyms": [
+      "abnormal",
+      "aberrant",
+      "anomalous"
+    ],
+    "notes": "We have this picture that says, stay weird. Uh, some The artist was known for his eccentric dress sense. Think about lady Gaga and her meat dress that, what was that 10 years ago? Geez. Uh, you might see it in the noun form of eccentricity",
+    "set": "group_11",
+    "time": "03:59",
+    "source_cue": 28
   },
   {
     "front": "Edify",
@@ -1164,6 +1304,19 @@
     "set": "group_8",
     "time": "00:54",
     "source_cue": 5
+  },
+  {
+    "front": "Fractious",
+    "back": "you're overly aggressive",
+    "synonyms": [
+      "lucid",
+      "coherent",
+      "comprehensible"
+    ],
+    "notes": "Like, think about your fraction. You're cutting something, you're dividing it. So if somebody has a fractious personality, they're very difficult to control. They are quarrelsome and irritable and unruly. They're grouchy, irascible, intractable the fractious toddler through a tantrum in the store. I mean, that's kind of what toddlers are famous for, right? They're fractious behavior. Next one is limpid. Again, this means kind of the opposite of what you think it means. Limpid has almost a negative sounding connotation to it, but in reality it means clear, transparent, or easy to understand. I know words are weird. Some The limpid waters of the lake reflected the clear blue sky. The next one is moish. Again, kind of a word that you just have to study. It's a word that means you're overly sentimental not to be confused with hawkish, Moish means you're showing emotion in a overly sentimental, sentimental way. Um, some synonyms are c, cloying, saccharin, saccharin like sugar, sickly the movies moish ending left some audience members rolling their eyes. Alright, the next one is Oba. Think about the word to obey. The verb to obey. So obeyance means, uh, reverence for an individual or respect like you pay oba to the king or to the queen. Some synonyms are homage or homage. Adoration or veneration. The night paid oba to the queen. Oh, we just said that. The next one is ostentatious, which comes from the noun. Ostentation. It means extravagance like showing your wealth in kind of a tacky way. Like you're doing too much to try to show people you're rich. So it means showy or designed to impress. Some synonyms are pretentious, flamboyant, affected, affected with an A with an A, not with an E. Her ostentatious jewelry. Jewelry drew many envious glances. Ooh, that's kinda hard to say. Her ostentatious jewelry drew many envious glances. There we go. Alright, the next one is panacea. Panacea is a good thing. It's a cure all. It's a perfect cure for something. Like if we could find a panacea for cancer or Alzheimer's or something like that, that would be amazing. Some synonyms are cure all elixir nostri. There's no single panacea for the economic challenges we face. Yeah, that's probably true. Yeah, there's not gonna be one single cure all. It's probably gonna be a variety of things. Alright, the next one is perfunctory, which means to do something without enthusiasm, done without enthusiasm, something that you're not interested in doing. Some synonyms are cursory, desultory and superficial. For example, if you write your essay in a perfunctory manner, it's probably not gonna get a good grade. His handshake was perfunctory, lacking warmth. Okay, that's a weird sentence. Perilous. Perilous means dangerous, risky and hazardous, treacherous, precarious, insecure. The mountain climbers faced perilous conditions. You often see it in its noun form of peril. You know, P-E-R-I-L. Next word is pervasive. If something is pervasive, it's everywhere. It's just, it's spreading at an incredibly fast clip, spreading quickly in great numbers. Uh, some synonyms are prevalent, rife ubiquitous. The influence of technology is pervasive in modern society. I think all of us are probably addicted to the technology. It's pretty bad. Uh, you might say it in its noun form of pervasiveness",
+    "set": "group_11",
+    "time": "04:22",
+    "source_cue": 31
   },
   {
     "front": "Frivolous",
@@ -1454,6 +1607,20 @@
     "source_cue": 15
   },
   {
+    "front": "Limpid",
+    "back": "kind of the opposite of what you think it means",
+    "synonyms": [
+      "lucid",
+      "coherent",
+      "comprehensible"
+    ],
+    "notes": "Again, this Limpid has almost a negative sounding connotation to it, but in reality it means clear, transparent, or easy to understand. I know words are weird. . The limpid waters of the lake reflected the clear blue sky",
+    "set": "group_11",
+    "time": "04:40",
+    "source_cue": 33,
+    "confidence": 1
+  },
+  {
     "front": "Loathe",
     "back": "to strongly dislike even hate the",
     "synonyms": [],
@@ -1497,6 +1664,16 @@
     "set": "group_5",
     "time": "02:30",
     "source_cue": 16
+  },
+  {
+    "front": "Mawkish",
+    "back": "you're overly sentimental not to be confused with hawkish, which means you're overly aggressive",
+    "synonyms": [],
+    "notes": "Again, kind of a word that you just have to study. It's a word Moish means you're showing emotion in a overly sentimental, sentimental way. some synonyms are c, cloying, saccharin, saccharin like sugar, sickly the movies moish ending left some audience members rolling their eyes. Alright",
+    "set": "group_11",
+    "time": "05:04",
+    "source_cue": 36,
+    "confidence": 1
   },
   {
     "front": "Meticulous",
@@ -1601,6 +1778,21 @@
     "source_cue": 11
   },
   {
+    "front": "Obeyance",
+    "back": "The verb to obey",
+    "synonyms": [
+      "homage",
+      "homage",
+      "Adoration",
+      "veneration"
+    ],
+    "notes": "Think about the word to obey. The verb to obey. So obeyance means, reverence for an individual or respect like you pay oba to the king or to the queen. . The night paid oba to the queen. Oh, we just said that",
+    "set": "group_11",
+    "time": "05:31",
+    "source_cue": 39,
+    "confidence": 1
+  },
+  {
     "front": "Obsequious",
     "back": "to suck up to your boss or to suck up to someone in a position of authority",
     "synonyms": [],
@@ -1655,6 +1847,20 @@
     "source_cue": 14
   },
   {
+    "front": "Ostentatious",
+    "back": "extravagance like showing your wealth in kind of a tacky way",
+    "synonyms": [
+      "pretentious",
+      "flamboyant",
+      "affected"
+    ],
+    "notes": "which comes from the noun. Ostentation. Like you're doing too much to try to show people you're rich. So it means showy or designed to impress. . Jewelry drew many envious glances. Ooh, that's kinda hard to say. Her ostentatious jewelry drew many envious glances. There we go. Alright",
+    "set": "group_11",
+    "time": "05:52",
+    "source_cue": 41,
+    "confidence": 1
+  },
+  {
     "front": "Oust",
     "back": "to remove somebody from power",
     "synonyms": [],
@@ -1671,6 +1877,16 @@
     "set": "group_8",
     "time": "02:19",
     "source_cue": 14
+  },
+  {
+    "front": "Panacea",
+    "back": "Panacea is a good thing",
+    "synonyms": [],
+    "notes": "Panacea is a good thing. It's a cure all. It's a perfect cure for something. Like if we could find a panacea for cancer or Alzheimer's or something like that, that would be amazing. Some synonyms are cure all elixir nostri. There's no single panacea for the economic challenges we face. Yeah, that's probably true. Yeah, there's not gonna be one single cure all. It's probably gonna be a variety of t",
+    "set": "group_11",
+    "time": "06:21",
+    "source_cue": 44,
+    "confidence": 1
   },
   {
     "front": "Panache",
@@ -1709,6 +1925,26 @@
     "source_cue": 15
   },
   {
+    "front": "Perfunctory",
+    "back": "to do something without enthusiasm, done without enthusiasm, something that you're not interested in doing",
+    "synonyms": [],
+    "notes": "Some synonyms are cursory, desultory and superficial. For example, if you write your essay in a perfunctory manner, it's probably not gonna get a good grade. His handshake was perfunctory, lacking warmth. Okay, that's a weird sentence. Perilous",
+    "set": "group_11",
+    "time": "06:52",
+    "source_cue": 48,
+    "confidence": 1
+  },
+  {
+    "front": "Perilous",
+    "back": "dangerous, risky and hazardous, treacherous, precarious, insecure",
+    "synonyms": [],
+    "notes": "dangerous, risky and hazardous, treacherous, precarious, insecure. The mountain climbers faced perilous conditions. You often see it in its noun form of peril. P-E-R-I-L",
+    "set": "group_11",
+    "time": "07:10",
+    "source_cue": 50,
+    "confidence": 4
+  },
+  {
     "front": "Pertinacious",
     "back": "very determined dogged",
     "synonyms": [],
@@ -1716,6 +1952,20 @@
     "set": "group_6",
     "time": "02:09",
     "source_cue": 15
+  },
+  {
+    "front": "Pervasive",
+    "back": "If something is pervasive, it's everywhere",
+    "synonyms": [
+      "prevalent",
+      "rife",
+      "ubiquitous"
+    ],
+    "notes": "If something is pervasive, it's everywhere. It's just, it's spreading at an incredibly fast clip, spreading quickly in great numbers. . The influence of technology is pervasive in modern society. I think all of us are probably addicted to the technology. It's pretty bad. you might say it in its noun form of pervasiveness",
+    "set": "group_11",
+    "time": "07:23",
+    "source_cue": 51,
+    "confidence": 1
   },
   {
     "front": "Placate",
@@ -1797,6 +2047,34 @@
     "set": "group_4",
     "time": "02:59",
     "source_cue": 21
+  },
+  {
+    "front": "Preclude",
+    "back": "he likes spicy foods, right? If you look at this graphic, there's like a chain connecting the phone to the person's wrist, implying that they have a really strong predilection for their phone, which I'm sure a lot of us do",
+    "synonyms": [
+      "block impede",
+      "hinder his injury",
+      "precluded him from competing in the race"
+    ],
+    "notes": "Preclude really has nothing to do with like pre, uh, I guess that's not true because to preclude means to prevent something from occurring. So obviously you have to do it before. Okay, so I suppose you could think of it that way. Yeah. To preclude something means to kind of prevent something from happening. Some Next one is predilection. A predilection is like a tendency or a fondness for something, a preference or bias towards something. Uh, so some synonyms are fondness, partiality, penchant, or ponant. If you wanna use that French accent, he has a predilection for spicy foods, Next one is rapacious, uh, which means just greedy. I mean, imagine somebody's trying to like rape the land. You know, that's a common phrase. Someone tries to rape the land. So in this case, they're just trying to take all the resources and everything. So excessively greedy or grasping. Some synonyms are grasping. I just said that avaricious inquisitive, the rapacious corporation was always looking to expand regardless of the consequences. You might see it in the noun form of ity",
+    "set": "group_11",
+    "time": "07:52",
+    "source_cue": 54
+  },
+  {
+    "front": "Predilection",
+    "back": "he likes spicy foods, right? If you look at this graphic, there's like a chain connecting the phone to the person's wrist, implying that they have a really strong predilection for their phone, which I'm sure a lot of us do",
+    "synonyms": [
+      "fondness",
+      "partiality",
+      "penchant",
+      "or ponant"
+    ],
+    "notes": "A predilection is like a tendency or a fondness for something, a preference or bias towards something. so . If you wanna use that French accent, he has a predilection for spicy foods",
+    "set": "group_11",
+    "time": "08:16",
+    "source_cue": 57,
+    "confidence": 1
   },
   {
     "front": "Prescient",
@@ -1943,6 +2221,16 @@
     "source_cue": 24
   },
   {
+    "front": "Rapacious",
+    "back": "just greedy",
+    "synonyms": [],
+    "notes": "I mean, imagine somebody's trying to like rape the land. that's a common phrase. Someone tries to rape the land. So in this case, they're just trying to take all the resources and everything. So excessively greedy or grasping. Some synonyms are grasping. I just said that avaricious inquisitive, the rapacious corporation was always looking to expand regardless of the consequences. You might see it ",
+    "set": "group_11",
+    "time": "08:51",
+    "source_cue": 61,
+    "confidence": 1
+  },
+  {
     "front": "Recondite",
     "back": "very difficult to understand, obscure, abstruse, a recondite book for example",
     "synonyms": [],
@@ -1950,6 +2238,19 @@
     "set": "group_4",
     "time": "03:35",
     "source_cue": 25
+  },
+  {
+    "front": "Relish",
+    "back": "to take great pleasure or delight in something",
+    "synonyms": [
+      "adore",
+      "savor",
+      "rejoice in"
+    ],
+    "notes": "Not the pickles that you put on your hotdog, but it's the verb, Uh, some For example, you could relish a, a really good meal. You could relish a really good glass of wine. Uh, the the sentence that we have here is she relish the opportunity to showcase her skills. So she wanted to show them off. She enjoyed doing that",
+    "set": "group_11",
+    "time": "09:14",
+    "source_cue": 64
   },
   {
     "front": "Reproach",
@@ -1997,6 +2298,17 @@
     "source_cue": 19
   },
   {
+    "front": "Satirical",
+    "back": "",
+    "synonyms": [
+      "sarcastic"
+    ],
+    "notes": "Obviously this comes from satire, you know, like the onion, you know that newspaper on the online the onion articles. Uh, it means using humor or irony to criticize. So some Sardonic scornful, the satirical play, poked fun at societal norms. If you're looking for the best example of satire, you definitely wanna check out, uh, the Onion at online newspaper. Check it out",
+    "set": "group_11",
+    "time": "09:48",
+    "source_cue": 68
+  },
+  {
     "front": "Scant",
     "back": "existing in a small quantity meager not abundant School",
     "synonyms": [],
@@ -2024,6 +2336,30 @@
     "source_cue": 25
   },
   {
+    "front": "Sham",
+    "back": "fake or false or not genuine",
+    "synonyms": [
+      "bogus",
+      "spurious",
+      "and fraudulent"
+    ],
+    "notes": "You know, the whole thing was a sham. It was just fake. Uh, some The man pedaled sham remedies to a gullible clientele. Now sham is a word that can be both a noun and an adjective. So keep that in mind",
+    "set": "group_11",
+    "time": "10:14",
+    "source_cue": 71
+  },
+  {
+    "front": "Skirt",
+    "back": "",
+    "synonyms": [
+      "evade"
+    ],
+    "notes": "Again, not the clothing item. That would be too easy. It means the verb to go around or avoid something. Some Sidesteps circumvent. He skirted the difficult question by changing the topic. I think we're getting near the end here. Three more. Uh, so the third to last one is sluggish. This one, you can guess the meaning. Think about a slug. It's very slow, right? So sluggish means lacking energy, slow and listless. Some synonyms are inert, orpi and lethargic after a large meal. Like at Thanksgiving, he felt sluggish and ready for a nap. The second to last one is Spartan, which kind of coincides or matches with the idea of the Spartan warrior as long as you know that they really, uh, hated luxury and they like to lead a very simple live, uh, a very simple life. Lives, I think lives. Um, so in this case, Spartan means marked by simplicity or frugality. So very simple. Uh, if you look at the diagram here, it's just a plain room. There's no furniture. Some synonyms are austere, stringent, and acetic or acetic. The monk's room was spartan with only essential items. And then finally the last word is truculent. Again, you can Think about this as a truck like coming at you. Truant means aggressive, aggressively combative like you always wanna fight. Some synonyms are ignatious, bellicose and obstreperous. I don't know if I said that correctly. The truculent student constantly challenge the teacher's authority and then you might encounter it in its noun form of truculence. Everybody that is group 11. I hope you enjoyed it",
+    "set": "group_11",
+    "time": "10:33",
+    "source_cue": 73
+  },
+  {
     "front": "Skullduggery",
     "back": "kind of trickery or bad behave your or mouthfeasance, typically to kind of gain something to your advantage but It's kind of illegal or at least unethical",
     "synonyms": [],
@@ -2033,6 +2369,19 @@
     "source_cue": 21
   },
   {
+    "front": "Sluggish",
+    "back": "lacking energy, slow and listless",
+    "synonyms": [
+      "inert",
+      "orpi"
+    ],
+    "notes": "This one, you can guess the meaning. Think about a slug. It's very slow, right? So sluggish",
+    "set": "group_11",
+    "time": "10:50",
+    "source_cue": 75,
+    "confidence": 1
+  },
+  {
     "front": "Soporific",
     "back": "sleep inducing so if it's a soporific class, it means you want to sleep in it",
     "synonyms": [],
@@ -2040,6 +2389,22 @@
     "set": "group_7",
     "time": "03:59",
     "source_cue": 26
+  },
+  {
+    "front": "Spartan",
+    "back": "marked by simplicity or frugality",
+    "synonyms": [
+      "austere",
+      "stringent",
+      "and",
+      "acetic",
+      "acetic"
+    ],
+    "notes": "which kind of coincides or matches with the idea of the Spartan warrior as long as that they really, hated luxury and they like to lead a very simple live, a very simple life. Lives, I think lives. so in this case, Spartan So very simple. if you look at the diagram here, it's just a plain room. There's no furniture. . And then finally",
+    "set": "group_11",
+    "time": "11:08",
+    "source_cue": 77,
+    "confidence": 1
   },
   {
     "front": "Specious",
@@ -2175,6 +2540,20 @@
     "set": "group_8",
     "time": "03:32",
     "source_cue": 22
+  },
+  {
+    "front": "Truculent",
+    "back": "aggressive, aggressively combative like you always wanna fight",
+    "synonyms": [
+      "ignatious",
+      "bellicose",
+      "obstreperous"
+    ],
+    "notes": "Again, you can Think about this as a truck like coming at you. Truant . The truculent student constantly challenge the teacher's authority and then you might encounter it in its noun form of truculence. Everybody that is group 11. I hope you enjoyed it",
+    "set": "group_11",
+    "time": "11:48",
+    "source_cue": 82,
+    "confidence": 1
   },
   {
     "front": "Ubiquitous",
