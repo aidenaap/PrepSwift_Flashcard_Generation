@@ -1,0 +1,408 @@
+[
+  {
+    "front": "Alienate",
+    "back": "To Isolate",
+    "synonyms": [],
+    "notes": "to make somebody feel like an alien, right? Make them feel different",
+    "set": "group_15",
+    "time": "00:35",
+    "source_cue": 4,
+    "confidence": 1
+  },
+  {
+    "front": "Apathy",
+    "back": "Lack of interest towards something",
+    "synonyms": [
+      "Indifference",
+      "Passivity",
+      "Phlegm"
+    ],
+    "notes": "The team's losing streak led to apathy among the fans.",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
+  },
+  {
+    "front": "Apropos",
+    "back": "appropriate to the situation",
+    "synonyms": [
+      "pertinent",
+      "apt"
+    ],
+    "notes": "which I think we can all agree is fun to say. the quote she used in her speech was apropos for the current events, which means it was fitting.",
+    "set": "group_15",
+    "time": "01:20",
+    "source_cue": 9,
+    "confidence": 1
+  },
+  {
+    "front": "Apt",
+    "back": "1. Suitable, 2. Skilled, 3. Likely to do",
+    "synonyms": [
+      "Applicable",
+      "Adept",
+      "Liable"
+    ],
+    "notes": "Documentary was an apt choice for the history class.",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
+  },
+  {
+    "front": "Cloak",
+    "back": "to, hide something to disguise something",
+    "synonyms": [
+      "veil",
+      "shroud",
+      "Gainsay",
+      "mask"
+    ],
+    "notes": "to, hide something to disguise something. As you can see in this image here, the spy used a fake identity to cloak his true intentions",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
+  },
+  {
+    "front": "Consensus",
+    "back": "General agreement among a group",
+    "synonyms": [
+      "concord",
+      "accord",
+      "harmony",
+      "Distort"
+    ],
+    "notes": "The group reached a consensus after much debate You might see it in the verb form of consent. To consent to something means to agree to something",
+    "set": "group_15",
+    "time": "02:47",
+    "source_cue": 19,
+    "confidence": 1
+  },
+  {
+    "front": "Distort",
+    "back": "Give a false or misleading account",
+    "synonyms": [
+      "manipulate",
+      "skew",
+      "warp"
+    ],
+    "notes": "Think about those fun house mirrors where they either make you look really tall or kind of like short and stout, but that's not really how we look.",
+    "set": "group_15",
+    "time": "03:01",
+    "source_cue": 21,
+    "confidence": 4
+  },
+  {
+    "front": "Divergent",
+    "back": "going in two different directions, growing further apart",
+    "synonyms": [
+      "disparate",
+      "antithetical",
+      "clashing"
+    ],
+    "notes": "just means different. it comes from the verb to diverge. . ",
+    "set": "group_15",
+    "time": "03:37",
+    "source_cue": 26,
+    "confidence": 5
+  },
+  {
+    "front": "Elated",
+    "back": "Immensely happy or proud",
+    "synonyms": [
+      "ecstatic",
+      "Jubilant",
+      "euphoric"
+    ],
+    "notes": "you're super happy, immensely happy, you're proud. She was elated after getting the promotion.",
+    "set": "group_15",
+    "time": "04:09",
+    "source_cue": 30,
+    "confidence": 4
+  },
+  {
+    "front": "Enchant",
+    "back": "capture the attention, to charm",
+    "synonyms": [
+      "Captivate",
+      "Dazzle"
+    ],
+    "notes": "Music seemed to enchant her, as she lost herself in it's melody",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
+  },
+  {
+    "front": "Entrenched",
+    "back": "Firmly engrained, unlikely to change",
+    "synonyms": [
+      "rooted",
+      "indelible",
+      "immutable"
+    ],
+    "notes": "Imagine you have a trench and you're like stuck in the trench or something, and you can't move so firmly ingrained, unlikely to change.",
+    "set": "group_15",
+    "time": "04:49",
+    "source_cue": 34,
+    "confidence": 1
+  },
+  {
+    "front": "Exotic",
+    "back": "Foreign in an exciting way",
+    "synonyms": [
+      "striking",
+      "unconventional",
+      "peculiar"
+    ],
+    "notes": "Exotic Take for example, like Hawaii, right? For a lot of people, Hawaii is an exotic place, it's different. ",
+    "set": "group_15",
+    "time": "05:26",
+    "source_cue": 39,
+    "confidence": 1
+  },
+  {
+    "front": "Exploitative",
+    "back": "Take advantage of someone unfairly",
+    "synonyms": [
+      "predatory",
+      "opportunistic",
+      "extortionate"
+    ],
+    "notes": "to essentially just hurt things hurt people take advantage of people take advantage of the world.",
+    "set": "group_15",
+    "time": "06:13",
+    "source_cue": 45,
+    "confidence": 4
+  },
+  {
+    "front": "Foreseeable",
+    "back": "Able to be predicted or expected",
+    "synonyms": [
+      "anticipated",
+      "projected",
+      "presumably"
+    ],
+    "notes": "You're able to predict something or if something is able to be predicted or expected, I mean, for example, rain is foreseeable. ",
+    "set": "group_15",
+    "time": "06:32",
+    "source_cue": 47,
+    "confidence": 5
+  },
+  {
+    "front": "Forsake",
+    "back": "Abandon or give up completely",
+    "synonyms": [
+      "shun",
+      "renounce"
+    ],
+    "notes": "He decided to forsake his old habits",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
+  },
+  {
+    "front": "Gratify",
+    "back": "to please or satisfy",
+    "synonyms": [
+      "gladden",
+      "indulge"
+    ],
+    "notes": "Seeing his students succeed was enough to gratify the old teacher",
+    "set": "group_15",
+    "time": "07:38",
+    "source_cue": 54,
+    "confidence": 5
+  },
+  {
+    "front": "Heed",
+    "back": "Mind or regard with care, pay attention",
+    "synonyms": [
+      "Mind",
+      "Consider"
+    ],
+    "notes": "The hiker failed to heed warnings about the dangerous trail",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
+  },
+  {
+    "front": "Judicious",
+    "back": "Characterized by good judgement",
+    "synonyms": [
+      "Prudent",
+      "Shrewd",
+      "Canny"
+    ],
+    "notes": "In handling the dispute, her judicious approach was appreciated by all parties involved.",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
+  },
+  {
+    "front": "Lucid",
+    "back": "clear and easy to understand",
+    "synonyms": [
+      "intelligible",
+      "cogent",
+      "articulate",
+      "pertinent"
+    ],
+    "notes": "She's like, gotcha. I understand the explanation was lucid and concise.",
+    "set": "group_15",
+    "time": "08:50",
+    "source_cue": 63,
+    "confidence": 4
+  },
+  {
+    "front": "Pertinent",
+    "back": "on topic, suitable, important or relevant",
+    "synonyms": [],
+    "notes": "So she provided data pertinent to the case, shedding light on the mystery.",
+    "set": "group_15",
+    "time": "09:22",
+    "source_cue": 66,
+    "confidence": 4
+  },
+  {
+    "front": "Propriety",
+    "back": "Conformity to proper behavior",
+    "synonyms": [
+      "Decorum",
+      "Etiquette"
+    ],
+    "notes": "Looks like proper. Think like, oh, this is proper behavior. You can see that this young person is walking this, older lady across the street, showing a lot of propriety in the royal court. One had to act with the utmost propriety. Some synonyms are decorum, etiquette, discretion, discretion's also one of our words, it c",
+    "set": "group_15",
+    "time": "09:48",
+    "source_cue": 69,
+    "confidence": 5
+  },
+  {
+    "front": "Scintillating",
+    "back": "Impressively clever, exciting, amusing",
+    "synonyms": [
+      "Vivacious",
+      "Dazzling"
+    ],
+    "notes": "really bright, like in the sense that it attracts your attention",
+    "set": "group_15",
+    "time": "10:23",
+    "source_cue": 73,
+    "confidence": 4
+  },
+  {
+    "front": "Sensational",
+    "back": "Exaggerated for effect",
+    "synonyms": [
+      "Overdramatized",
+      "Lurid",
+      "Melodramatic"
+    ],
+    "notes": "The magazine is known for its sensational headlines",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
+  },
+  {
+    "front": "Sophisticated",
+    "back": "Experienced, worldly, cultured",
+    "synonyms": [
+      "Cosmopolitan",
+      "Cultivated"
+    ],
+    "notes": "His sophisticated taste in art and music suggested a worldly sensibility",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
+  },
+  {
+    "front": "Strife",
+    "back": "Conflict or struggle",
+    "synonyms": [
+      "friction",
+      "discord",
+      "dissension"
+    ],
+    "notes": "like fighting if there's a lot of strife in a country that's not good",
+    "set": "group_15",
+    "time": "11:45",
+    "source_cue": 82,
+    "confidence": 5
+  },
+  {
+    "front": "Understated",
+    "back": "expressed in subtle, restrained manners",
+    "synonyms": [
+      "reserved",
+      "modest",
+      "discreet",
+      "unscrupulous"
+    ],
+    "notes": "You can kind of know the meaning of this just by the word. If you state something and then you under it, it's like you're going below what you should. So this As you can see, this birthday party is very understated because all we have is one balloon and a happy birthday sign. That's it. this is a very understated party. His understated charm was often more appealing than overt gestures. . So to ha",
+    "set": "group_15",
+    "time": "12:06",
+    "source_cue": 84,
+    "confidence": 5
+  },
+  {
+    "front": "Unscrupulous",
+    "back": "Without moral principles",
+    "synonyms": [
+      "Amoral",
+      "Reprobate",
+      "Shameless"
+    ],
+    "notes": "The unscrupulous merchant was known to overcharge tourists.",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
+  },
+  {
+    "front": "Veracity",
+    "back": "Conformity to truth or accuracy",
+    "synonyms": [
+      "exactness",
+      "authenticity",
+      "fidelity"
+    ],
+    "notes": "The journalist questioned the veracity of the article.",
+    "set": "group_15",
+    "time": "12:56",
+    "source_cue": 90,
+    "confidence": 4
+  },
+  {
+    "front": "Virulent",
+    "back": "extremely hostile or malicious",
+    "synonyms": [
+      "Malevolent",
+      "Spiteful"
+    ],
+    "notes": "The article had a virulent tone, attacking everyone with a different opinion.",
+    "set": "group_15",
+    "time": "13:20",
+    "source_cue": 92,
+    "confidence": 5
+  },
+  {
+    "front": "Volatile",
+    "back": "Likely to change unpredictably",
+    "synonyms": [
+      "explosive",
+      "turbulent"
+    ],
+    "notes": "You can look at this poor guy trying to walk on the red arrow. The situation at the border remained volatile with tensions rising daily.",
+    "set": "group_15",
+    "time": "14:00",
+    "source_cue": 96,
+    "confidence": 2
+  }
+]

@@ -1,0 +1,410 @@
+[
+  {
+    "front": "Antedate",
+    "back": "Occur before something in time",
+    "synonyms": [
+      "Precede"
+    ],
+    "notes": "And anti So this means occur before. So dinosaurs were definitely before cavemen. Dinosaurs died out 65 million years ago. recent estimates about human ancestors are more like 200,000, 400,000 years, something like that. His journal injury anate the official records",
+    "set": "group_16",
+    "time": "00:27",
+    "source_cue": 3,
+    "confidence": 1
+  },
+  {
+    "front": "Banish",
+    "back": "Expel from a place, get rid of",
+    "synonyms": [
+      "extradite",
+      "exile",
+      "dispel"
+    ],
+    "notes": "",
+    "set": "group_16",
+    "time": "00:58",
+    "source_cue": 6,
+    "confidence": 1
+  },
+  {
+    "front": "Bridle",
+    "back": "Control or restrain something",
+    "synonyms": [
+      "Curb",
+      "Check"
+    ],
+    "notes": "Bridled her anger and responded calmly",
+    "set": "group_16",
+    "time": "01:19",
+    "source_cue": 9,
+    "confidence": 1
+  },
+  {
+    "front": "Comply",
+    "back": "Obey someone's rules or wishes",
+    "synonyms": [
+      "consent to",
+      "adhere to"
+    ],
+    "notes": "The toys do not comply with safety guidelines",
+    "set": "group_16",
+    "time": "01:45",
+    "source_cue": 12,
+    "confidence": 1
+  },
+  {
+    "front": "Crestfallen",
+    "back": "Disappointed, dispirited, depressed",
+    "synonyms": [
+      "downhearted",
+      "dejected",
+      "glum"
+    ],
+    "notes": "He looked crestfallen after hearing the results",
+    "set": "group_16",
+    "time": "02:37",
+    "source_cue": 18,
+    "confidence": 1
+  },
+  {
+    "front": "Curtail",
+    "back": "Restrict or limit, decrease in quantity",
+    "synonyms": [
+      "curb",
+      "reign in",
+      "truncate"
+    ],
+    "notes": "If you look at the, The speed limit sign, as you can see it's curtailing speed. It's restricting or limiting the speed. It can also Where on earth is there a speed limit of five miles per hour? That's like, that's like might as well get out and walk, right? She had to curtail her shopping habits due to financial constraints. That's always a, a tough habit to break. . So bridal would be another syn",
+    "set": "group_16",
+    "time": "02:52",
+    "source_cue": 20,
+    "confidence": 1
+  },
+  {
+    "front": "Elucidate",
+    "back": "Make clear, clarify or shed light on",
+    "synonyms": [
+      "illuminate",
+      "explicate",
+      "unravel"
+    ],
+    "notes": "To elucidate something means to make it clear, clarify or shed light on. He provided examples to elucidate his point",
+    "set": "group_16",
+    "time": "03:21",
+    "source_cue": 24,
+    "confidence": 1
+  },
+  {
+    "front": "Evade",
+    "back": "avoid or escape from somebody",
+    "synonyms": [
+      "elude"
+    ],
+    "notes": "avoid or escape from somebody. Look at this, look at this prisoner running his ass off trying to get away. He amazingly evaded more than 30 police officers. . You might see it in the noun form of evasion. That's a pretty common form of the word actually",
+    "set": "group_16",
+    "time": "03:42",
+    "source_cue": 27,
+    "confidence": 5
+  },
+  {
+    "front": "Feckless",
+    "back": "Without skill or competence",
+    "synonyms": [
+      "hopeless",
+      "ineffectual",
+      "inept"
+    ],
+    "notes": "A person who is feckless lacks skill or competence",
+    "set": "group_16",
+    "time": "04:06",
+    "source_cue": 29,
+    "confidence": 1
+  },
+  {
+    "front": "Fester",
+    "back": "Worsen, especially due to lack of attention",
+    "synonyms": [
+      "wrinkle",
+      "chafe",
+      "smolder"
+    ],
+    "notes": "Two contexts. The first is like a wound on your body. If you don't get antibiotics or you don't have proper treatment, the wound can get worse, especially if the bacterial, the bacteria gets into it. But it can also refer to like a problem or a situation. If you don't solve a problem or solve a situation, it can fester, Old wounds fester if not addressed",
+    "set": "group_16",
+    "time": "04:31",
+    "source_cue": 32,
+    "confidence": 1
+  },
+  {
+    "front": "Iconoclastic",
+    "back": "Challenging or overthrowing beliefs",
+    "synonyms": [
+      "harmonized",
+      "square",
+      "syncretize"
+    ],
+    "notes": "The way that I remember this is I want you to think about an icon. Or it can even Like we need to reconcile the discrepancy, which means like, figure out why this seems to be a paradox. yeah",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
+    "front": "Immure",
+    "back": "Imprison or isolate someone",
+    "synonyms": [
+      "Confine",
+      "Incarcerate",
+      "Detain"
+    ],
+    "notes": "The princess was immured in the castle",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
+    "front": "Improvise",
+    "back": "Create something spontaneously",
+    "synonyms": [
+      "Extemporize",
+      "Ad lib",
+      "Contrive"
+    ],
+    "notes": "When the script was lost, the actor decided to improvise",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
+    "front": "Inhibit",
+    "back": "Make difficult to accomplish",
+    "synonyms": [],
+    "notes": "Fear can inhibit one from taking risks",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
+    "front": "Inscrutable",
+    "back": "Not easily understood, mysterious",
+    "synonyms": [
+      "enigmatic",
+      "impenetrable",
+      "cryptic"
+    ],
+    "notes": "His expressions were inscrutable, making it hard to predict his next move",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
+    "front": "Lionize",
+    "back": "Treat someone as a celebrity or hero",
+    "synonyms": [
+      "exalt",
+      "venerate"
+    ],
+    "notes": "The artist was lionized after his groundbreaking exhibition",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
+    "front": "Monotonous",
+    "back": "Lacking in variety, repetitively dull",
+    "synonyms": [
+      "Tedious",
+      "wearisome"
+    ],
+    "notes": "His monotonous voice put everyone to sleep",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
+    "front": "Peculiar",
+    "back": "Strange, unusual, or surprising",
+    "synonyms": [
+      "Uncanny",
+      "anomalous",
+      "idiosyncratic"
+    ],
+    "notes": "There's a peculiar smell coming from the kitchen",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
+    "front": "Premeditate",
+    "back": "Consider or plan beforehand",
+    "synonyms": [
+      "conspire",
+      "scheme",
+      "orchestrate"
+    ],
+    "notes": "The theft was clearly premeditated",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
+    "front": "Profligate",
+    "back": "Inclined to waste resources",
+    "synonyms": [
+      "improvident",
+      "prodigal",
+      "thriftless"
+    ],
+    "notes": "His profligate spending on luxury cars and lavish vacations soon left him in financial ruin",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
+    "front": "Reconcile",
+    "back": "Bring back or return to harmony",
+    "synonyms": [
+      "harmonize",
+      "square",
+      "syncretize"
+    ],
+    "notes": "She tried to reconcile her siblings after their disagreement",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
+    "front": "Refine",
+    "back": "to purify, to make something more pure or to improve something, just to make something better",
+    "synonyms": [
+      "purify",
+      "distill",
+      "hone"
+    ],
+    "notes": "something which has a lot of different definitions, but in essence it just She refined her skills by practicing daily. We often encourage you to work on your GRE strategies and refine them on a pretty much daily basis. So I'm sure you're familiar with this word",
+    "set": "group_16",
+    "time": "10:35",
+    "source_cue": 79,
+    "confidence": 1
+  },
+  {
+    "front": "Relinquish",
+    "back": "to stop smoking, give it up",
+    "synonyms": [
+      "restive",
+      "fidgety",
+      "anxious"
+    ],
+    "notes": "to stop smoking, give it up. It doesn't have to be smoking, it could be anything. ? And that's why it's often used to describe, animals like horses. Like if a horse hears something that it doesn't like, it'll like jump. ? So the skittish kitten there, there's an example. The skittish kitten darted under the couch at the slightest sound",
+    "set": "group_16",
+    "time": "11:14",
+    "source_cue": 83,
+    "confidence": 4
+  },
+  {
+    "front": "Ruminate",
+    "back": "Meditate or reflect, ponder over",
+    "synonyms": [
+      "contemplate",
+      "mull over"
+    ],
+    "notes": "She ruminated on the feedback she received",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
+    "front": "Skittish",
+    "back": "Easily scared, timid, difficult to control",
+    "synonyms": [
+      "restive",
+      "fidgety"
+    ],
+    "notes": "The skittish kitten darted under the couch at the slightest sound",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
+    "front": "Superfluous",
+    "back": "is more than that is necessary, excessuve",
+    "synonyms": [
+      "redundant",
+      "Expendable",
+      "surplus"
+    ],
+    "notes": "Who needs this much dessert? This, this much dessert is superfluous, right? Cutting out superfluous information made the report more, more coherent",
+    "set": "group_16",
+    "time": "12:31",
+    "source_cue": 93,
+    "confidence": 1
+  },
+  {
+    "front": "Synoptic",
+    "back": "to give a shorter account of something to like summarize it",
+    "synonyms": [
+      "abridged",
+      "condensed",
+      "epitomized",
+      "thorough"
+    ],
+    "notes": "comes from the word synopsis. And if you read a synopsis, The synoptic report highlighted the main points of the project. . this is a TOEFL word, right? We know what this means. Just very careful, very detail oriented. a thorough analysis of the data was conducted. Yeah, this one's a pretty easy one. Some synonyms are rigorous, exhaustive, scrupulous",
+    "set": "group_16",
+    "time": "13:05",
+    "source_cue": 97,
+    "confidence": 5
+  },
+  {
+    "front": "Thorough",
+    "back": "Careful, concerning every detail",
+    "synonyms": [
+      "rigorous",
+      "exhaustive",
+      "scrupulous"
+    ],
+    "notes": "A thorough analysis of the data was conducted",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
+    "front": "Visionary",
+    "back": "somebody who has kind of quixotic ideas, ideas that are not very realistic or practical",
+    "synonyms": [
+      "inventive",
+      "utopian",
+      "quixotic"
+    ],
+    "notes": "So visionary can kind of have two connotations. It can be very positive. If somebody's a visionary, they're kind of thinking about a future that's maybe better people. There's no poverty, global warming's not a thing. It's a visionary. But it can also His visionary ideas often challenge the status quo",
+    "set": "group_16",
+    "time": "13:41",
+    "source_cue": 101,
+    "confidence": 5
+  },
+  {
+    "front": "Vociferous",
+    "back": "expressing opinions or feelings",
+    "synonyms": [
+      "vehement",
+      "uninhibited",
+      "outspoken",
+      "Alright"
+    ],
+    "notes": "expressing opinions or feelings. Forcefully, vociferous. That's kind of fun to say. The vociferous debate continued for hours. Oops, sorry. Sorry if you heard that, that was from my computer. That kind of scared me. I I was a little skittish with that right there. . Hope you guys enjoyed it",
+    "set": "group_16",
+    "time": "14:12",
+    "source_cue": 104,
+    "confidence": 2
+  }
+]
