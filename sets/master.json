@@ -9,6 +9,19 @@
     "source_cue": 1
   },
   {
+    "front": "Abet",
+    "back": "Assist, usually in wrongdoing",
+    "synonyms": [
+      "back",
+      "colllude with"
+    ],
+    "notes": "This word is usually used with criminals, like to abet somebody with a crime, but usually what But again, see how it says usually in wrongdoing, . The thief in escaping. Sometimes if you hear like a, like a crime TV show, they'll talk about aiding and abetting a criminal, and that's kind of where that word sticks in my brain",
+    "set": "group_18",
+    "time": "00:21",
+    "source_cue": 2,
+    "confidence": 1
+  },
+  {
     "front": "Abhor",
     "back": "you just hate it",
     "synonyms": [
@@ -59,6 +72,48 @@
     "source_cue": 0
   },
   {
+    "front": "Accessible",
+    "back": "clear, capable of being understood",
+    "synonyms": [
+      "comprehensible",
+      "Penetrable",
+      "fathomable"
+    ],
+    "notes": "Accessible Obviously if you say the glass is accept accessible, that means you can grab it on the counter or whatever. But in an academic sense, it's more about being able to understand something. the author's writing style is accessible to many readers. For example",
+    "set": "group_18",
+    "time": "00:55",
+    "source_cue": 6,
+    "confidence": 1
+  },
+  {
+    "front": "Acclaim",
+    "back": "Zealous approval, praise with approval",
+    "synonyms": [
+      "Tribute",
+      "Approbation",
+      "Ovation"
+    ],
+    "notes": "The young author's debut novel received widespread acclaim.",
+    "set": "group_17",
+    "time": "00:44",
+    "source_cue": 5,
+    "confidence": 5
+  },
+  {
+    "front": "Acolyte",
+    "back": "An acolyte is a person who assists another person",
+    "synonyms": [
+      "lacky",
+      "disciple",
+      "minion"
+    ],
+    "notes": "basically just a supporter. A James maintain power in the organization through his acolytes. Sounds kind of like the mafia. . Did you guys like that movie? Minions?",
+    "set": "group_19",
+    "time": "00:18",
+    "source_cue": 3,
+    "confidence": 1
+  },
+  {
     "front": "Acquiesce",
     "back": "to agree quietly, without objection",
     "synonyms": [],
@@ -66,6 +121,19 @@
     "set": "group_14",
     "time": "00:17",
     "source_cue": 3,
+    "confidence": 1
+  },
+  {
+    "front": "Acquisitive",
+    "back": "eager to acquire and possess things",
+    "synonyms": [
+      "greedy",
+      "covetous"
+    ],
+    "notes": "Acquisitive just somebody wants to acquire as much as they can. That's kind of how I remember this word. with the verb acquire, the company has an in acquisitive nature, always looking to buy out smaller businesses. Some GRE synonyms are greedy, which is not really a GRE synonym. Covetous and avaricious, both of those are definitely GRE synonyms, though",
+    "set": "group_18",
+    "time": "01:24",
+    "source_cue": 9,
     "confidence": 1
   },
   {
@@ -85,7 +153,7 @@
   },
   {
     "front": "Adroit",
-    "back": "possessing skill",
+    "back": "deft, dexterous, possessing skill",
     "synonyms": [
       "agile",
       "nimble",
@@ -155,9 +223,9 @@
   },
   {
     "front": "Alienate",
-    "back": "to make somebody feel like an alien, right? Make them feel different",
+    "back": "To Isolate",
     "synonyms": [],
-    "notes": "Make somebody feel isolated. His behavior began to alienate his friends and family. we have some synonyms. Sever drive, a wedge. Disunite, marginalized would be another one. Apathy is a lack of interest towards something. You can see in the picture that this person does not care. The team's losing streak led to apathy among the fans as it does, or anger, I suppose. you can see it in the form of ap",
+    "notes": "to make somebody feel like an alien, right? Make them feel different",
     "set": "group_15",
     "time": "00:35",
     "source_cue": 4,
@@ -192,6 +260,20 @@
     "confidence": 1
   },
   {
+    "front": "Amalgamate",
+    "back": "merge or to combine two things together",
+    "synonyms": [
+      "fused",
+      "coalesce",
+      "meld"
+    ],
+    "notes": "Several companies amalgamated to form a corporate giant. yeah, I mean, we see that all the time in the news, right? . You might see it in its noun form, amalgamation. So keep on the lookout for that",
+    "set": "group_18",
+    "time": "01:45",
+    "source_cue": 12,
+    "confidence": 1
+  },
+  {
     "front": "Ambivalent",
     "back": "you have mixed emotions about something, you don't really hate it or love it",
     "synonyms": [],
@@ -220,7 +302,7 @@
   },
   {
     "front": "Amend",
-    "back": "to kind of change something or add something to often a document or like a policy",
+    "back": "Change something or add something to a document or a policy",
     "synonyms": [
       "revise",
       "alter",
@@ -260,6 +342,34 @@
     "source_cue": 5
   },
   {
+    "front": "Animus",
+    "back": "Strong dislike or Enmity",
+    "synonyms": [
+      "Animosity",
+      "Malice",
+      "Enmity"
+    ],
+    "notes": "There was a clear animus between the two rival politicians",
+    "set": "group_14",
+    "time": "03:27",
+    "source_cue": 25,
+    "confidence": 1
+  },
+  {
+    "front": "Anoint",
+    "back": "appoint or designate for a particular role",
+    "synonyms": [
+      "ordained",
+      "install",
+      "crown"
+    ],
+    "notes": "to anoint. Somebody has kind of a religious meaning. But there's another meaning, which means to, designate somebody for an office. So, for example, he was anointed king, or she was anointed queen. And as you can see in the example sentence, he was anointed as the next CEO of the company. Some gri",
+    "set": "group_19",
+    "time": "00:50",
+    "source_cue": 6,
+    "confidence": 1
+  },
+  {
     "front": "Anomalous",
     "back": "irregular something that's kind of out of the ordinary",
     "synonyms": [],
@@ -270,8 +380,10 @@
   },
   {
     "front": "Antedate",
-    "back": "I think, come before and of course date is time",
-    "synonyms": [],
+    "back": "Occur before something in time",
+    "synonyms": [
+      "Precede"
+    ],
     "notes": "And anti So this means occur before. So dinosaurs were definitely before cavemen. Dinosaurs died out 65 million years ago. recent estimates about human ancestors are more like 200,000, 400,000 years, something like that. His journal injury anate the official records",
     "set": "group_16",
     "time": "00:27",
@@ -299,8 +411,22 @@
     "source_cue": 4
   },
   {
+    "front": "Apathy",
+    "back": "Lack of interest towards something",
+    "synonyms": [
+      "Indifference",
+      "Passivity",
+      "Phlegm"
+    ],
+    "notes": "The team's losing streak led to apathy among the fans.",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
+  },
+  {
     "front": "Apologist",
-    "back": "is a supporter, someone who would defend, something to the death, right? Not, maybe not the death, but they would defend it",
+    "back": "A supporter, someone who would defend something",
     "synonyms": [
       "advocate",
       "proponent"
@@ -332,12 +458,29 @@
   {
     "front": "Apropos",
     "back": "appropriate to the situation",
-    "synonyms": [],
-    "notes": "which I think we can all agree is fun to say. the quote she used in her speech was apropo for the current events, which means it was fitting. Some synonyms are pertinent, apt opposite. For some reason, all of these words kind of look the same. Apt, apropo opposite. What's",
+    "synonyms": [
+      "pertinent",
+      "apt"
+    ],
+    "notes": "which I think we can all agree is fun to say. the quote she used in her speech was apropos for the current events, which means it was fitting.",
     "set": "group_15",
     "time": "01:20",
     "source_cue": 9,
     "confidence": 1
+  },
+  {
+    "front": "Apt",
+    "back": "1. Suitable, 2. Skilled, 3. Likely to do",
+    "synonyms": [
+      "Applicable",
+      "Adept",
+      "Liable"
+    ],
+    "notes": "Documentary was an apt choice for the history class.",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
   },
   {
     "front": "Arbitrary",
@@ -385,6 +528,20 @@
     "source_cue": 4
   },
   {
+    "front": "Ascertain",
+    "back": "is to find out something or learn with certainty",
+    "synonyms": [
+      "determined",
+      "Deduce",
+      "intuit"
+    ],
+    "notes": "She wanted to ascertain the truth behind the rumor",
+    "set": "group_17",
+    "time": "00:44",
+    "source_cue": 5,
+    "confidence": 5
+  },
+  {
     "front": "Ascetic",
     "back": "depriving yourself of luxury",
     "synonyms": [],
@@ -406,6 +563,21 @@
     "source_cue": 7
   },
   {
+    "front": "Assertive",
+    "back": "to say something strongly with confidence",
+    "synonyms": [
+      "decisive",
+      "assured",
+      "authoritative",
+      "Yeah"
+    ],
+    "notes": "comes from the verb to assert, So confident in expressing ideas.",
+    "set": "group_17",
+    "time": "01:02",
+    "source_cue": 7,
+    "confidence": 1
+  },
+  {
     "front": "Assuage",
     "back": "to decrease bad feelings",
     "synonyms": [],
@@ -415,15 +587,29 @@
     "source_cue": 8
   },
   {
-    "front": "Ast",
-    "back": "strict as stringent is more like caustic",
+    "front": "Astringent",
+    "back": "Sharp or harsh in demeanor or style",
     "synonyms": [
       "trenchant"
     ],
-    "notes": "Stringent, which is kind of similar to stringent. Stringent It's like bitter. It's like hostile in your tone. . Her critique was astringent, but fair, but fair",
+    "notes": "Stringent, which is kind of similar to stringent. Stringent It's like bitter. It's like hostile in your tone. Her critique was astringent, but fair",
     "set": "group_14",
     "time": "02:40",
     "source_cue": 19,
+    "confidence": 1
+  },
+  {
+    "front": "Attenuate",
+    "back": "weaken or lessen in force or thickness",
+    "synonyms": [
+      "diminished",
+      "dampen",
+      "erode"
+    ],
+    "notes": "For me, this is a word I had to study because I just assumed it meant to make something stronger. It actually It means to weaken or lessen force or thickness. You often see it with, combined with the word signal, like the signal was attenuated by something, which means the signal was weakened. The drug helps to attenuate the symptoms of the illness. Some ge . Next we have augment. Look at this pic",
+    "set": "group_18",
+    "time": "02:00",
+    "source_cue": 14,
     "confidence": 1
   },
   {
@@ -436,6 +622,20 @@
     "source_cue": 11
   },
   {
+    "front": "Augment",
+    "back": "to increase or make larger",
+    "synonyms": [
+      "supplement",
+      "swell",
+      "amplify"
+    ],
+    "notes": "He augmented his income by freelancing on the side. You, you, You also see it a lot with income as well. So there you go. Some jerry . You might see it in the noun form of augmentation. Again, kind of in the plastic surgery realm. You could see it there",
+    "set": "group_18",
+    "time": "02:43",
+    "source_cue": 19,
+    "confidence": 4
+  },
+  {
     "front": "Austere",
     "back": "very simple, very plain, very severe very strict depriving yourself of luxury think about the life of a monk or something like that",
     "synonyms": [],
@@ -443,6 +643,20 @@
     "set": "group_1",
     "time": "00:15",
     "source_cue": 2
+  },
+  {
+    "front": "Aversion",
+    "back": "intense or definite dislike",
+    "synonyms": [
+      "abhorrence",
+      "Loathing",
+      "antipathy"
+    ],
+    "notes": "She has an aversion to loud noises. . You might see it in its adjective form averse. Like if somebody says, I am averse to swimming, that means that that person in swimming don't go together",
+    "set": "group_18",
+    "time": "03:06",
+    "source_cue": 22,
+    "confidence": 1
   },
   {
     "front": "Banal",
@@ -455,13 +669,13 @@
   },
   {
     "front": "Banish",
-    "back": "get outta here, expel from a place, get rid of, get out of here is kind of the opposite of Scorpion and Mortal Kombat",
+    "back": "Expel from a place, get rid of",
     "synonyms": [
       "extradite",
       "exile",
       "dispel"
     ],
-    "notes": "He says, get over here. Okay, that's kinda interesting. She worked hard to banish those negative thoughts from her mind. If anybody can relate to that, especially about your GRE study. Yeah, try, try to banish those negative thoughts from your mind. For sure",
+    "notes": "",
     "set": "group_16",
     "time": "00:58",
     "source_cue": 6,
@@ -479,6 +693,20 @@
     "set": "group_13",
     "time": "01:36",
     "source_cue": 11,
+    "confidence": 1
+  },
+  {
+    "front": "Base",
+    "back": "lacking princpiles, morally wrong",
+    "synonyms": [
+      "sorted",
+      "wicked",
+      "Iniquitous"
+    ],
+    "notes": "Now, this is where ETS, the, the easier the word, the weirder the definition. Now, not, that's not always true, but it's often true. So the word base, we all know what base is. Using someone's vulnerability for personal gain is a base act. . where does this come from? I think it comes from the, the idea that if you think about humans base emotions, these are things like aggression and greed. It te",
+    "set": "group_19",
+    "time": "01:13",
+    "source_cue": 9,
     "confidence": 1
   },
   {
@@ -533,29 +761,42 @@
     "source_cue": 9
   },
   {
-    "front": "Biscuits",
-    "back": "I'm likely to eat biscuits",
+    "front": "Blithe",
+    "back": "showing indifference and not to care",
     "synonyms": [
-      "applicable",
-      "adept",
-      "libel"
+      "heedless",
+      "nonchalant",
+      "blase"
     ],
-    "notes": "The documentary was an apt choice for the history class. Clearly, this is using the first definition of suitable. Some Jerry . Libel is another word that has two definitions. So libel refers to number three. Adept refers to number two, and applicable refers to number one cloak",
-    "set": "group_15",
-    "time": "02:02",
-    "source_cue": 14,
-    "confidence": 5
+    "notes": "So blithe You have kind of an indifferent attitude. You're very casual, you're very cavalier about things. His blithe attitude towards missing deadlines was infuriating. Some jerry . See that little stress mark on the E? That means you have to say blase",
+    "set": "group_18",
+    "time": "03:34",
+    "source_cue": 25,
+    "confidence": 1
+  },
+  {
+    "front": "Bogus",
+    "back": "fake fraudulent or not genuine",
+    "synonyms": [],
+    "notes": "It just The scam involved selling bogus insurance policies, spurious, sham, ersatz. So really, rather than memorize the word bogus",
+    "set": "group_17",
+    "time": "01:28",
+    "source_cue": 10,
+    "confidence": 1
   },
   {
     "front": "Boisterous",
-    "back": "",
+    "back": "Boisterous, energetic, noisy, and lively",
     "synonyms": [
-      "animated"
+      "animated",
+      "Exuberant",
+      "ebullient"
     ],
-    "notes": "So think about like a rowdy party. Boisterous, uh, energetic, noisy, and lively. Some Exuberant ebullient. The boisterous crowd cheered for their favorite team. Alright, moving on",
+    "notes": "So think about like a rowdy party. Boisterous, energetic, noisy, and lively. . The boisterous crowd cheered for their favorite team. Alright, moving on",
     "set": "group_11",
     "time": "00:36",
-    "source_cue": 4
+    "source_cue": 4,
+    "confidence": 1
   },
   {
     "front": "Bolster",
@@ -585,10 +826,13 @@
     "source_cue": 15
   },
   {
-    "front": "Bridal",
-    "back": "to control or restrain something",
-    "synonyms": [],
-    "notes": "And if you take a look at this image, that's really what bridling is. It's like when you're riding a horse, we call those things that you pull on. I think the horse's neck, those ropes or strings are called bridles. I think I'm not a horse rider. Don't, don't hold me to that. She bridled her anger and responded calmly",
+    "front": "Bridle",
+    "back": "Control or restrain something",
+    "synonyms": [
+      "Curb",
+      "Check"
+    ],
+    "notes": "Bridled her anger and responded calmly",
     "set": "group_16",
     "time": "01:19",
     "source_cue": 9,
@@ -664,6 +908,16 @@
     "source_cue": 17
   },
   {
+    "front": "Canny",
+    "back": "Smart, clever",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_12",
+    "time": "02:18",
+    "source_cue": 15,
+    "confidence": 5
+  },
+  {
     "front": "Canonize",
     "back": "to essentially Elevate somebody to a god-like status ",
     "synonyms": [],
@@ -689,6 +943,20 @@
     "set": "group_2",
     "time": "02:14",
     "source_cue": 17
+  },
+  {
+    "front": "Cataclysmic",
+    "back": "Causing disruption or upheaval",
+    "synonyms": [
+      "Disastrous",
+      "Catastrophic",
+      "Calamitous"
+    ],
+    "notes": "The cataclysmic event reshaped the entire landscape.",
+    "set": "group_17",
+    "time": "00:44",
+    "source_cue": 5,
+    "confidence": 5
   },
   {
     "front": "Caustic",
@@ -760,16 +1028,18 @@
   },
   {
     "front": "Chivalrous",
-    "back": "",
+    "back": "honorable or polite",
     "synonyms": [
-      "gallant gallant",
+      "gallant",
+      "gallant",
       "courteous",
       "gentle"
     ],
-    "notes": "So this comes from the word chivalry, which is a noun. Think about a knight in shining armor. So it means honorable or polite. It often has this connotation that it's towards women being polite towards women. Some He displayed chival risk behavior by holding the door open for her. That's nice. Next one is churlish. Churlish is literally the opposite of chival risk. It means rude or lacking good manners. Some synonyms are borish ungracious laish, I think is how you pronounce it. Uh, his churlish reply caught everyone off guard",
+    "notes": "So this comes from the word chivalry, which is a noun. Think about a knight in shining armor. So It often has this connotation that it's towards women being polite towards women. . He displayed chival risk behavior by holding the door open for her. That's nice",
     "set": "group_11",
     "time": "00:44",
-    "source_cue": 5
+    "source_cue": 5,
+    "confidence": 1
   },
   {
     "front": "Churlish",
@@ -780,6 +1050,20 @@
     "time": "01:11",
     "source_cue": 8,
     "confidence": 1
+  },
+  {
+    "front": "Circumscribed",
+    "back": "to hinder or to limit in some way",
+    "synonyms": [
+      "confined",
+      "curb",
+      "Abound"
+    ],
+    "notes": "is in that group of words, So in the previous, class, we had, I think like curtail, and we also had, there was another one, I, I forget what it was, but this one here, circumscribed, same idea. It means to limit or restrict or hinder. The law was designed to circumscribe corporate power",
+    "set": "group_17",
+    "time": "02:27",
+    "source_cue": 17,
+    "confidence": 5
   },
   {
     "front": "Circumspect",
@@ -801,16 +1085,17 @@
   },
   {
     "front": "Clandestine",
-    "back": "",
+    "back": "secretive, avoiding attention",
     "synonyms": [
       "covert",
       "furtive",
       "stealthy"
     ],
-    "notes": "So think about a James Bond movie or a spy movie. Clandestine. It means secretive, avoiding attention. Some GRE They held clandestine meetings to plan the surprise party. Do you guys like surprise parties? I don't know. I don't think I would like it that much. Next one is complacent. Uh, this is a feeling where you feel like you're better than other people or you don't need to improve. It means smug or self-Satisfied. Some synonyms are proud. Self-congratulatory, gloating. The team became complacent after their early successes. You can often see it in the noun form, which is complacency. Next word is cumbersome, uh, which is a great song by the way. Uh, it means large, heavy, slow, or complicated. As you can see in the picture, the guy's holding a big boulder on the back of his back, on the back of his back. Uh, some synonyms are unwieldy. Ungainly hefty. The old computer system was cumbersome and slow. Uh, you can see it sometimes in its verb form, which is to encumber somebody with something, you know, I am encumbered by my responsibilities or something like that",
+    "notes": "So think about a James Bond movie or a spy movie. Clandestine. . They held clandestine meetings to plan the surprise party. Do you guys like surprise parties? I don't know. I don't think I would like it that much",
     "set": "group_11",
     "time": "01:28",
-    "source_cue": 10
+    "source_cue": 10,
+    "confidence": 1
   },
   {
     "front": "Clangor",
@@ -846,6 +1131,21 @@
     "source_cue": 18
   },
   {
+    "front": "Coercion",
+    "back": "force someone to do something violently",
+    "synonyms": [
+      "oppression",
+      "duress",
+      "and",
+      "compulsion"
+    ],
+    "notes": "Of course, this comes from the verb to coerce somebody, The confession was extracted through coercion and is not valid. again, it comes from the verb coerce. Some jery",
+    "set": "group_19",
+    "time": "02:03",
+    "source_cue": 15,
+    "confidence": 1
+  },
+  {
     "front": "Cogent",
     "back": "clear but it can also mean persuasive",
     "synonyms": [],
@@ -853,6 +1153,20 @@
     "set": "group_3",
     "time": "02:33",
     "source_cue": 18
+  },
+  {
+    "front": "Coin",
+    "back": "invent or devise a new word or phrase",
+    "synonyms": [
+      "conceive",
+      "originate",
+      "formulate"
+    ],
+    "notes": "again. the easier the word, the weirder the definition. So this isn't referring to like a quarter or a penny, or a dime or a nickel, or a half dollar or a dollar coin. It's referring to the verb to create a new word. So, for example, I looked up some newly created words over the past couple of years, and we have something called a situationship, which is kind of like a, a not clearly defined relat",
+    "set": "group_19",
+    "time": "02:18",
+    "source_cue": 17,
+    "confidence": 1
   },
   {
     "front": "Collaborate",
@@ -863,7 +1177,7 @@
       "cooperate",
       "integrate"
     ],
-    "notes": "We all know what collaborate means, right? This is a TOEFL word. I'm even wondering why I put it on here. maybe just, occasionally we, we throw on, we throw a bone, right? We throw an easy one on. Of course, . Does that really mean collaborate? Nah, close enough. The two authors decided to collaborate on a novel collaboration. Do you think two authors working on a novel together would produce bett",
+    "notes": "We all know what collaborate means, right? This is a TOEFL word. I'm even wondering why I put it on here. maybe just, occasionally we throw a bone, right? We throw an easy one on. Of course, . Does that really mean collaborate? Nah, close enough. The two authors decided to collaborate on a novel collaboration. Do you think two authors working on a novel together would produce bett",
     "set": "group_14",
     "time": "03:00",
     "source_cue": 21,
@@ -898,9 +1212,9 @@
   },
   {
     "front": "Competent",
-    "back": "which of",
+    "back": "Having sufficient skill or qualifications",
     "synonyms": [],
-    "notes": "which of",
+    "notes": "she is highly competent in her field and respected by others",
     "set": "group_14",
     "time": "03:27",
     "source_cue": 25,
@@ -921,13 +1235,27 @@
     "confidence": 1
   },
   {
-    "front": "Comply",
-    "back": "So this man with one eyeball is being told to sit down and he's listening",
+    "front": "Complementary",
+    "back": "whenever two things come together, it works like they match together, they look good together",
     "synonyms": [
-      "consent",
-      "to"
+      "harmonious",
+      "reciprocal",
+      "compatible"
     ],
-    "notes": "So this man with one eyeball is being told to sit down and he's listening. Obey someone's rules or wishes. the toys do not comply with safety guidelines. So in this case, comply can, can, can represent a choice like I, I am choosing to comply with whatever it is. But in the case of the toys, unless we're talking about toy story, they obviously don't have a choice. So in this case we're just saying",
+    "notes": "That's really what it means here. So as you can see from these, puzzle pieces, the top one is fitting nicely into the bottom one. So . Red wine and steak are considered complimentary. and you can use it as a noun or a verb for compliment. So the, this is a pretty, highly functional word",
+    "set": "group_17",
+    "time": "03:03",
+    "source_cue": 21,
+    "confidence": 1
+  },
+  {
+    "front": "Comply",
+    "back": "Obey someone's rules or wishes",
+    "synonyms": [
+      "consent to",
+      "adhere to"
+    ],
+    "notes": "The toys do not comply with safety guidelines",
     "set": "group_16",
     "time": "01:45",
     "source_cue": 12,
@@ -984,14 +1312,14 @@
   },
   {
     "front": "Consensus",
-    "back": "we just are coming to an agreement",
+    "back": "General agreement among a group",
     "synonyms": [
       "concord",
       "accord",
       "harmony",
       "Distort"
     ],
-    "notes": "which of course Some synanon, no, let's do the sentence first. The group reached a consensus after much debate. good for them. you might see it in the verb form of consent. To consent to something means to agree to something",
+    "notes": "The group reached a consensus after much debate You might see it in the verb form of consent. To consent to something means to agree to something",
     "set": "group_15",
     "time": "02:47",
     "source_cue": 19,
@@ -1016,6 +1344,20 @@
     "source_cue": 20
   },
   {
+    "front": "Contempt",
+    "back": "considering someone or something inferior",
+    "synonyms": [
+      "scorn",
+      "denigration",
+      "Appium"
+    ],
+    "notes": "If somebody views a person in contempt, it's almost like they look down on them. They're like, they feel that they are superior. You can see in the definition, considering someone or something inferior, the judge viewed the defendant's lies with contempt. So it's not always about a person. You could also view a thing with contempt",
+    "set": "group_18",
+    "time": "03:58",
+    "source_cue": 27,
+    "confidence": 1
+  },
+  {
     "front": "Contend",
     "back": "compete like to challenge somebody, or to strongly assert something",
     "synonyms": [],
@@ -1023,6 +1365,20 @@
     "set": "group_3",
     "time": "02:33",
     "source_cue": 18
+  },
+  {
+    "front": "Contentious",
+    "back": "it's a topic that is likely to cause argument or disagreement",
+    "synonyms": [
+      "vehement",
+      "quarrelsome",
+      "heated"
+    ],
+    "notes": "So the issue became contentious at the meeting leading to several heated arguments. . Vociferous was",
+    "set": "group_17",
+    "time": "03:31",
+    "source_cue": 24,
+    "confidence": 1
   },
   {
     "front": "Contrite",
@@ -1079,6 +1435,16 @@
     "source_cue": 4
   },
   {
+    "front": "Correlate",
+    "back": "Two things go together",
+    "synonyms": [],
+    "notes": "The study aimed to correlate income levels with educational attainment",
+    "set": "group_14",
+    "time": "03:36",
+    "source_cue": 26,
+    "confidence": 4
+  },
+  {
     "front": "Corroborate",
     "back": "to support something often with evidence",
     "synonyms": [],
@@ -1105,16 +1471,6 @@
     "time": "03:57",
     "source_cue": 27,
     "confidence": 5
-  },
-  {
-    "front": "Course",
-    "back": "two things go together",
-    "synonyms": [],
-    "notes": "you're good at your job or what you're doing. Having sufficient skill or qualifications. Adept capable adroit, which we just studied. Ah, that's amazing. She is highly competent in her field and respected by her peers. And you might see it in the noun form of competence",
-    "set": "group_14",
-    "time": "03:36",
-    "source_cue": 26,
-    "confidence": 4
   },
   {
     "front": "Covert",
@@ -1145,16 +1501,6 @@
     "source_cue": 23
   },
   {
-    "front": "Cream",
-    "back": "and there are a greater number of shark attacks",
-    "synonyms": [],
-    "notes": "and there are a greater number of shark attacks. So it's not like the shark attacks is causing people to eat more ice cream because they're scared or something. It's just they're, they're correlated. They depend on a third variable, which is the sun, right? Some synonyms are correspond, harmonize and square the study aim to correlate income levels with educational attainment. And obviously you're ",
-    "set": "group_14",
-    "time": "04:08",
-    "source_cue": 30,
-    "confidence": 5
-  },
-  {
     "front": "Credible",
     "back": "if something's credible, it's believable",
     "synonyms": [
@@ -1170,13 +1516,13 @@
   },
   {
     "front": "Crestfallen",
-    "back": "to be really sad, I guess if you fall down, that's sad, disappointed, dispirited or depressed",
+    "back": "Disappointed, dispirited, depressed",
     "synonyms": [
       "downhearted",
       "dejected",
       "glum"
     ],
-    "notes": "which unless you study, I don't think there's really a clue what this is in the word. He looked crestfallen after hearing the results",
+    "notes": "He looked crestfallen after hearing the results",
     "set": "group_16",
     "time": "02:37",
     "source_cue": 18,
@@ -1197,6 +1543,20 @@
     "confidence": 1
   },
   {
+    "front": "Cunning",
+    "back": "skillful deceit to achieve one's goals",
+    "synonyms": [
+      "devious",
+      "gaful",
+      "crafty"
+    ],
+    "notes": "Cunning If you look at the definition, it says skillful deceit to achieve one's goals. Just the fact that they're using the word deceit implies that this has somewhat of a negative connotation, or kind of like a bad boy connotation. The fox is often portrayed as a cunning animal in fables",
+    "set": "group_19",
+    "time": "02:58",
+    "source_cue": 22,
+    "confidence": 1
+  },
+  {
     "front": "Cursory",
     "back": "to do something without a lot of effort",
     "synonyms": [],
@@ -1207,13 +1567,11 @@
   },
   {
     "front": "Curtail",
-    "back": "to decrease in quantity",
+    "back": "Restrict or limit, decrease in quantity",
     "synonyms": [
       "curb",
-      "reign",
-      "in",
-      "truncate",
-      "bridal"
+      "reign in",
+      "truncate"
     ],
     "notes": "If you look at the, The speed limit sign, as you can see it's curtailing speed. It's restricting or limiting the speed. It can also Where on earth is there a speed limit of five miles per hour? That's like, that's like might as well get out and walk, right? She had to curtail her shopping habits due to financial constraints. That's always a, a tough habit to break. . So bridal would be another syn",
     "set": "group_16",
@@ -1231,6 +1589,20 @@
     "source_cue": 10
   },
   {
+    "front": "Dawdle",
+    "back": "to move slowly and without purpose",
+    "synonyms": [
+      "linger",
+      "amble",
+      "dally"
+    ],
+    "notes": "which to me just sounds like somebody moving slow. And that's exactly what it is. If we daddle, we'll miss the beginning of the movie, probably not these days 'cause there's like 30 minutes of previews before the movie. Some jury",
+    "set": "group_18",
+    "time": "04:30",
+    "source_cue": 31,
+    "confidence": 1
+  },
+  {
     "front": "Dearth",
     "back": "a lack of something",
     "synonyms": [],
@@ -1241,15 +1613,13 @@
   },
   {
     "front": "Debilitating",
-    "back": "",
-    "synonyms": [
-      "innervating in feeing",
-      "revitalizing the disease had a debilitating effect on him"
-    ],
-    "notes": "which comes from the verb to debilitate. It means to weaken or impair, you know, to weakening or impairing strength. Um, some I hope the g vocab is not having a debilitating effect on you. That would be not, that's not what we're going for here",
+    "back": "to weaken or impair, to weakening or impairing strength",
+    "synonyms": [],
+    "notes": "which comes from the verb to debilitate. some synonyms are innervating in feeing, revitalizing the disease had a debilitating effect on him. I hope the g vocab is not having a debilitating effect on you. That would be not, that's not what we're going for here",
     "set": "group_11",
     "time": "02:37",
-    "source_cue": 18
+    "source_cue": 18,
+    "confidence": 1
   },
   {
     "front": "Debunk",
@@ -1288,6 +1658,21 @@
     "source_cue": 25
   },
   {
+    "front": "Deflect",
+    "back": "change the direction, make someone deviate",
+    "synonyms": [
+      "sidetrack",
+      "divert",
+      "and",
+      "swerve"
+    ],
+    "notes": "which in a physical sense just But in the sense of speaking, if you deflect, it means you're not really answering the question. kind of like if somebody asks you a question that makes you uncomfortable and you deflect, you're kind of going in a different direction. So it has a, it has a literal meaning and a metaphorical meaning. his compliment was an attempt to deflect her from asking more questi",
+    "set": "group_18",
+    "time": "04:55",
+    "source_cue": 34,
+    "confidence": 1
+  },
+  {
     "front": "Deft",
     "back": "Very skilled",
     "synonyms": [],
@@ -1316,16 +1701,18 @@
   },
   {
     "front": "Deliberate",
-    "back": "to think over something carefully or to discuss it like, uh, you know, trying to come to a decision",
+    "back": "to think over something carefully or to discuss it like, trying to come to a decision",
     "synonyms": [
       "ponder",
       "contemplate",
-      "brood over"
+      "brood",
+      "over"
     ],
-    "notes": "not deliberate. That's the adjective. But the verb is to deliberate, Some The committee will deliberate on the matter before reaching a final decision. And of course, you often see it in its noun form of deliberation",
+    "notes": "not deliberate. That's the adjective. But the verb is to deliberate, . The committee will deliberate on the matter before reaching a final decision. And of course, you often see it in its noun form of deliberation",
     "set": "group_11",
     "time": "03:03",
-    "source_cue": 21
+    "source_cue": 21,
+    "confidence": 1
   },
   {
     "front": "Demur",
@@ -1338,7 +1725,7 @@
   },
   {
     "front": "Deride",
-    "back": "to ridicule or mock to make fun of somebody to je to pilly to disparage",
+    "back": "Ridicule or mock to make fun of",
     "synonyms": [],
     "notes": "Obviously not a nice thing to do, right? Critics derided his performance as amateurish. you might see it in the noun form of derision",
     "set": "group_14",
@@ -1393,11 +1780,11 @@
   },
   {
     "front": "Dictate",
-    "back": "to give orders",
+    "back": "To give orders or commands",
     "synonyms": [
       "domineer"
     ],
-    "notes": "which I think a lot of us would be familiar with just because of the word dictate. Tur, a person who has like absolute control over a government, give orders or commands. So that would be the verb. If you dictate something, It also means to like, like to speak something that gets written down, but we didn't have room to put that definition. . He dictated a letter to his secretary. So we actually p",
+    "notes": "A person who has like absolute control over a government, give orders or commands. So that would be the verb. If you dictate something, It also means to like, like to speak something that gets written down, but we didn't have room to put that definition.",
     "set": "group_14",
     "time": "05:03",
     "source_cue": 36,
@@ -1463,6 +1850,33 @@
     "source_cue": 4
   },
   {
+    "front": "Discomfort",
+    "back": "make someone feel embarrassed",
+    "synonyms": [
+      "discompose",
+      "fluster"
+    ],
+    "notes": "This just looks like uncomfortable. So whenever you are discomforted, you feel embarrassed, you feel uncomfortable, you feel uneasy. The unexpected questions seem to discomfort the speaker. Some Jerry synonyms are dis composed fluster and agitate, and I feel bad for this, kid in the picture, kids can be kind of mean, right? Kids can be kind of, kind of bully",
+    "set": "group_19",
+    "time": "03:22",
+    "source_cue": 25,
+    "confidence": 1
+  },
+  {
+    "front": "Discount",
+    "back": "regard something as being unimportant",
+    "synonyms": [
+      "disregard",
+      "overlook",
+      "give no credence"
+    ],
+    "notes": "something. And of course, we're not talking about shopping here. where they decrease the price. We're talking in the academic sense. If you discount somebody's idea, you essentially say it's not very important. You don't really wanna pay attention to it. He discounted the rumors as mere gossip",
+    "set": "group_18",
+    "time": "05:26",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
     "front": "Discreet",
     "back": "you are able to keep a secret",
     "synonyms": [
@@ -1470,11 +1884,26 @@
       "circumspect",
       "unobtrusive"
     ],
-    "notes": "And if you look at the image, that's really what it is. Discreet you're not a blabber mouth, you're respectful of privacy or secrecy. You're respectful of people's kind of, like inner, like things that they might be embarrassed about. . He made a discreet inquiry about the job opening. you'll often see it in the noun form of discretion. It's quite common to be honest",
+    "notes": "Respectful or privacy or secrecy",
     "set": "group_14",
     "time": "05:39",
     "source_cue": 41,
     "confidence": 1
+  },
+  {
+    "front": "Disingenuous",
+    "back": "comes from the idea that someone, or at least this is the way I remember it, someone's not being genuine",
+    "synonyms": [
+      "deceitful",
+      "duplicitous",
+      "dissembling",
+      "calamity"
+    ],
+    "notes": "comes from the idea that someone, or at least this is the way I remember it, someone's not being genuine. Someone's not being genuine, right? so they're pretending to be that way, but in reality, they're being dishonest. His disingenuous apology was not well received. . And what was the other one? cataclysm all started with a ca. For some reason, these dishonest words, they all start with a d no i",
+    "set": "group_17",
+    "time": "03:57",
+    "source_cue": 27,
+    "confidence": 5
   },
   {
     "front": "Disparate",
@@ -1504,28 +1933,77 @@
     "source_cue": 12
   },
   {
+    "front": "Dissent",
+    "back": "disagreement, to express a different opinion",
+    "synonyms": [],
+    "notes": "or dissent. It's a verb and a noun, and the sentence is, there was a lot of dissent about the new policy among employees. Maybe it was like a new dress code or something. Some synonyms are dispute, defiance and demur. I know a lot of us are hoping that there's gonna be a wide scale descent against the GRE. Then we don't have to take it anymore, right? Right. I know some of you feel that way",
+    "set": "group_19",
+    "time": "03:53",
+    "source_cue": 28,
+    "confidence": 1
+  },
+  {
+    "front": "Dissident",
+    "back": "one who disagrees or opposes authority",
+    "synonyms": [
+      "non-conformist",
+      "renegade",
+      "and",
+      "subversive"
+    ],
+    "notes": "So a dissident is a dissident is somebody who rebels, somebody who goes against something. And as you can see in this picture sign, habit change is not climate change. So obviously this is a dissident against like burning fossil fuels. The dissident was arrested for speaking out against the government",
+    "set": "group_18",
+    "time": "05:41",
+    "source_cue": 40,
+    "confidence": 1
+  },
+  {
+    "front": "Distill",
+    "back": "Extract the key information",
+    "synonyms": [
+      "glean",
+      "consolidate",
+      "synthesize"
+    ],
+    "notes": "if we're talking about alcohol to distill, I think Is that what it means? But it has a lot of other definitions. It means to kind of get the key information out of something. So the notes were distilled from a much longer report. . What do we have next?",
+    "set": "group_19",
+    "time": "04:24",
+    "source_cue": 32,
+    "confidence": 1
+  },
+  {
     "front": "Distort",
-    "back": "to kind of like, make it seem like it's true",
+    "back": "Give a false or misleading account",
     "synonyms": [
       "manipulate",
       "skew",
       "warp"
     ],
-    "notes": "to give like a false impression of something. Think about those fun house mirrors where they either make you look really tall or kind of like short and stout, but that's not really how we look. It's just the mirror is giving that impression. The article distorts the truth to push an agenda. So in this case, it has a more abstract meaning, right? to distort the truth But in reality, you're bending ",
+    "notes": "Think about those fun house mirrors where they either make you look really tall or kind of like short and stout, but that's not really how we look.",
     "set": "group_15",
     "time": "03:01",
     "source_cue": 21,
     "confidence": 4
   },
   {
+    "front": "Distressed",
+    "back": "you're uncomfortable/stressed",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_12",
+    "time": "03:24",
+    "source_cue": 23,
+    "confidence": 1
+  },
+  {
     "front": "Divergent",
-    "back": "going in two different directions, right? Growing further apart",
+    "back": "going in two different directions, growing further apart",
     "synonyms": [
       "disparate",
       "antithetical",
       "clashing"
     ],
-    "notes": "As you can see from the image, it just Disagreeing, I mean, literally, it just means different. some syn or, or they held divergent opinions on the issue. And of course, it comes from the verb to diverge. . GRE really seems to like those first two disparate and antithetical. So those are definitely gonna be ones you wanna memorize as well. Alright, let's see. Elated",
+    "notes": "just means different. it comes from the verb to diverge. . ",
     "set": "group_15",
     "time": "03:37",
     "source_cue": 26,
@@ -1533,12 +2011,25 @@
   },
   {
     "front": "Divorced",
-    "back": "just a husband and wife get divorced",
+    "back": "Separate from something",
     "synonyms": [],
-    "notes": "Now, divorced doesn't always It can also mean literally just two things are separate from each other. like you could say you are divorced from reality. What that means is you are, you're not living in reality. You're living in like Narnia or something. Some synonyms are disjointed, severed, alienated. The author's work is completely, oh, there we go. Divorce from reality. There you go",
+    "notes": "Now, divorced doesn't always marriage it can also mean literally just two things are separate from each other.",
     "set": "group_14",
     "time": "06:10",
     "source_cue": 45,
+    "confidence": 1
+  },
+  {
+    "front": "Divulge",
+    "back": "to give out information, like to spoil something, to disclose or reveal information",
+    "synonyms": [
+      "Broadcast",
+      "Impart"
+    ],
+    "notes": "She refused to divulge her source. ",
+    "set": "group_17",
+    "time": "04:37",
+    "source_cue": 31,
     "confidence": 1
   },
   {
@@ -1565,6 +2056,21 @@
     "source_cue": 11
   },
   {
+    "front": "Dogmatic",
+    "back": "they're insisting that their ideas are correct no matter what",
+    "synonyms": [
+      "emphatic",
+      "adamant",
+      "and",
+      "peremptory"
+    ],
+    "notes": "I'm sure some of you have heard the idea of religious dogma. It's kind of like the ideas or the rules be the, the, the philosophy behind the religion and the theory behind dogma is you can't go against it. So if somebody is dogmatic, They're, they're not gonna change their stance. He had a dogmatic belief in his theory, despite evidence of the contrar",
+    "set": "group_17",
+    "time": "04:52",
+    "source_cue": 33,
+    "confidence": 1
+  },
+  {
     "front": "Droll",
     "back": "the opposite of what you think it means when you first see the word drool",
     "synonyms": [
@@ -1572,10 +2078,25 @@
       "hilarious",
       "humorous"
     ],
-    "notes": "You can't help but assume dull, you know, DULL. But it's actually the opposite. It means amusing or funny in a quirky or unusual way. Some His droll anecdotes always made us chuckle. You might find it in its noun form called drollery, which again sounds like something that's bad, but it means just humor",
+    "notes": "You can't help but assume dull, DULL. But it's actually the opposite. It means amusing or funny in a quirky or unusual way. . His droll anecdotes always made us chuckle. You might find it in its noun form called drollery, which again sounds like something that's bad, but it means just humor",
     "set": "group_11",
     "time": "03:26",
-    "source_cue": 24
+    "source_cue": 24,
+    "confidence": 1
+  },
+  {
+    "front": "Dubious",
+    "back": "not to be relied upon, suspicious of",
+    "synonyms": [
+      "doubtful",
+      "unreliable",
+      "indeterminate"
+    ],
+    "notes": "So dubious has, a couple of meanings. If I say that I'm dubious about something, I don't believe it, I'm skeptical. But if you say that something is dubious, It kind of means like you shouldn't trust it. It's kind of the same meaning. To be honest, the origins of the artifact remain dubious. Some jerry",
+    "set": "group_19",
+    "time": "04:45",
+    "source_cue": 35,
+    "confidence": 5
   },
   {
     "front": "Dupe",
@@ -1590,10 +2111,24 @@
     "front": "Dwindling",
     "back": "to decrease decreasing steadily in size or quantity",
     "synonyms": [],
-    "notes": "which as you can see from the picture, diminishing, shrinking, contracting, not contracting, but contracting the stresses on number two there, the dwindling supplies made survival even more challenging. If you're a fan of like apocalyptic, future dystopian movies, a lot of it is about finding those supplies. you can see it in its verb form quite often. Dwindle",
+    "notes": "diminishing, shrinking, contracting",
     "set": "group_12",
     "time": "03:24",
     "source_cue": 23,
+    "confidence": 1
+  },
+  {
+    "front": "Ebullient",
+    "back": "high-spirited, cheerful and joyful",
+    "synonyms": [
+      "buoyant",
+      "exuberant",
+      "jaunty"
+    ],
+    "notes": "the ebullient child was always ready to play",
+    "set": "group_19",
+    "time": "00:21",
+    "source_cue": 2,
     "confidence": 1
   },
   {
@@ -1604,20 +2139,21 @@
       "aberrant",
       "anomalous"
     ],
-    "notes": "We have this picture that says, stay weird. Uh, some The artist was known for his eccentric dress sense. Think about lady Gaga and her meat dress that, what was that 10 years ago? Geez. Uh, you might see it in the noun form of eccentricity",
+    "notes": "We have this picture that says, stay weird. . The artist was known for his eccentric dress sense. Think about lady Gaga and her meat dress that, what was that 10 years ago? Geez. you might see it in the noun form of eccentricity",
     "set": "group_11",
     "time": "03:59",
-    "source_cue": 28
+    "source_cue": 28,
+    "confidence": 1
   },
   {
     "front": "Eclipse",
-    "back": "on the GRE",
+    "back": "overshadows, becomes dominant",
     "synonyms": [
       "outshine",
       "outstrip",
       "upstage"
     ],
-    "notes": "We just had a, a solar eclipse, right? At least a lot of America did. but that's not what It would mean to overshadow or surpass something like kind of, it's kind of like, if you have, a king with two sons, one of the sons gets eclipsed by the other son, like the other son becomes more important in the king's eyes. . The success of her latest book eclipsed all of her previous works, which basicall",
+    "notes": "It would mean to overshadow or surpass something like kind of, it's kind of like, if you have, a king with two sons, one of the sons gets eclipsed by the other son, like the other son becomes more important in the king's eyes",
     "set": "group_12",
     "time": "03:53",
     "source_cue": 26,
@@ -1633,6 +2169,20 @@
     "source_cue": 5
   },
   {
+    "front": "Efficacious",
+    "back": "producing the desired effect, successful",
+    "synonyms": [
+      "effectual",
+      "fruitful",
+      "constructive"
+    ],
+    "notes": "The easy way to remember this one is it looks like effective. And that's really what it means. Producing the desired result. Successful. Now remember on the GRE, that doesn't always work. You can't just assume because one word looks like something that they have the same meaning. Sometimes they'll flip that on you and cause you to fall into a trap. So be careful about that. The new software proved",
+    "set": "group_18",
+    "time": "06:05",
+    "source_cue": 43,
+    "confidence": 1
+  },
+  {
     "front": "Egregious",
     "back": "just blatantly bad",
     "synonyms": [],
@@ -1643,13 +2193,13 @@
   },
   {
     "front": "Elated",
-    "back": "to capture the attention or to charm",
+    "back": "Immensely happy or proud",
     "synonyms": [
       "ecstatic",
       "Jubilant",
       "euphoric"
     ],
-    "notes": "you're super happy, immensely happy, you're proud. She was elated after getting the promotion. . All of these words just kind of sound happy, don't they? But remember, we don't want to use our ear. Sometimes our ear can mislead us. Enchant. I'm not sure why this image represents enchant, I suppose because she's a star and the audience is enchanted. The music seemed to enchanter as she lost herself",
+    "notes": "you're super happy, immensely happy, you're proud. She was elated after getting the promotion.",
     "set": "group_15",
     "time": "04:09",
     "source_cue": 30,
@@ -1657,11 +2207,11 @@
   },
   {
     "front": "Elitist",
-    "back": "that they believe that there are classes in a society",
+    "back": "A person who believes in the rule of an elite",
     "synonyms": [
       "snob"
     ],
-    "notes": "again, you can probably guess the meaning of this word just from the word elite. An elitist is someone who believes that they are superior to other people, right? Or So . He looked down on those. He considered unrefined. And the noun form is elitism",
+    "notes": "An elitist is someone who believes that they are superior to other people, right? Or looked down on those. He considered unrefined. And the noun form is elitism",
     "set": "group_14",
     "time": "06:32",
     "source_cue": 48,
@@ -1669,13 +2219,13 @@
   },
   {
     "front": "Elucidate",
-    "back": "to, is is clear, right? You can understand it",
+    "back": "Make clear, clarify or shed light on",
     "synonyms": [
       "illuminate",
       "explicate",
       "unravel"
     ],
-    "notes": "I think in the previous group, group number 15, I believe we studied the word lucid, So to elucidate something means to make it clear, clarify or shed light on. He provided examples to elucidate his point",
+    "notes": "To elucidate something means to make it clear, clarify or shed light on. He provided examples to elucidate his point",
     "set": "group_16",
     "time": "03:21",
     "source_cue": 24,
@@ -1698,6 +2248,19 @@
     "set": "group_4",
     "time": "00:42",
     "source_cue": 5
+  },
+  {
+    "front": "Enchant",
+    "back": "capture the attention, to charm",
+    "synonyms": [
+      "Captivate",
+      "Dazzle"
+    ],
+    "notes": "Music seemed to enchant her, as she lost herself in it's melody",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
   },
   {
     "front": "Encyclopedic",
@@ -1753,13 +2316,13 @@
   },
   {
     "front": "Entrenched",
-    "back": "what it sounds like",
+    "back": "Firmly engrained, unlikely to change",
     "synonyms": [
       "rooted",
       "indelible",
       "immutable"
     ],
-    "notes": "I mean, this one kind of imagine you have a trench and you're like stuck in the trench or something, and you can't move so firmly ingrained, unlikely to change. this poor guy's trying to push this rock. It's just not working. His opinions were so entrenched that no one could change his mind. . You might see it in the verb form of the word entrench",
+    "notes": "Imagine you have a trench and you're like stuck in the trench or something, and you can't move so firmly ingrained, unlikely to change.",
     "set": "group_15",
     "time": "04:49",
     "source_cue": 34,
@@ -1775,6 +2338,19 @@
     "source_cue": 6
   },
   {
+    "front": "Equitable",
+    "back": "characterized b fairness and justice",
+    "synonyms": [
+      "just",
+      "impartial"
+    ],
+    "notes": "Again, a, a pretty easy word to remember because it looks like equal. And if something is equal, it is fair. It is just, it is impartial, it is egalitarian. The new policy is aimed for more equitable distribution of resources",
+    "set": "group_18",
+    "time": "06:48",
+    "source_cue": 48,
+    "confidence": 1
+  },
+  {
     "front": "Equivocate",
     "back": "to not give a clear answer so it could be this way or it could be that way",
     "synonyms": [],
@@ -1782,6 +2358,20 @@
     "set": "group_3",
     "time": "03:57",
     "source_cue": 29
+  },
+  {
+    "front": "Erratic",
+    "back": "unpredictable and inconsistent",
+    "synonyms": [
+      "turbulent",
+      "volatile",
+      "wayward"
+    ],
+    "notes": "It's very strange. And that's what erratic means. Strange, unpredictable, inconsistent. Basically, if a like a phenomenon is erratic, you have no way to predict what's happening.",
+    "set": "group_18",
+    "time": "07:05",
+    "source_cue": 50,
+    "confidence": 1
   },
   {
     "front": "Erudite",
@@ -1824,13 +2414,13 @@
   },
   {
     "front": "Exacerbate",
-    "back": "One of the very first Jerry words I think I've ever learned was exacerbate",
+    "back": "To make worse",
     "synonyms": [
       "inflame",
       "compound",
       "aggravate"
     ],
-    "notes": "One of the very first Jerry words I think I've ever learned was exacerbate. I kind of like, I kinda like saying it exacerbate, as you can see from the picture, that foot does not look good. Something exacerbated the injury, the wound on that foot, make a situation or condition worse. . His shouting only served to exacerbate the argument. Exasperated, this is very similar to distressed, kind of lik",
+    "notes": "That foot does not look good. Something exacerbated the injury, the wound on that foot, make a situation or condition worse",
     "set": "group_12",
     "time": "05:06",
     "source_cue": 35,
@@ -1838,13 +2428,27 @@
   },
   {
     "front": "Exacting",
-    "back": "you're a detail oriented person",
+    "back": "Requiring a lot of effort or attention",
     "synonyms": [],
-    "notes": "If somebody's exacting, they are really good at paying attention to details, unlike me with that, dictate sentence. So requiring a lot of effort or attention. stringent, demanding, onerous. if you're an exacting person, But if it's an exacting task, that means it's difficult and requires a lot of effort. So the exacting task required precision and patience. Can you describe somebody as exacting? I",
+    "notes": "If somebody's exacting, they are really good at paying attention to details",
     "set": "group_14",
     "time": "06:58",
     "source_cue": 51,
     "confidence": 1
+  },
+  {
+    "front": "Exasperated",
+    "back": "Frustrated, annoyed",
+    "synonyms": [
+      "inflame",
+      "compound",
+      "aggravate"
+    ],
+    "notes": "You're just fed up, tired of it",
+    "set": "group_12",
+    "time": "05:06",
+    "source_cue": 35,
+    "confidence": 5
   },
   {
     "front": "Exhaustive",
@@ -1874,13 +2478,13 @@
   },
   {
     "front": "Exotic",
-    "back": "different, but in a good way, right? Like if, if you say, Hey, this is an exotic locale",
+    "back": "Foreign in an exciting way",
     "synonyms": [
       "striking",
       "unconventional",
       "peculiar"
     ],
-    "notes": "Exotic Take for example, like Hawaii, right? For a lot of people, Hawaii is an exotic place, it's different. Exotic also has kind of a, a kind of connotation of being tropical in some ways. I mean, that's not always true. a cold place can be exotic, right? It can, can be different. But you, you'll see a lot of examples of exotic used for like tropical areas. Like exotic fruit, for example, is usua",
+    "notes": "Exotic Take for example, like Hawaii, right? For a lot of people, Hawaii is an exotic place, it's different. ",
     "set": "group_15",
     "time": "05:26",
     "source_cue": 39,
@@ -1897,13 +2501,13 @@
   },
   {
     "front": "Exploitative",
-    "back": "to essentially just hurt things hurt people take advantage of people take advantage of the world",
+    "back": "Take advantage of someone unfairly",
     "synonyms": [
       "predatory",
       "opportunistic",
       "extortionate"
     ],
-    "notes": "to essentially just hurt things hurt people take advantage of people take advantage of the world. The company was criticized for its exploitative practices. It comes from the verb to exploit, which has more than one definition. to exploit something could be to use it in a, like, just use it, not necessarily a bad way. . Look at that poor earth on the right. Poor guy",
+    "notes": "to essentially just hurt things hurt people take advantage of people take advantage of the world.",
     "set": "group_15",
     "time": "06:13",
     "source_cue": 45,
@@ -1933,6 +2537,44 @@
     "source_cue": 6
   },
   {
+    "front": "Facetious",
+    "back": "use improper humor for serious issues",
+    "synonyms": [
+      "flippant",
+      "glib",
+      " wavish"
+    ],
+    "notes": "Facetious So for example, if somebody's making jokes, you say, stop being facetious. this is serious. Stop being facetious. His facetious remarks were not well received at the funeral. I would think not unless the person who passed away had a really good sense of humor. Some Jerry",
+    "set": "group_19",
+    "time": "05:36",
+    "source_cue": 41,
+    "confidence": 1
+  },
+  {
+    "front": "Fallacious",
+    "back": "characterized by fallacy or mistaken",
+    "synonyms": [
+      "erroneous",
+      "Spurious",
+      "specious"
+    ],
+    "notes": "which of course comes from the noun of fallacy. A fallacy is something that might appear to be true on the surface, but in reality is false or misleading. So fallacious His argument was fallacious and easily debunked. Another GRE word, . if you study fallacy, there's a lot of, fallacies. There's like a lot of different kinds of fallacy. Like, I'll give you one example. Let's say somebody says an i",
+    "set": "group_17",
+    "time": "05:32",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
+    "front": "Fallible",
+    "back": "capable of making mistakes or errors",
+    "synonyms": [],
+    "notes": "I think most of us probably know this one if somebody's fallible. I, I guess we all are fallible, right? People are fallible, As humans, we are all fallible and make mistakes. Hey, I just said that some Jerry synonyms are errant flawed and error prone. In fact, I have some mistakes. I have in prep sweat videos that if I find the motivation today, I'm gonna go back and fix them. Pray for me. Hopefu",
+    "set": "group_19",
+    "time": "06:05",
+    "source_cue": 44,
+    "confidence": 5
+  },
+  {
     "front": "Fanciful",
     "back": "kind of having something that is not real or not true or kind of not being in touch with reality like fanciful dreams",
     "synonyms": [],
@@ -1952,13 +2594,13 @@
   },
   {
     "front": "Feckless",
-    "back": "A person who is feckless lacks skill or competence",
+    "back": "Without skill or competence",
     "synonyms": [
       "hopeless",
       "ineffectual",
       "inept"
     ],
-    "notes": "A person who is feckless lacks skill or competence. And I'm not saying the person in this drawing does, but the shirt is burned. So I'm not calling this person feckless in general, but maybe feckless when it comes to ironing your shirt. Despite his talents, his feckless attitude led to missed opportunities",
+    "notes": "A person who is feckless lacks skill or competence",
     "set": "group_16",
     "time": "04:06",
     "source_cue": 29,
@@ -2012,13 +2654,13 @@
   },
   {
     "front": "Fester",
-    "back": "it gets worse, right? So I guess that's why it would be hovas to solve problems when they first occur and not allow them to get worse and fester",
+    "back": "Worsen, especially due to lack of attention",
     "synonyms": [
       "wrinkle",
       "chafe",
       "smolder"
     ],
-    "notes": "This word is often used in two contexts. The first is like a wound on your body. If you don't get antibiotics or you don't have proper treatment, the wound can get worse, especially if the bacterial, the bacteria gets into it. But it can also refer to like a problem or a situation. If you don't solve a problem or solve a situation, it can fester, Old wounds fester if not addressed",
+    "notes": "Two contexts. The first is like a wound on your body. If you don't get antibiotics or you don't have proper treatment, the wound can get worse, especially if the bacterial, the bacteria gets into it. But it can also refer to like a problem or a situation. If you don't solve a problem or solve a situation, it can fester, Old wounds fester if not addressed",
     "set": "group_16",
     "time": "04:31",
     "source_cue": 32,
@@ -2034,6 +2676,20 @@
     "source_cue": 4
   },
   {
+    "front": "Florid",
+    "back": "complicated with excessive details",
+    "synonyms": [
+      "ornate",
+      "embellished",
+      "flamboyant"
+    ],
+    "notes": "If you take a look at this image, do you see how kind of intricately detailed it is? So that's what florid means. It can also refer to writing. Like, if a author has a florid writing style, it means that it's excessively detailed. Too much is going on. The author's florid prose did not appeal to minimalist readers. There you go",
+    "set": "group_19",
+    "time": "06:41",
+    "source_cue": 49,
+    "confidence": 1
+  },
+  {
     "front": "Flout",
     "back": "you are breaking the rules flouting the rules, you're teenager",
     "synonyms": [],
@@ -2043,25 +2699,38 @@
     "source_cue": 13
   },
   {
-    "front": "Flummox",
-    "back": "you're confused",
+    "front": "Flummoxed",
+    "back": "Completely unable to understand",
     "synonyms": [],
-    "notes": "which just You're overwhelmed with the information. You don't know what's going on. Baffled bemused and nonplussed, the complex equation left the students flummoxed, maybe the quadratic equation. And of course the verb is to flummox somebody",
+    "notes": "which just You're overwhelmed with the information. You don't know what's going on. Baffled",
     "set": "group_14",
     "time": "07:43",
     "source_cue": 56,
     "confidence": 1
   },
   {
+    "front": "Foolhardy",
+    "back": "recklessly daring, careless",
+    "synonyms": [
+      "rash",
+      "Headess",
+      "prudent"
+    ],
+    "notes": "hardy. basically acting like a fool, right? Recklessly, daring, careless. It's foolhardy to hike without adequate preparation. . This is rash as an adjective. If somebody's engaging in rash behavior, they're being very reckless",
+    "set": "group_17",
+    "time": "06:27",
+    "source_cue": 45,
+    "confidence": 1
+  },
+  {
     "front": "Foreseeable",
-    "back": "to abandon or give up completely, he decided to forsake his old habits",
+    "back": "Able to be predicted or expected",
     "synonyms": [
       "anticipated",
       "projected",
-      "presumably",
-      "forsake"
+      "presumably"
     ],
-    "notes": "This one is kind of a toefl word. Not too difficult. you're able to predict something or if something is able to be predicted or expected, I mean, for example, rain is foreseeable. If you look at a long enough timeline, if you say it will rain sometime this year, yeah, you're probably correct. No solution was in the foreseeable future. So they decided to pause and reconsider. . We have this really",
+    "notes": "You're able to predict something or if something is able to be predicted or expected, I mean, for example, rain is foreseeable. ",
     "set": "group_15",
     "time": "06:32",
     "source_cue": 47,
@@ -2077,17 +2746,27 @@
     "source_cue": 5
   },
   {
-    "front": "Fractious",
-    "back": "you're overly aggressive",
+    "front": "Forsake",
+    "back": "Abandon or give up completely",
     "synonyms": [
-      "lucid",
-      "coherent",
-      "comprehensible"
+      "shun",
+      "renounce"
     ],
-    "notes": "Like, think about your fraction. You're cutting something, you're dividing it. So if somebody has a fractious personality, they're very difficult to control. They are quarrelsome and irritable and unruly. They're grouchy, irascible, intractable the fractious toddler through a tantrum in the store. I mean, that's kind of what toddlers are famous for, right? They're fractious behavior. Next one is limpid. Again, this means kind of the opposite of what you think it means. Limpid has almost a negative sounding connotation to it, but in reality it means clear, transparent, or easy to understand. I know words are weird. Some The limpid waters of the lake reflected the clear blue sky. The next one is moish. Again, kind of a word that you just have to study. It's a word that means you're overly sentimental not to be confused with hawkish, Moish means you're showing emotion in a overly sentimental, sentimental way. Um, some synonyms are c, cloying, saccharin, saccharin like sugar, sickly the movies moish ending left some audience members rolling their eyes. Alright, the next one is Oba. Think about the word to obey. The verb to obey. So obeyance means, uh, reverence for an individual or respect like you pay oba to the king or to the queen. Some synonyms are homage or homage. Adoration or veneration. The night paid oba to the queen. Oh, we just said that. The next one is ostentatious, which comes from the noun. Ostentation. It means extravagance like showing your wealth in kind of a tacky way. Like you're doing too much to try to show people you're rich. So it means showy or designed to impress. Some synonyms are pretentious, flamboyant, affected, affected with an A with an A, not with an E. Her ostentatious jewelry. Jewelry drew many envious glances. Ooh, that's kinda hard to say. Her ostentatious jewelry drew many envious glances. There we go. Alright, the next one is panacea. Panacea is a good thing. It's a cure all. It's a perfect cure for something. Like if we could find a panacea for cancer or Alzheimer's or something like that, that would be amazing. Some synonyms are cure all elixir nostri. There's no single panacea for the economic challenges we face. Yeah, that's probably true. Yeah, there's not gonna be one single cure all. It's probably gonna be a variety of things. Alright, the next one is perfunctory, which means to do something without enthusiasm, done without enthusiasm, something that you're not interested in doing. Some synonyms are cursory, desultory and superficial. For example, if you write your essay in a perfunctory manner, it's probably not gonna get a good grade. His handshake was perfunctory, lacking warmth. Okay, that's a weird sentence. Perilous. Perilous means dangerous, risky and hazardous, treacherous, precarious, insecure. The mountain climbers faced perilous conditions. You often see it in its noun form of peril. You know, P-E-R-I-L. Next word is pervasive. If something is pervasive, it's everywhere. It's just, it's spreading at an incredibly fast clip, spreading quickly in great numbers. Uh, some synonyms are prevalent, rife ubiquitous. The influence of technology is pervasive in modern society. I think all of us are probably addicted to the technology. It's pretty bad. Uh, you might say it in its noun form of pervasiveness",
+    "notes": "He decided to forsake his old habits",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
+  },
+  {
+    "front": "Fractious",
+    "back": "You're cutting something, you're dividing it",
+    "synonyms": [],
+    "notes": "Like, think about your fraction. You're cutting something, you're dividing it. So if somebody has a fractious personality, they're very difficult to control. They are quarrelsome and irritable and unruly. They're grouchy, irascible, intractable the fractious toddler through a tantrum in the store. I mean, that's kind of what toddlers are famous for, right? They're fractious behavior",
     "set": "group_11",
     "time": "04:22",
-    "source_cue": 31
+    "source_cue": 31,
+    "confidence": 1
   },
   {
     "front": "Frivolous",
@@ -2100,9 +2779,9 @@
   },
   {
     "front": "Fruitful",
-    "back": "it's productive",
+    "back": "Producing good or abundant results",
     "synonyms": [],
-    "notes": "which really has nothing to do with fruit necessarily. That's an example. It's more, it just If the ground is fruitful, it produces a lot of crops. If an endeavor is fruitful, it resulted in a good outcome. Produ, synonyms are productive. Gainful effectual, their partnership proved to be fruitful, leading to many successful projects. Good for them, good for them",
+    "notes": "If the ground is fruitful, it produces a lot of crops. If an endeavor is fruitful, it resulted in a good outcome. ",
     "set": "group_14",
     "time": "08:00",
     "source_cue": 58,
@@ -2110,9 +2789,9 @@
   },
   {
     "front": "Fungible",
-    "back": "which if you don't study this word, it's very difficult to, to understand at least from, its like what it looks like",
+    "back": "Interchangeable or kind of replaceable",
     "synonyms": [],
-    "notes": "which if you don't study this word, it's very difficult to, to understand at least from, its like what it looks like. It has nothing to do with fun. It means",
+    "notes": "Take for example, a dollar bill. Do you care which dollar bill you have? Not really, as long as you have a dollar bill. Those are fungible items.",
     "set": "group_12",
     "time": "05:51",
     "source_cue": 40,
@@ -2120,9 +2799,9 @@
   },
   {
     "front": "Futile",
-    "back": "that something just ain't happening",
+    "back": "Like it's impossible. It's incapable of being achieved.",
     "synonyms": [],
-    "notes": "or futile? Futile. Futile. It just It's not gonna happen. Like it's impossible. It's incapable of being achieved. And we got this poor rabbit who's being tortured with the carrot on the stick. . And you might see it in the noun form of futility. Illusory, again, pretty easy to remember this one because it's illusion, right? Illusion. And if, if something's an illusion, it's fake, right? It might a",
+    "notes": "And you might see it in the noun form of futility",
     "set": "group_13",
     "time": "07:52",
     "source_cue": 55,
@@ -2156,15 +2835,40 @@
     "source_cue": 7
   },
   {
-    "front": "Gratifying",
+    "front": "Gawky",
+    "back": "lacking grace",
+    "synonyms": [
+      "ungainly",
+      "bumbling",
+      "graceless"
+    ],
+    "notes": "You're very awkward or clumsy. You fall down into the manhole. You're just walking and you fall into a sewer. I I, I don't blame this woman. Whoever allows a sewer to just cave in like that. When you step on it, that's clearly the fault of the city, and this woman is probably gonna get a multimillion dollar payout. The gawky teenager eventually grew into a graceful adult. A lot of times we think o",
+    "set": "group_19",
+    "time": "07:09",
+    "source_cue": 53,
+    "confidence": 1
+  },
+  {
+    "front": "Gratify",
     "back": "to please or satisfy",
     "synonyms": [
-      "mined"
+      "gladden",
+      "indulge"
     ],
-    "notes": "the other person or he feels good because he got five stars. Now, this doesn't mean make con tent, it doesn't mean like we're a YouTube influencer. It means make content. And content of course means happy or satisfied. Seeing his students succeed was enough to gratify the old teacher. glad in indulge quench, quench in in the sense of gratifying like a, like a, like a desire, like a, like you're hu",
+    "notes": "Seeing his students succeed was enough to gratify the old teacher",
     "set": "group_15",
     "time": "07:38",
     "source_cue": 54,
+    "confidence": 5
+  },
+  {
+    "front": "Hackneyed",
+    "back": "Unoriginal, trite",
+    "synonyms": [],
+    "notes": "Common, boring",
+    "set": "group_12",
+    "time": "05:51",
+    "source_cue": 40,
     "confidence": 5
   },
   {
@@ -2177,6 +2881,19 @@
     "source_cue": 12
   },
   {
+    "front": "Heed",
+    "back": "Mind or regard with care, pay attention",
+    "synonyms": [
+      "Mind",
+      "Consider"
+    ],
+    "notes": "The hiker failed to heed warnings about the dangerous trail",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
+  },
+  {
     "front": "Heterogeneous",
     "back": "different having a lot of diversity",
     "synonyms": [],
@@ -2184,6 +2901,20 @@
     "set": "group_5",
     "time": "01:18",
     "source_cue": 8
+  },
+  {
+    "front": "Hinder",
+    "back": "the same thing",
+    "synonyms": [
+      "hamper",
+      "inhibit",
+      "thwart"
+    ],
+    "notes": "again, into that camp of curtail, hinder, circumscribe, impair, thwart. It's like there's a huge category of these words that all Obstruct or delay progress. Lack of funds can hinder the research project. Sure, definitely . Weaken or affect ne I guess impair is a little bit different. Instead of meaning limit, it means more weaken, right? So weaken or affect negatively. You can see the two lungs a",
+    "set": "group_17",
+    "time": "06:46",
+    "source_cue": 47,
+    "confidence": 1
   },
   {
     "front": "Hodgepodge",
@@ -2223,13 +2954,37 @@
   },
   {
     "front": "Iconoclastic",
-    "back": "trying to like, resolve a paradox",
+    "back": "Challenging or overthrowing beliefs",
     "synonyms": [
       "harmonized",
       "square",
       "syncretize"
     ],
     "notes": "The way that I remember this is I want you to think about an icon. Or it can even Like we need to reconcile the discrepancy, which means like, figure out why this seems to be a paradox. yeah",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
+    "front": "Illusory",
+    "back": "Fake or Artificial",
+    "synonyms": [],
+    "notes": "Illusory, again, pretty easy to remember this one because it's illusion, right? Illusion. And if, if something's an illusion, it's fake, right?",
+    "set": "group_13",
+    "time": "07:52",
+    "source_cue": 55,
+    "confidence": 5
+  },
+  {
+    "front": "Immure",
+    "back": "Imprison or isolate someone",
+    "synonyms": [
+      "Confine",
+      "Incarcerate",
+      "Detain"
+    ],
+    "notes": "The princess was immured in the castle",
     "set": "group_16",
     "time": "05:16",
     "source_cue": 38,
@@ -2243,6 +2998,16 @@
     "set": "group_7",
     "time": "00:55",
     "source_cue": 6
+  },
+  {
+    "front": "Impair",
+    "back": "Weaken or affect negatively",
+    "synonyms": [],
+    "notes": "Excessive drinking can impair judgement",
+    "set": "group_17",
+    "time": "00:44",
+    "source_cue": 5,
+    "confidence": 5
   },
   {
     "front": "Impede",
@@ -2272,10 +3037,37 @@
     "source_cue": 11
   },
   {
+    "front": "Improvise",
+    "back": "Create something spontaneously",
+    "synonyms": [
+      "Extemporize",
+      "Ad lib",
+      "Contrive"
+    ],
+    "notes": "When the script was lost, the actor decided to improvise",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
+    "front": "Impugn",
+    "back": "you challenge it",
+    "synonyms": [
+      "dispute",
+      "Contest"
+    ],
+    "notes": "If you impugn an idea, You, you, you try to debunk it. Again, you're not really, you're not at the point where you've disproven it, but you're definitely challenging it. You're kind of, this is like step number one. Critics impugn his motives for donating to charity",
+    "set": "group_17",
+    "time": "07:30",
+    "source_cue": 53,
+    "confidence": 1
+  },
+  {
     "front": "Inborn",
-    "back": "you're born with it present from birth, right? Innate, congenital, inherent ingrained",
+    "back": "Present from birth, innate",
     "synonyms": [],
-    "notes": "This one, I think you can guess the meaning of the word just by what it looks like. Her inborn talent for music was evident at a young age, kind of like Mozart, right? They said Mozart could play a mean piano at like two years old. Yeah, seriously, that dude was gifted from the very beginning",
+    "notes": "you're born with it present from birth, right? Innate, congenital, inherent ingrained",
     "set": "group_14",
     "time": "08:16",
     "source_cue": 60,
@@ -2289,6 +3081,41 @@
     "set": "group_4",
     "time": "00:59",
     "source_cue": 7
+  },
+  {
+    "front": "Incessant",
+    "back": "Constant (of something bad)",
+    "synonyms": [
+      "ceaseless",
+      "perpetual"
+    ],
+    "notes": "Incessant It just never goes away. I feel bad for people who have incessant ringing in their ears. maybe some of you do. That seems like that seems tough. It seems tough to have to deal with that. Just something constantly ringing in your ears all the time. The incessant noise from the construction site was annoying. Yeah, that sounds annoying",
+    "set": "group_17",
+    "time": "07:54",
+    "source_cue": 56,
+    "confidence": 1
+  },
+  {
+    "front": "Inclined",
+    "back": "she's likely to accept the offer",
+    "synonyms": [
+      "disposed"
+    ],
+    "notes": "like an incline, like a hill, like you're going up, and that's kind of what the image represents. But GRE is much more likely to use it that you have a tendency towards something. So if you're inclined to, for example, scary movies, you often watch scary movies. She was inclined to accept the offer. She's going to accept the offer. . you might see it in the noun version of inclination. So that's d",
+    "set": "group_17",
+    "time": "08:23",
+    "source_cue": 59,
+    "confidence": 4
+  },
+  {
+    "front": "Incongruous",
+    "back": "Two things don't match up",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_12",
+    "time": "05:51",
+    "source_cue": 40,
+    "confidence": 5
   },
   {
     "front": "Incredulous",
@@ -2327,6 +3154,33 @@
     "source_cue": 7
   },
   {
+    "front": "Industrious",
+    "back": "hard-working and persistent",
+    "synonyms": [
+      "diligent",
+      "Noxious",
+      "deciduous"
+    ],
+    "notes": "So the way I memorize this one is industrious equals industry. And if you work in industry, you're working hard. So that's kind of how I remember it. It's not great, but it kind of works. Sarah was the most industrious member of the team, often staying late to finish tasks",
+    "set": "group_18",
+    "time": "07:40",
+    "source_cue": 54,
+    "confidence": 5
+  },
+  {
+    "front": "Inform",
+    "back": "to give form or character",
+    "synonyms": [
+      "imbue",
+      "infuse"
+    ],
+    "notes": "This is the more academic meaning, which means to give form or character to something. So look at the example sentence. Her upbringing in a musical family informs her unique approach to composing songs. So what that means is it's kind of like characterizing it or influencing it. . We already said characterize. This is a pretty tricky one. And in ",
+    "set": "group_18",
+    "time": "08:02",
+    "source_cue": 57,
+    "confidence": 1
+  },
+  {
     "front": "Ingenuous",
     "back": "Not genius, naive and lacking experience",
     "synonyms": [],
@@ -2334,6 +3188,16 @@
     "set": "group_2",
     "time": "04:05",
     "source_cue": 29
+  },
+  {
+    "front": "Inhibit",
+    "back": "Make difficult to accomplish",
+    "synonyms": [],
+    "notes": "Fear can inhibit one from taking risks",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
   },
   {
     "front": "Inimical",
@@ -2354,6 +3218,20 @@
     "source_cue": 8
   },
   {
+    "front": "Inscrutable",
+    "back": "Not easily understood, mysterious",
+    "synonyms": [
+      "enigmatic",
+      "impenetrable",
+      "cryptic"
+    ],
+    "notes": "His expressions were inscrutable, making it hard to predict his next move",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
     "front": "Insipid",
     "back": "Boring, mundane",
     "synonyms": [],
@@ -2370,16 +3248,6 @@
     "set": "group_7",
     "time": "01:14",
     "source_cue": 8
-  },
-  {
-    "front": "Interchangeable",
-    "back": "like two items are so similar",
-    "synonyms": [],
-    "notes": "You don't care which one you get. Take for example, a dollar bill. Do you care which dollar bill you have? Not really, as long as you have a dollar bill. Those are fungible items. So . Hack need lacking creativity, derivative and overused. Jerry loves this category of word. words that mean kind of boring or dull. Some synonyms are trite, banal, pedestrian love at first sight is a hacked plot. And ",
-    "set": "group_12",
-    "time": "06:00",
-    "source_cue": 41,
-    "confidence": 5
   },
   {
     "front": "Intimate",
@@ -2409,6 +3277,34 @@
     "source_cue": 9
   },
   {
+    "front": "Inveigle",
+    "back": "persuade someone using flattery",
+    "synonyms": [
+      "ungainly",
+      "bumbling",
+      "graceless"
+    ],
+    "notes": "she managed to inveigle him into doing her work for her",
+    "set": "group_19",
+    "time": "07:39",
+    "source_cue": 57,
+    "confidence": 5
+  },
+  {
+    "front": "Inveterate",
+    "back": "Deep-rooted or long-established",
+    "synonyms": [
+      "ingrained",
+      "entrenched",
+      "hardened"
+    ],
+    "notes": "This is one that I really had to study because it's not really clear what it means. Inveterate it just means something that's been around for a while. Like, if, if you say that he's an inveterate gambler, he's, he, you're not gonna change his behavior. He's gonna gamble no matter what. so look at the example sentence. He's an inveterate, travel traveler, always exploring new p",
+    "set": "group_17",
+    "time": "08:54",
+    "source_cue": 63,
+    "confidence": 1
+  },
+  {
     "front": "Invidious",
     "back": "like I think causing Now that's insidious",
     "synonyms": [
@@ -2432,6 +3328,20 @@
     "source_cue": 11
   },
   {
+    "front": "Irksome",
+    "back": "you irritate them or you annoy them",
+    "synonyms": [
+      "vexing",
+      "exasperating",
+      "grading"
+    ],
+    "notes": "which of course comes from the verb to irk somebody. If you irk somebody, The constant noise from the construction site was irksome to the residents. Some jerry",
+    "set": "group_18",
+    "time": "08:42",
+    "source_cue": 62,
+    "confidence": 1
+  },
+  {
     "front": "Irresolute",
     "back": "not sticking to your guns",
     "synonyms": [],
@@ -2450,6 +3360,33 @@
     "source_cue": 11
   },
   {
+    "front": "Jettison",
+    "back": "abandon or get rid of as being useless",
+    "synonyms": [
+      "dispose",
+      "relinquish"
+    ],
+    "notes": "If you've ever seen the movie Alien, there's a very famous scene where something gets jettisoned in that movie. You often see it like in spaceships, jettison, the escape pod. the crew jettison to excess cargo to lighten the aircraft",
+    "set": "group_19",
+    "time": "08:05",
+    "source_cue": 60,
+    "confidence": 1
+  },
+  {
+    "front": "Judicious",
+    "back": "Characterized by good judgement",
+    "synonyms": [
+      "Prudent",
+      "Shrewd",
+      "Canny"
+    ],
+    "notes": "In handling the dispute, her judicious approach was appreciated by all parties involved.",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
+  },
+  {
     "front": "Lacks",
     "back": "very relaxed very chill",
     "synonyms": [],
@@ -2457,6 +3394,16 @@
     "set": "group_5",
     "time": "02:18",
     "source_cue": 15
+  },
+  {
+    "front": "Laconic",
+    "back": "Means you don't speak a lot",
+    "synonyms": [],
+    "notes": "Greek word to describe people who were known for not talking",
+    "set": "group_12",
+    "time": "05:51",
+    "source_cue": 40,
+    "confidence": 5
   },
   {
     "front": "Laudable",
@@ -2495,6 +3442,19 @@
     "confidence": 1
   },
   {
+    "front": "Lionize",
+    "back": "Treat someone as a celebrity or hero",
+    "synonyms": [
+      "exalt",
+      "venerate"
+    ],
+    "notes": "The artist was lionized after his groundbreaking exhibition",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
     "front": "Loathe",
     "back": "to strongly dislike even hate the",
     "synonyms": [],
@@ -2521,7 +3481,7 @@
       "articulate",
       "pertinent"
     ],
-    "notes": "clear and easy to understand. As you can see in the picture, she's like, gotcha. I understand the explanation was lucid and concise. You might see it in the form of lucidity. Lucidity. . So the opposite of pertinent is impertinent, which I think we might have studied already. If not, I apologize. Imp",
+    "notes": "She's like, gotcha. I understand the explanation was lucid and concise.",
     "set": "group_15",
     "time": "08:50",
     "source_cue": 63,
@@ -2529,14 +3489,14 @@
   },
   {
     "front": "Lucrative",
-    "back": "Not a very difficult word",
+    "back": "it produces value. It gives you money",
     "synonyms": [
       "gainful",
       "remunerative",
       "Fruitful",
       "selling"
     ],
-    "notes": "Not a very difficult word. I think most of us know this. It just means, it produces value. It gives you money. . Rare antiques can be a lucrative business. I actually watched this rare antique, a restorer on YouTube who will buy something for like 200 bucks and then restore it and sell it for like two grand. But a lot of work goes into it. It's not free money, she works really hard",
+    "notes": "Rare antiques can be a lucrative business.",
     "set": "group_12",
     "time": "07:41",
     "source_cue": 53,
@@ -2544,13 +3504,13 @@
   },
   {
     "front": "Magisterial",
-    "back": "basically kind of domineering like you're the boss",
+    "back": "Assuming authority, basically kind of domineering like you're the boss",
     "synonyms": [
       "masterful",
       "authoritative",
       "lordly"
     ],
-    "notes": "Magisterial, possessing great authority. . The way that I like to, memorize this one is, like when people say you're majesty to the king or queen, that's kind of how I remember it",
+    "notes": "When people say you're majesty to the king or queen, that's kind of how I remember it",
     "set": "group_12",
     "time": "08:18",
     "source_cue": 57,
@@ -2575,6 +3535,20 @@
     "source_cue": 15
   },
   {
+    "front": "Manacle",
+    "back": "to restrain limit or secure something",
+    "synonyms": [
+      "stifle",
+      "impede",
+      "hamper"
+    ],
+    "notes": "Manacle as a verb But where exactly does it come come from? It comes from the noun manacles, which essentially means handcuffs. like, like what the police would put on somebody's arms, especially in the past. I think nowadays we call them handcuffs, but in the past, a lot they were referred to as manacles very often. So fear of failure can manacle your creativity. Some jury",
+    "set": "group_18",
+    "time": "09:04",
+    "source_cue": 65,
+    "confidence": 1
+  },
+  {
     "front": "Marginalize",
     "back": "to push somebody to the side push somebody to the margins to marginalize",
     "synonyms": [],
@@ -2594,8 +3568,18 @@
     "confidence": 1
   },
   {
+    "front": "Mendacity",
+    "back": "dishonesty, deceit or falsehood",
+    "synonyms": [],
+    "notes": "Mendacity somebody's lying. His mendacity cost him the trust of his friends. . And you can see over in this image, this woman is wearing two faces. you might see it in the adjective form of mendacious. So keep an eye out for that",
+    "set": "group_19",
+    "time": "08:31",
+    "source_cue": 63,
+    "confidence": 1
+  },
+  {
     "front": "Metaphorical",
-    "back": "of course it comes from the word metaphor",
+    "back": "something that is symbolic for something else",
     "synonyms": [
       "figurative",
       "allegorical",
@@ -2603,7 +3587,7 @@
       "Of",
       "course"
     ],
-    "notes": "of course it comes from the word metaphor. As you can see, this guy's rowing a canoe in his living room, which in reality, well, I guess the canoe is really in there. He's just pretending that he's on the ocean with the picture. So I guess that's the metaphor. . The metaphor is that person's very strong. A sea of troubles is a metaphorical expression. Yeah, you don't literally have a sea of troubl",
+    "notes": "of course it comes from the word metaphor. A sea of troubles is a metaphorical expression. You don't literally have a sea of trouble",
     "set": "group_13",
     "time": "09:19",
     "source_cue": 65,
@@ -2627,7 +3611,7 @@
       "satirize",
       "satirize"
     ],
-    "notes": "to copy, to imitate or copy somebody. . He could mimic his favorite actors perfectly",
+    "notes": "He could mimic his favorite actors perfectly",
     "set": "group_13",
     "time": "09:59",
     "source_cue": 70,
@@ -2641,6 +3625,20 @@
     "set": "group_1",
     "time": "02:24",
     "source_cue": 17
+  },
+  {
+    "front": "Miserly",
+    "back": "very stingy, very greedy",
+    "synonyms": [
+      "Parsimonious",
+      "Stingy",
+      "Ambivalent"
+    ],
+    "notes": "You don't want to give up your own stuff, reluctant to spend or share. the miserly old man hoarded all of his wealth. Usually whenever we think of a miser, the first stereotype we think of as an old man, it's kind of unfair to the old man. Maybe old men are very generous. How do we know? I guess if you look at the world, all of the billionaires are old men for the mo",
+    "set": "group_17",
+    "time": "09:37",
+    "source_cue": 68,
+    "confidence": 1
   },
   {
     "front": "Misnomer",
@@ -2661,6 +3659,18 @@
     "source_cue": 11
   },
   {
+    "front": "Modest",
+    "back": "limited in quantity or amount",
+    "synonyms": [
+      "scanty"
+    ],
+    "notes": "despite his achievements, he remained a modest individual.",
+    "set": "group_18",
+    "time": "09:34",
+    "source_cue": 69,
+    "confidence": 1
+  },
+  {
     "front": "Momentary",
     "back": "again short-lasting temporary",
     "synonyms": [],
@@ -2670,6 +3680,19 @@
     "source_cue": 9
   },
   {
+    "front": "Monotonous",
+    "back": "Lacking in variety, repetitively dull",
+    "synonyms": [
+      "Tedious",
+      "wearisome"
+    ],
+    "notes": "His monotonous voice put everyone to sleep",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
     "front": "Mundane",
     "back": "very boring a rosaic not interesting dull nettlesome",
     "synonyms": [],
@@ -2677,6 +3700,33 @@
     "set": "group_8",
     "time": "01:31",
     "source_cue": 9
+  },
+  {
+    "front": "Munificent",
+    "back": "More generous than is necessary",
+    "synonyms": [
+      "beneficent",
+      "philanthropic",
+      "bountiful"
+    ],
+    "notes": "the munificent donation allowed the hospital to build a new wing.",
+    "set": "group_19",
+    "time": "00:21",
+    "source_cue": 2,
+    "confidence": 1
+  },
+  {
+    "front": "Naive",
+    "back": "A lack of experience or judgement",
+    "synonyms": [
+      "gullible",
+      "ingenuous"
+    ],
+    "notes": "We know what naive is, right? This is a GRE word, sorry, a tova word. If somebody's naive, they're, they're not stupid, stupid is the wrong word. They are just in a position where they lack information, and because of that, they don't really have the experience or the judgment to make a wise call. Her naive assumption was that everyone would play fair. You might see it in the noun form of naivete.",
+    "set": "group_19",
+    "time": "09:28",
+    "source_cue": 69,
+    "confidence": 5
   },
   {
     "front": "Negligent",
@@ -2706,6 +3756,20 @@
     "source_cue": 10
   },
   {
+    "front": "Noble",
+    "back": "having high moral qualities",
+    "synonyms": [
+      "virtuous",
+      "upright",
+      "righteous"
+    ],
+    "notes": "Again, this is a TOEFL word. I think we all know what this is. If somebody's noble, it could have a couple of definitions. It could kind of refer to the, the aristocracy. somebody kind of like that upper class echelon. But that's not necessarily a positive connotation because a lot of people have a negative viewpoint of kind of the, the nobility or the, aristocracy. But it has a more general meani",
+    "set": "group_19",
+    "time": "10:03",
+    "source_cue": 73,
+    "confidence": 1
+  },
+  {
     "front": "Nonchalant",
     "back": "to give a warning to warn that something often unpleasant is going to happen",
     "synonyms": [
@@ -2718,6 +3782,20 @@
     "source_cue": 46
   },
   {
+    "front": "Noxious",
+    "back": "Harmful or hazardous, injurious",
+    "synonyms": [
+      "Virulent",
+      "Pernicious",
+      "Vile"
+    ],
+    "notes": "This just looks bad, right? I mean, you look at this word, it just looks bad. Harmful. Poisonous. And that's what it means. They were advised to stay indoors due to the noxious fumes. Some jerry synonyms are ve ve virulent. I think we, in a previous video, we tried, we, we listened to the pronunciation of this virulent. I think that that's how it is. Virulent, pernicious and vile",
+    "set": "group_18",
+    "time": "09:56",
+    "source_cue": 72,
+    "confidence": 1
+  },
+  {
     "front": "Nullify",
     "back": "to cancel it",
     "synonyms": [],
@@ -2728,20 +3806,20 @@
   },
   {
     "front": "Numinous",
-    "back": "to make something unclear",
+    "back": "Having a spiritual or ghostly or religious quality.",
     "synonyms": [
       "sacred",
       "Otherworldly",
       "transcendent"
     ],
-    "notes": "spiritual. kind of like the feeling you get when you walk into a very beautiful, massive church. In Europe, for example, . The church had a numerous numinous aura that calmed the visitors. I guess it only calms the visitors if you feel like you're going to heaven, right? If you feel like you're going the other way, it probably makes you nervous. Obscure, that is an adjective and a verb. So some sy",
+    "notes": "Like the feeling you get when you walk into a very beautiful, massive church. The church had a numinous aura that calmed the visitors.",
     "set": "group_13",
     "time": "10:05",
     "source_cue": 71,
     "confidence": 4
   },
   {
-    "front": "Obeyance",
+    "front": "Obeisance",
     "back": "The verb to obey",
     "synonyms": [
       "homage",
@@ -2754,6 +3832,16 @@
     "time": "05:31",
     "source_cue": 39,
     "confidence": 1
+  },
+  {
+    "front": "Obscure",
+    "back": "Adjective or a verb, not transparent/unclear. Verb meant to make something unclear.",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_13",
+    "time": "10:05",
+    "source_cue": 71,
+    "confidence": 4
   },
   {
     "front": "Obsequious",
@@ -2802,9 +3890,9 @@
   },
   {
     "front": "Onerous",
-    "back": "severe criticism or public shame",
+    "back": "Difficult to complete or taxing",
     "synonyms": [],
-    "notes": "When something is onerous, it's difficult. It's not easy. It, it requires a lot of energy to do. Some synonyms are formidable, taxing. Herculean. I like saying that Herculean, the onerous task of cleaning the entire house was left to her. to me, I mean, that doesn't seem like that onerous of a task because when I clean, I put on a podcast, it's kind of a soothing in a way. Appium, this vilificatio",
+    "notes": "When something is onerous, it's difficult. It's not easy. It, it requires a lot of energy to do",
     "set": "group_12",
     "time": "08:41",
     "source_cue": 59,
@@ -2818,6 +3906,16 @@
     "set": "group_4",
     "time": "01:58",
     "source_cue": 14
+  },
+  {
+    "front": "Opprobrium",
+    "back": "Harsh criticism or censure",
+    "synonyms": [],
+    "notes": "to attach somebody",
+    "set": "group_12",
+    "time": "08:41",
+    "source_cue": 59,
+    "confidence": 5
   },
   {
     "front": "Ostentatious",
@@ -2850,7 +3948,7 @@
       "Manifest",
       "patent"
     ],
-    "notes": "It's very clear. . Her overt criticism was surprising to many",
+    "notes": "It's very clear. Her overt criticism was surprising to many",
     "set": "group_13",
     "time": "10:52",
     "source_cue": 76,
@@ -2894,6 +3992,20 @@
     "source_cue": 16
   },
   {
+    "front": "Parochial",
+    "back": "narrow-minded, somebody who has a limited perspective",
+    "synonyms": [
+      "myopic",
+      "insular",
+      "provincial"
+    ],
+    "notes": "The curriculum was criticized for its parochial viewpoint. Some synonyms are myopic, insular and provincial. Of course, the word myopic comes from myopia, which describes somebody who is nearsighted. somebody who can't see very far, in terms of glasses, I don't know how many of you wear glasses, but you probably have seen that word myopia before. when you visit the eye doctor's office",
+    "set": "group_19",
+    "time": "10:37",
+    "source_cue": 77,
+    "confidence": 1
+  },
+  {
     "front": "Parsimonious",
     "back": "being very stingy, very frugal",
     "synonyms": [
@@ -2901,11 +4013,38 @@
       "stinting",
       "penurious"
     ],
-    "notes": "being very stingy, very frugal. You, you're a penny pincher. You hate spending money. . His parsimonious habits meant he rarely treated others. when you go out, you definitely wanna split the bill, or at least, take care of other people. You don't wanna always people taking care of you when you're at the restaurant, right?",
+    "notes": "His parsimonious habits meant he rarely treated others. when you go out, you definitely wanna split the bill, or at least, take care of other people.",
     "set": "group_12",
     "time": "09:27",
     "source_cue": 64,
     "confidence": 4
+  },
+  {
+    "front": "Patent",
+    "back": "obvious",
+    "synonyms": [
+      "plain",
+      "self-evident"
+    ],
+    "notes": "And we're not talking about patent in the sense of you go and invent something and get a patent. We're talking the adjective, If you look at this image over here, we have six birds, but clearly one of them stands out compared to the other one. it's a patent fact that smoking is harmful",
+    "set": "group_17",
+    "time": "10:22",
+    "source_cue": 74,
+    "confidence": 1
+  },
+  {
+    "front": "Peculiar",
+    "back": "Strange, unusual, or surprising",
+    "synonyms": [
+      "Uncanny",
+      "anomalous",
+      "idiosyncratic"
+    ],
+    "notes": "There's a peculiar smell coming from the kitchen",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
   },
   {
     "front": "Pedantic",
@@ -2917,6 +4056,20 @@
     "source_cue": 16
   },
   {
+    "front": "Pedestrian",
+    "back": "lacking excitement or imagination",
+    "synonyms": [
+      "dull",
+      "plotting",
+      "tedious"
+    ],
+    "notes": "Pedestrian of course, But in this case, we're talking about the adjective, which means boring, dull, trite, unoriginal, et cetera, et cetera. Critics describe the play as pedestrian and uninspiring. Now, why does this word have two very different meanings? No clue. Sometimes languages are just weird",
+    "set": "group_19",
+    "time": "11:13",
+    "source_cue": 81,
+    "confidence": 1
+  },
+  {
     "front": "Pellucid",
     "back": "clear",
     "synonyms": [
@@ -2924,7 +4077,7 @@
       "translucent",
       "unambiguous"
     ],
-    "notes": "which I usually remember just because it sounds like the word lucid. And lucid So pellucid water means clear water, right? But it can also mean like describing a book as lucid means. It's clear and easy to understand. . Lake Tahoe is famous for its lucid water. Yeah, if you look up, look up photos of Lake Tahoe, it's like super, super clear",
+    "notes": "It sounds like the word lucid. So pellucid water means clear water, right? But it can also mean like describing a book as lucid means. It's clear and easy to understand.",
     "set": "group_13",
     "time": "11:07",
     "source_cue": 78,
@@ -2961,26 +4114,40 @@
   },
   {
     "front": "Peripheral",
-    "back": "like on the side",
+    "back": "on the outside, or unimportant",
     "synonyms": [
       "subsidiary",
       "tangential",
       "trivial"
     ],
-    "notes": "on the periphery, So you can, reasonably see why it means of marginal importance. It means minor. . The issue was only of peripheral importance to the main discussion. And again, you might see it in its noun form of periphery. Provocative comes from the verb to provoke somebody. And if you provoke somebody, you're trying to get, an emotional reaction out of them, right? Typically like a negative o",
+    "notes": "on the periphery, So you can, reasonably see why it means of marginal importance",
     "set": "group_12",
     "time": "09:52",
     "source_cue": 67,
     "confidence": 4
   },
   {
+    "front": "Pernicious",
+    "back": "harmful or damaging often in a subtle way",
+    "synonyms": [
+      "injurious",
+      "detrimental",
+      "deleterious"
+    ],
+    "notes": "So for example, if you smoke one cigarette, you're not gonna die, but over time it will do its damage. The spread of misinformation has a pernicious effect on society. Some synonyms are injurious, which of course looks like injury, detrimental and deleterious, which I think we've already studied. Deleterious",
+    "set": "group_18",
+    "time": "10:24",
+    "source_cue": 75,
+    "confidence": 1
+  },
+  {
     "front": "Perpetuate",
-    "back": "to go on forever, right? Or make something con, basically make something not stop",
+    "back": "To perpetuate something means to keep it going, to keep it continuing, to maintain it",
     "synonyms": [
       "sustained",
       "maintained"
     ],
-    "notes": "to go on forever, right? Or make something con, basically make something not stop. So some, . Prolong the movies serve to perpetuate the myth of the noble outlaw. So obviously, the myth of the outlaw was continuing",
+    "notes": "Basically make something not stop. Sequential movies serve to perpetuate the myth of the noble outlaw. So obviously, the myth of the outlaw was continuing",
     "set": "group_13",
     "time": "11:36",
     "source_cue": 81,
@@ -2997,19 +4164,9 @@
   },
   {
     "front": "Pertinent",
-    "back": "on topic, suitable, important or relevant, something like that",
-    "synonyms": [
-      "material",
-      "not",
-      "material",
-      "the",
-      "noun",
-      "but",
-      "material",
-      "The",
-      "adjective"
-    ],
-    "notes": "off topic or rude. So it's kind of, it's kind of a weird double meaning, but pertinent just has one meaning, and So she provided data pertinent to the case, shedding light on the mystery. . This is material means it's like relevant. We, we need to consider this apt, which we've already studied and germane",
+    "back": "on topic, suitable, important or relevant",
+    "synonyms": [],
+    "notes": "So she provided data pertinent to the case, shedding light on the mystery.",
     "set": "group_15",
     "time": "09:22",
     "source_cue": 66,
@@ -3027,6 +4184,34 @@
     "set": "group_11",
     "time": "07:23",
     "source_cue": 51,
+    "confidence": 1
+  },
+  {
+    "front": "Petulant",
+    "back": "impatient, making reckless decisions, not thinking carefully through things",
+    "synonyms": [
+      "peevish",
+      "cross",
+      "irascible"
+    ],
+    "notes": "Petulant child. You petulant child, Her petulant behavior made her difficult to work with",
+    "set": "group_17",
+    "time": "10:42",
+    "source_cue": 77,
+    "confidence": 1
+  },
+  {
+    "front": "Pithy",
+    "back": "expressing ideas in a very concise manner",
+    "synonyms": [
+      "terse",
+      "succinct",
+      "trenchant"
+    ],
+    "notes": "like the pit of a fruit where it's kind of smaller than the fruit. So it's like, get to the core of it, get to the, get to the point. the pit is the core of the fruit. So pithy Get to the point he had a knack for pithy comments. . So this is where we get into words that mean flexible words like malleable plastic, plitt, pliable, all of these",
+    "set": "group_17",
+    "time": "11:08",
+    "source_cue": 80,
     "confidence": 1
   },
   {
@@ -3066,6 +4251,20 @@
     "source_cue": 15
   },
   {
+    "front": "Pliant",
+    "back": "flexible or easily influenced",
+    "synonyms": [
+      "elastic",
+      "malleable",
+      "docile"
+    ],
+    "notes": "He was too pliant to the company's demands.",
+    "set": "group_17",
+    "time": "11:08",
+    "source_cue": 80,
+    "confidence": 1
+  },
+  {
     "front": "Plotting",
     "back": "very slow",
     "synonyms": [],
@@ -3094,13 +4293,13 @@
   },
   {
     "front": "Polymath",
-    "back": "like more than one, like Multiple, right? So polymath means someone who's good at multiple subjects, multiple areas of knowledge, multiple domains, a person with broad knowledge",
+    "back": "A person with broad knowledge",
     "synonyms": [
       "savant",
       "multi-disciplinarian",
       "erudite"
     ],
-    "notes": "Now, this has nothing to do with math necessarily. So poly . Leonardo da Vinci was a true polymath excelling in art, science and engineering. Yeah, that, that guy did it all right? That guy did it all painted the Mona Lisa designed a helicopter that obviously couldn't fly, but he, he drew one, he drew a helicopter and he invented some, some crazy stuff as well",
+    "notes": "like more than one, like Multiple, right? So polymath means someone who's good at multiple subjects, multiple areas of knowledge, multiple domains, a person with broad knowledge",
     "set": "group_14",
     "time": "08:47",
     "source_cue": 64,
@@ -3126,16 +4325,29 @@
   },
   {
     "front": "Preclude",
-    "back": "he likes spicy foods, right? If you look at this graphic, there's like a chain connecting the phone to the person's wrist, implying that they have a really strong predilection for their phone, which I'm sure a lot of us do",
+    "back": "to prevent something from occurring",
     "synonyms": [
-      "block impede",
-      "hinder his injury",
-      "precluded him from competing in the race"
+      "block",
+      "impede"
     ],
-    "notes": "Preclude really has nothing to do with like pre, uh, I guess that's not true because to preclude means to prevent something from occurring. So obviously you have to do it before. Okay, so I suppose you could think of it that way. Yeah. To preclude something means to kind of prevent something from happening. Some Next one is predilection. A predilection is like a tendency or a fondness for something, a preference or bias towards something. Uh, so some synonyms are fondness, partiality, penchant, or ponant. If you wanna use that French accent, he has a predilection for spicy foods, Next one is rapacious, uh, which means just greedy. I mean, imagine somebody's trying to like rape the land. You know, that's a common phrase. Someone tries to rape the land. So in this case, they're just trying to take all the resources and everything. So excessively greedy or grasping. Some synonyms are grasping. I just said that avaricious inquisitive, the rapacious corporation was always looking to expand regardless of the consequences. You might see it in the noun form of ity",
+    "notes": "Preclude really has nothing to do with like pre, I guess that's not true because to preclude So obviously you have to do it before. Okay, so I suppose you could think of it that way. Yeah. To preclude something means to kind of prevent something from happening",
     "set": "group_11",
     "time": "07:52",
-    "source_cue": 54
+    "source_cue": 54,
+    "confidence": 1
+  },
+  {
+    "front": "Predicament",
+    "back": "like a dilemma or a problem or a difficult situation",
+    "synonyms": [
+      "quandary",
+      "pickle"
+    ],
+    "notes": "The sudden rainstorm left us in a predicament as we had no brella. The GRE synonyms are plight, quandary and pickle pickle's. A little bit slangy. To be honest. I would be surprised if the GR used that word. But yeah, you might hear someone say, I'm in a pickle right now. What they mean is I'm in a dilemma",
+    "set": "group_18",
+    "time": "10:52",
+    "source_cue": 78,
+    "confidence": 1
   },
   {
     "front": "Predilection",
@@ -3150,6 +4362,20 @@
     "set": "group_11",
     "time": "08:16",
     "source_cue": 57,
+    "confidence": 1
+  },
+  {
+    "front": "Premeditate",
+    "back": "Consider or plan beforehand",
+    "synonyms": [
+      "conspire",
+      "scheme",
+      "orchestrate"
+    ],
+    "notes": "The theft was clearly premeditated",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
     "confidence": 1
   },
   {
@@ -3169,6 +4395,33 @@
     "set": "group_6",
     "time": "02:09",
     "source_cue": 15
+  },
+  {
+    "front": "Prevaricate",
+    "back": "evade the truth by being evasive",
+    "synonyms": [
+      "equivocate",
+      "waver"
+    ],
+    "notes": "It means to not give a clear answer. you're probably talking outta both sides of your mouth 'cause you don't directly want to answer the question. He would always prevaricate when asked about his past. Some synonyms are equivocate, waiver and fence. Yeah, feel like kinda like you're on the fence. Like, which way, which way are you gonna go? You're on the fence. So that's where the word, fence come",
+    "set": "group_19",
+    "time": "11:42",
+    "source_cue": 84,
+    "confidence": 1
+  },
+  {
+    "front": "Prime",
+    "back": "prepare something for use, major",
+    "synonyms": [
+      "Equip",
+      "gear up",
+      "chief"
+    ],
+    "notes": "the pump needs to be primed before it will work",
+    "set": "group_19",
+    "time": "12:09",
+    "source_cue": 88,
+    "confidence": 1
   },
   {
     "front": "Pristine",
@@ -3207,6 +4460,34 @@
     "source_cue": 31
   },
   {
+    "front": "Proficient",
+    "back": "you're good at something, you're skilled",
+    "synonyms": [
+      "seasoned",
+      "Adroit",
+      "dexterous"
+    ],
+    "notes": "And over here we got the Bob Ross, the painter. the guy that was on tv. And pro provision",
+    "set": "group_18",
+    "time": "11:16",
+    "source_cue": 81,
+    "confidence": 1
+  },
+  {
+    "front": "Profligate",
+    "back": "Inclined to waste resources",
+    "synonyms": [
+      "improvident",
+      "prodigal",
+      "thriftless"
+    ],
+    "notes": "His profligate spending on luxury cars and lavish vacations soon left him in financial ruin",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
     "front": "Profundity",
     "back": "great wisdom great knowledge",
     "synonyms": [],
@@ -3234,6 +4515,20 @@
     "source_cue": 18
   },
   {
+    "front": "Prolix",
+    "back": "using too many words; long-winded",
+    "synonyms": [
+      "protracted",
+      "verbose",
+      "ponderous"
+    ],
+    "notes": "The speaker's prolix explanation was tiresome for the audience.",
+    "set": "group_18",
+    "time": "00:21",
+    "source_cue": 2,
+    "confidence": 1
+  },
+  {
     "front": "Prophetic",
     "back": "able to predict the future",
     "synonyms": [],
@@ -3244,9 +4539,12 @@
   },
   {
     "front": "Propriety",
-    "back": "Think like, oh, this is proper behavior",
-    "synonyms": [],
-    "notes": "again, the easiest way to remember this one is it looks like proper. Think like, oh, this is proper behavior. so that's how I remember it. You can see that this young person is walking this, older lady across the street, showing a lot of propriety in the royal court. One had to act with the utmost propriety. Some synonyms are decorum, etiquette, discretion, discretion's also one of our words, it c",
+    "back": "Conformity to proper behavior",
+    "synonyms": [
+      "Decorum",
+      "Etiquette"
+    ],
+    "notes": "Looks like proper. Think like, oh, this is proper behavior. You can see that this young person is walking this, older lady across the street, showing a lot of propriety in the royal court. One had to act with the utmost propriety. Some synonyms are decorum, etiquette, discretion, discretion's also one of our words, it c",
     "set": "group_15",
     "time": "09:48",
     "source_cue": 69,
@@ -3263,13 +4561,13 @@
   },
   {
     "front": "Provocative",
-    "back": "causing irritation",
+    "back": "cause problems to antagonize, causing irritation",
     "synonyms": [
       "goading",
       "affronting",
       "galling"
     ],
-    "notes": "causing irritation. Often, intentionally. . And you might see it in the noun form of provocation. Renounce, no, look at the picture. No. I firmly reject or give up. Some synonyms are for swear. A juror disavow, she decided to renounce her citizenship. I think if you renounce us citizenship, you have to pay like an exit tax. Like a lot of money. Yeah, it's, it's, it's a, it's like it's hard to give",
+    "notes": "Often, intentionally. And you might see it in the noun form of provocation.",
     "set": "group_12",
     "time": "10:25",
     "source_cue": 71,
@@ -3321,6 +4619,20 @@
     "source_cue": 24
   },
   {
+    "front": "Radical",
+    "back": "big as in major, but it can also mean a person who's advocating reform or somebody who has like a very controversial opinion or something that's unconventional",
+    "synonyms": [
+      "resurgent",
+      "renewed",
+      "rekindled"
+    ],
+    "notes": "Again, kind of a TOEFL word. This is kind of an easy list to be honest. it has a couple of meanings. It can The company is undergoing radical changes. Of course, in that context there it just means big, big changes. Some jerry synonyms are absolute thorough and revolutionary. We've gotta be nearing the end here. Let's see. We have 1, 2, 3, 4. Okay, four more left",
+    "set": "group_19",
+    "time": "12:31",
+    "source_cue": 91,
+    "confidence": 1
+  },
+  {
     "front": "Rapacious",
     "back": "just greedy",
     "synonyms": [],
@@ -3345,6 +4657,20 @@
     "confidence": 1
   },
   {
+    "front": "Reconcile",
+    "back": "Bring back or return to harmony",
+    "synonyms": [
+      "harmonize",
+      "square",
+      "syncretize"
+    ],
+    "notes": "She tried to reconcile her siblings after their disagreement",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
     "front": "Recondite",
     "back": "very difficult to understand, obscure, abstruse, a recondite book for example",
     "synonyms": [],
@@ -3352,6 +4678,20 @@
     "set": "group_4",
     "time": "03:35",
     "source_cue": 25
+  },
+  {
+    "front": "Recrudescent",
+    "back": "breaking out again, reviving",
+    "synonyms": [
+      "resurgent",
+      "renewed",
+      "rekindled"
+    ],
+    "notes": "there are fears of a recrudescent epidemic",
+    "set": "group_19",
+    "time": "00:21",
+    "source_cue": 2,
+    "confidence": 1
   },
   {
     "front": "Refine",
@@ -3387,12 +4727,30 @@
     "synonyms": [
       "adore",
       "savor",
-      "rejoice in"
+      "rejoice",
+      "in",
+      "For",
+      "example"
     ],
-    "notes": "Not the pickles that you put on your hotdog, but it's the verb, Uh, some For example, you could relish a, a really good meal. You could relish a really good glass of wine. Uh, the the sentence that we have here is she relish the opportunity to showcase her skills. So she wanted to show them off. She enjoyed doing that",
+    "notes": "Not the pickles that you put on your hotdog, but it's the verb, . You could relish a really good glass of wine. the the sentence that we have here is she relish the opportunity to showcase her skills. So she wanted to show them off. She enjoyed doing that",
     "set": "group_11",
     "time": "09:14",
-    "source_cue": 64
+    "source_cue": 64,
+    "confidence": 1
+  },
+  {
+    "front": "Renounce",
+    "back": "To give it up",
+    "synonyms": [
+      "goading",
+      "affronting",
+      "galling"
+    ],
+    "notes": "I renounce the GRE",
+    "set": "group_12",
+    "time": "10:25",
+    "source_cue": 71,
+    "confidence": 4
   },
   {
     "front": "Reproach",
@@ -3405,9 +4763,9 @@
   },
   {
     "front": "Reticent",
-    "back": "someone is shy, reserved, they don't like to talk a lot",
+    "back": "Keeping one's opinions to oneself, reserved",
     "synonyms": [],
-    "notes": "someone is shy, reserved, they don't like to talk a lot. inhibited dnt unassuming though an expert in his field, he was reticent about his own achievements. And you might see it in the noun version of reticence. that's not always true. I mean, if you study like Newton and lead nets, they were not reticent about their own achievements. They, they went at it about who invented calculus. But some aca",
+    "notes": "someone is shy, reserved, they don't like to talk a lot.",
     "set": "group_14",
     "time": "09:23",
     "source_cue": 68,
@@ -3421,6 +4779,19 @@
     "set": "group_7",
     "time": "03:20",
     "source_cue": 22
+  },
+  {
+    "front": "Ruminate",
+    "back": "Meditate or reflect, ponder over",
+    "synonyms": [
+      "contemplate",
+      "mull over"
+    ],
+    "notes": "She ruminated on the feedback she received",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
   },
   {
     "front": "Sagacious",
@@ -3441,6 +4812,20 @@
     "source_cue": 22
   },
   {
+    "front": "Sanctimonious",
+    "back": "you're not really like moral, but you like to tell everybody you are",
+    "synonyms": [
+      "self-righteous",
+      "anxious",
+      "smug"
+    ],
+    "notes": "Or maybe you are moral. Maybe you actually follow the rules. But the reason you follow the rules is so you can kind of feel superior to other people. You're not following them on their own merits. You're basically saying, I never speed because by not speeding, I get to feel better about myself compared to other people. So it's kind of like moral, but with a negative connotation a little bit. her s",
+    "set": "group_17",
+    "time": "12:08",
+    "source_cue": 87,
+    "confidence": 1
+  },
+  {
     "front": "Sanguine",
     "back": "that somebody is very optimistic it describing an optimistic person",
     "synonyms": [],
@@ -3451,14 +4836,13 @@
   },
   {
     "front": "Satirical",
-    "back": "",
-    "synonyms": [
-      "sarcastic"
-    ],
-    "notes": "Obviously this comes from satire, you know, like the onion, you know that newspaper on the online the onion articles. Uh, it means using humor or irony to criticize. So some Sardonic scornful, the satirical play, poked fun at societal norms. If you're looking for the best example of satire, you definitely wanna check out, uh, the Onion at online newspaper. Check it out",
+    "back": "using humor or irony to criticize",
+    "synonyms": [],
+    "notes": "Obviously this comes from satire, like the onion, that newspaper on the online the onion articles. So some synonyms are sarcastic. Sardonic scornful, the satirical play, poked fun at societal norms. If you're looking for the best example of satire, you definitely wanna check out, the Onion at online newspaper. Check it out",
     "set": "group_11",
     "time": "09:48",
-    "source_cue": 68
+    "source_cue": 68,
+    "confidence": 1
   },
   {
     "front": "Scant",
@@ -3471,7 +4855,7 @@
   },
   {
     "front": "Scathing",
-    "back": "So this of course comes from caustic, like a, like a very scathing criticism",
+    "back": "Highly hostile, highly critical",
     "synonyms": [],
     "notes": "So this of course comes from caustic, like a, like a very scathing criticism. Harshly or bitterly critical vitriolic, some synonyms, morden, blistering, caustic. The review was scathing, criticizing every aspect of the product. If you've ever seen the movie Chef, that entire movie kind of hinges on a scathing review. It's a good movie. Check out that movie chef",
     "set": "group_13",
@@ -3481,13 +4865,30 @@
   },
   {
     "front": "Scintillating",
-    "back": "really bright, like in the sense that it attracts your attention",
-    "synonyms": [],
-    "notes": "impressively clever, exciting, or abusing. It can also She gave a scintillating performance on stage. Some synonyms are vivacious, dazzling, chorus, sad. I, I don't know that word. That's a new one. Even for me, even though I do Geri as a job, sensational in common",
+    "back": "Impressively clever, exciting, amusing",
+    "synonyms": [
+      "Vivacious",
+      "Dazzling"
+    ],
+    "notes": "really bright, like in the sense that it attracts your attention",
     "set": "group_15",
     "time": "10:23",
     "source_cue": 73,
     "confidence": 4
+  },
+  {
+    "front": "Scorn",
+    "back": "to express strong disapproval",
+    "synonyms": [
+      "derived",
+      "disdain",
+      "disparage"
+    ],
+    "notes": "She scorned his advances and walked away confidently. Okay, wow, that guy just got rejected big time. Some verbs are, sorry, some G",
+    "set": "group_18",
+    "time": "12:06",
+    "source_cue": 88,
+    "confidence": 1
   },
   {
     "front": "Scrupulous",
@@ -3508,28 +4909,60 @@
     "source_cue": 25
   },
   {
+    "front": "Sensational",
+    "back": "Exaggerated for effect",
+    "synonyms": [
+      "Overdramatized",
+      "Lurid",
+      "Melodramatic"
+    ],
+    "notes": "The magazine is known for its sensational headlines",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
+  },
+  {
     "front": "Sham",
     "back": "fake or false or not genuine",
     "synonyms": [
       "bogus",
       "spurious",
-      "and fraudulent"
+      "and",
+      "fraudulent"
     ],
-    "notes": "You know, the whole thing was a sham. It was just fake. Uh, some The man pedaled sham remedies to a gullible clientele. Now sham is a word that can be both a noun and an adjective. So keep that in mind",
+    "notes": "the whole thing was a sham. It was just fake. . The man pedaled sham remedies to a gullible clientele. Now sham is a word that can be both a noun and an adjective. So keep that in mind",
     "set": "group_11",
     "time": "10:14",
-    "source_cue": 71
+    "source_cue": 71,
+    "confidence": 1
   },
   {
     "front": "Skirt",
-    "back": "",
+    "back": "the verb to go around or avoid something",
     "synonyms": [
-      "evade"
+      "evade",
+      "Sidesteps",
+      "circumvent"
     ],
-    "notes": "Again, not the clothing item. That would be too easy. It means the verb to go around or avoid something. Some Sidesteps circumvent. He skirted the difficult question by changing the topic. I think we're getting near the end here. Three more. Uh, so the third to last one is sluggish. This one, you can guess the meaning. Think about a slug. It's very slow, right? So sluggish means lacking energy, slow and listless. Some synonyms are inert, orpi and lethargic after a large meal. Like at Thanksgiving, he felt sluggish and ready for a nap. The second to last one is Spartan, which kind of coincides or matches with the idea of the Spartan warrior as long as you know that they really, uh, hated luxury and they like to lead a very simple live, uh, a very simple life. Lives, I think lives. Um, so in this case, Spartan means marked by simplicity or frugality. So very simple. Uh, if you look at the diagram here, it's just a plain room. There's no furniture. Some synonyms are austere, stringent, and acetic or acetic. The monk's room was spartan with only essential items. And then finally the last word is truculent. Again, you can Think about this as a truck like coming at you. Truant means aggressive, aggressively combative like you always wanna fight. Some synonyms are ignatious, bellicose and obstreperous. I don't know if I said that correctly. The truculent student constantly challenge the teacher's authority and then you might encounter it in its noun form of truculence. Everybody that is group 11. I hope you enjoyed it",
+    "notes": "Again, not the clothing item. That would be too easy. . He skirted the difficult question by changing the topic. I think we're getting near the end here. Three more. so",
     "set": "group_11",
     "time": "10:33",
-    "source_cue": 73
+    "source_cue": 73,
+    "confidence": 1
+  },
+  {
+    "front": "Skittish",
+    "back": "Easily scared, timid, difficult to control",
+    "synonyms": [
+      "restive",
+      "fidgety"
+    ],
+    "notes": "The skittish kitten darted under the couch at the slightest sound",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
   },
   {
     "front": "Skullduggery",
@@ -3554,6 +4987,19 @@
     "confidence": 1
   },
   {
+    "front": "Sophisticated",
+    "back": "Experienced, worldly, cultured",
+    "synonyms": [
+      "Cosmopolitan",
+      "Cultivated"
+    ],
+    "notes": "His sophisticated taste in art and music suggested a worldly sensibility",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
+  },
+  {
     "front": "Soporific",
     "back": "sleep inducing so if it's a soporific class, it means you want to sleep in it",
     "synonyms": [],
@@ -3561,6 +5007,20 @@
     "set": "group_7",
     "time": "03:59",
     "source_cue": 26
+  },
+  {
+    "front": "Sound",
+    "back": "Based on reason, sense, or judgement",
+    "synonyms": [
+      "valid",
+      "weighty",
+      "cogent"
+    ],
+    "notes": "We're talking about logic. If something is sound, it's based on reason, sense or judgment. His decision was sound given the circumstances",
+    "set": "group_17",
+    "time": "12:48",
+    "source_cue": 92,
+    "confidence": 1
   },
   {
     "front": "Spartan",
@@ -3586,20 +5046,6 @@
     "set": "group_6",
     "time": "02:36",
     "source_cue": 18
-  },
-  {
-    "front": "Speech",
-    "back": "that it's kind of distorting the truth",
-    "synonyms": [
-      "overdramatized",
-      "lurid",
-      "melodramatic"
-    ],
-    "notes": "like, it's amazing. It's the, the movie is sensational. You have to see it. But in the academic sense, whenever something is sensational, It's exaggerating, it's making the thing the problem seem worse than it is or better than it is, usually worse than it is. The magazine is known for its sensational headlines. . But this one is focusing on the idea that this person is very urbane. kind of like a",
-    "set": "group_15",
-    "time": "10:49",
-    "source_cue": 76,
-    "confidence": 4
   },
   {
     "front": "Spendthrift",
@@ -3648,13 +5094,13 @@
   },
   {
     "front": "Strife",
-    "back": "like fighting if there's a lot of strife in a country that's not good",
+    "back": "Conflict or struggle",
     "synonyms": [
       "friction",
       "discord",
       "dissension"
     ],
-    "notes": "Strife just So conflict or struggle, the political strife in the country was concerning",
+    "notes": "like fighting if there's a lot of strife in a country that's not good",
     "set": "group_15",
     "time": "11:45",
     "source_cue": 82,
@@ -3662,9 +5108,9 @@
   },
   {
     "front": "Stringent",
-    "back": "like caustic or bitter",
+    "back": "Strict or severe, tight",
     "synonyms": [],
-    "notes": "Remember we had a stringent, Stringent means strict or severe. So they're a little bit different. They're kind of similar, but a little bit different. it means rigid, exacting, draconian. What is going on in this image? Is his husband angry that the wife came home late? Wow. Okay, come on man. It's 2024. Come on. The company has stringent guidelines for safety",
+    "notes": "It means rigid, exacting, draconian.",
     "set": "group_14",
     "time": "10:22",
     "source_cue": 75,
@@ -3678,6 +5124,20 @@
     "set": "group_6",
     "time": "02:58",
     "source_cue": 21
+  },
+  {
+    "front": "Subordinate",
+    "back": "having a lower rank, less important",
+    "synonyms": [
+      "inferior",
+      "peripheral",
+      "ancillary"
+    ],
+    "notes": "But it can also be a verb subordinate, something like, we need to subordinate this. I think it can be a verb, but it's typically used in the adjective or noun form. So if something is subordinate, it's not important. If you are a subordinate, it doesn't mean you're not important, but it means you're not the boss. The assistant manager is subordinate to the general manager. Some Jerry",
+    "set": "group_18",
+    "time": "12:26",
+    "source_cue": 90,
+    "confidence": 1
   },
   {
     "front": "Subservient",
@@ -3724,13 +5184,13 @@
   },
   {
     "front": "Superfluous",
-    "back": "is more than that is necessary, so unnecessary",
+    "back": "is more than that is necessary, excessuve",
     "synonyms": [
       "redundant",
       "Expendable",
       "surplus"
     ],
-    "notes": "Superfluous. which if you don't study, at least for me, you might guess the wrong meaning. It has nothing really to do with super, at least not the current meaning of it. What basically like, look at the picture here. Who needs this much dessert? This, this much dessert is superfluous, right? cutting out superfluous information made the report more, more coherent",
+    "notes": "Who needs this much dessert? This, this much dessert is superfluous, right? Cutting out superfluous information made the report more, more coherent",
     "set": "group_16",
     "time": "12:31",
     "source_cue": 93,
@@ -3738,13 +5198,13 @@
   },
   {
     "front": "Surreptitious",
-    "back": "secretive, like to do something like covertly",
+    "back": "Done secretly or stealthily",
     "synonyms": [
       "clandestine",
       "vertiv",
       "covert"
     ],
-    "notes": "as you can see in the image, she's like hiding behind this gray wall. . He took a surreptitious glance at his watch during the meaning meeting. That kind of reminds me of a Seinfeld episode. If you're a Seinfeld fan, you'll know what I'm talking about. Tantalizing, arousing desire without fulfillment. So tantalizing almost means like teasing. Like let's imagine you see really delicious food behind",
+    "notes": "He took a surreptitious glance at his watch during the meaning meeting.",
     "set": "group_14",
     "time": "11:31",
     "source_cue": 83,
@@ -3775,26 +5235,83 @@
     "source_cue": 28
   },
   {
+    "front": "Tantalizing",
+    "back": "Arousing desire without fulfillment",
+    "synonyms": [
+      "teasing",
+      "tormenting",
+      "enticing"
+    ],
+    "notes": "The smell of freshly baked cookies was tantalizing",
+    "set": "group_14",
+    "time": "03:27",
+    "source_cue": 25,
+    "confidence": 1
+  },
+  {
     "front": "Tantamount",
-    "back": "equal to if something is tantamount to something",
+    "back": "Equivalent in effect or value",
     "synonyms": [
       "commensurate"
     ],
-    "notes": "equal to if something is tantamount to something. Those two things are equal to each other, equivalent in effect or value. Some phrasal synonyms, phrasal . His silence was equal tantamount to an admission of guilt",
+    "notes": "Those two things are equal to each other, equivalent in effect or value. His silence was equal tantamount to an admission of guilt",
     "set": "group_14",
     "time": "12:32",
     "source_cue": 90,
     "confidence": 4
   },
   {
+    "front": "Tarnish",
+    "back": "Compromise, damage, or sully",
+    "synonyms": [
+      "smirch",
+      "taint",
+      "be",
+      "foul"
+    ],
+    "notes": "I don't know what's going on in this couch. It looks a little maybe inappropriate is the right word. Anyway, interesting. There you go. Whatever those stains are, they tarnish the couch. So, compromise the damage or compromise, damage or solely the mayor's reputation was tarnished by the allegations of corruption. That'll do it",
+    "set": "group_17",
+    "time": "13:03",
+    "source_cue": 94,
+    "confidence": 1
+  },
+  {
     "front": "Tempestuous",
-    "back": "just, it's a good idea",
+    "back": "Stormy",
     "synonyms": [
       "heated",
       "hysterical",
       "feverish"
     ],
-    "notes": "a storm, like a tempestuous storm. But it can also be used metaphorically in that it's very volatile. It's unrestrained. It's turbulent. . Their relationship was tempestuous with frequent arguments. But sounds like a lot of passion, right? Sometimes the, the relationships with the most fights have all that passion. Tenable. It's good. Yeah, it's defendable. It's not stupid, right? Some synonyms ar",
+    "notes": "a storm, like a tempestuous storm. But it can also be used metaphorically in that it's very volatile. It's unrestrained. It's turbulent.",
+    "set": "group_12",
+    "time": "11:04",
+    "source_cue": 75,
+    "confidence": 4
+  },
+  {
+    "front": "Temporal",
+    "back": "relating to time, worldly matters",
+    "synonyms": [
+      "transitory",
+      "temporary",
+      "secular"
+    ],
+    "notes": "As we grow older our memories of temporal events might become hazier.",
+    "set": "group_19",
+    "time": "13:39",
+    "source_cue": 99,
+    "confidence": 1
+  },
+  {
+    "front": "Tenable",
+    "back": "Likely to be successful",
+    "synonyms": [
+      "heated",
+      "hysterical",
+      "feverish"
+    ],
+    "notes": "If something is possible, looking good, it's tenable.",
     "set": "group_12",
     "time": "11:04",
     "source_cue": 75,
@@ -3810,6 +5327,33 @@
     "source_cue": 28
   },
   {
+    "front": "Tepid",
+    "back": "like it describes water that's not hot, but not cold; lukewarm",
+    "synonyms": [
+      "apathetic",
+      "Half-hearted"
+    ],
+    "notes": "So exhibiting little passion lukewarm, the audience gave a tepid response to the performance. Obviously, you don't want that if you have a performer. . It means to criticize or scold severely. She uprated him for his carelessness. Some synonyms are reprimand, rebuke, admonish for me. this is one of those words you just have to study. Yeah, I, ",
+    "set": "group_17",
+    "time": "13:31",
+    "source_cue": 97,
+    "confidence": 1
+  },
+  {
+    "front": "Thorough",
+    "back": "Careful, concerning every detail",
+    "synonyms": [
+      "rigorous",
+      "exhaustive",
+      "scrupulous"
+    ],
+    "notes": "A thorough analysis of the data was conducted",
+    "set": "group_16",
+    "time": "05:16",
+    "source_cue": 38,
+    "confidence": 1
+  },
+  {
     "front": "Timorous",
     "back": "shy or timid, kind of like hiding in the corner",
     "synonyms": [],
@@ -3819,13 +5363,13 @@
     "source_cue": 23
   },
   {
-    "front": "Topo",
-    "back": "in the GRE, kinda like a lack of energy",
+    "front": "Torpor",
+    "back": "A lack of energy or state of lethargy",
     "synonyms": [
       "inertia",
       "Don't"
     ],
-    "notes": "you're just, you just don't got it. You got no energy. You're just lounging. You're just in a state of apathy or lethargy. Maybe you're doom scrolling on your phone, right? Just stuck in your bed. . Inertia langur idleness, the long hot summer days led to a general topo among the town's residents or the state of the world leads to a general topo of Gen Z people, something like that. I don't blame ",
+    "notes": "You got no energy. You're just lounging. You're just in a state of apathy or lethargy. Maybe you're doom scrolling on your phone, right? ",
     "set": "group_14",
     "time": "12:54",
     "source_cue": 92,
@@ -3851,11 +5395,11 @@
   },
   {
     "front": "Transgression",
-    "back": "realism",
+    "back": "a mistake, typically a minor mistake",
     "synonyms": [
       "peccadillo"
     ],
-    "notes": "refers to a mistake or a violation. Like you, you did something you should not have done and the referee comes out and gives you a red card. . He was sentenced to community service. Not too bad. At least that's not jail, right? Or Bain, if you can see from the picture of this is a very cool dude. It's a very sophisticated dude. It's like the Dos Equis guy. You ever seen those beer commercials? Som",
+    "notes": "You did something you should not have done and the referee comes out and gives you a red card as you committed a minor transgression.",
     "set": "group_12",
     "time": "11:44",
     "source_cue": 79,
@@ -3871,14 +5415,28 @@
     "source_cue": 27
   },
   {
-    "front": "Trent",
-    "back": "is with life's experience, you get progressively more pessimistic and you should, according to Mark Twain, you should get more pessimistic as life goes on",
+    "front": "Transitory",
+    "back": "not permanent, temporary",
+    "synonyms": [
+      "ephemeral",
+      "evanescent",
+      "fleeting"
+    ],
+    "notes": "It's temporary. Fame is often a transitory experience. Some jury . And then finally",
+    "set": "group_19",
+    "time": "14:06",
+    "source_cue": 102,
+    "confidence": 2
+  },
+  {
+    "front": "Trenchant",
+    "back": "Keen and biting; vigorously articulate",
     "synonyms": [
       "clever",
       "repartee",
       "brage"
     ],
-    "notes": "like really witty, really incisive. It gets to the point in a very clever way. Look at Mark Twain on the right. There is no sadder thing than a young pessimist except an old optimist. If you think about that, that's pretty dark. What it basically Pretty dark saying . If you take brage at something, you're annoyed, you're angry. If somebody insults you and you take brage, you don't like that. Some ",
+    "notes": "like really witty, really incisive. It gets to the point in a very clever way.",
     "set": "group_14",
     "time": "13:30",
     "source_cue": 96,
@@ -3917,6 +5475,20 @@
     "source_cue": 27
   },
   {
+    "front": "Umbrage",
+    "back": "A feeling of anger or annoyance",
+    "synonyms": [
+      "Indignation",
+      "Vexation",
+      "Chagrin"
+    ],
+    "notes": "She took umbrage at his rude comment",
+    "set": "group_14",
+    "time": "03:27",
+    "source_cue": 25,
+    "confidence": 1
+  },
+  {
     "front": "Undermine",
     "back": "to weaken or subvert something",
     "synonyms": [],
@@ -3947,6 +5519,58 @@
     "set": "group_15",
     "time": "12:06",
     "source_cue": 84,
+    "confidence": 5
+  },
+  {
+    "front": "Unscrupulous",
+    "back": "Without moral principles",
+    "synonyms": [
+      "Amoral",
+      "Reprobate",
+      "Shameless"
+    ],
+    "notes": "The unscrupulous merchant was known to overcharge tourists.",
+    "set": "group_15",
+    "time": "02:28",
+    "source_cue": 17,
+    "confidence": 4
+  },
+  {
+    "front": "Unseemly",
+    "back": "not proper or in good taste",
+    "synonyms": [
+      "indecorous",
+      "unbecoming",
+      "coarse"
+    ],
+    "notes": "which really And this comes from an old word, I believe the word sly kind of referred to a noble man or woman who behaved properly. And so unseemly would be the opposite of that. Not proper. He made an unseemly joke during the formal event. Some Jerry synonyms are in decorous, unbecoming, and coarse, yet becoming was very similar to the word sly. Like, oh, that's a very becoming individual. They f",
+    "set": "group_18",
+    "time": "12:51",
+    "source_cue": 93,
+    "confidence": 1
+  },
+  {
+    "front": "Upbraid",
+    "back": "Criticize or scold severely",
+    "synonyms": [
+      "Reprimand",
+      "Rebuke",
+      "Admonish"
+    ],
+    "notes": "She upbraided him for his carelessness",
+    "set": "group_17",
+    "time": "14:17",
+    "source_cue": 102,
+    "confidence": 4
+  },
+  {
+    "front": "Urbane",
+    "back": "Very sophisticated",
+    "synonyms": [],
+    "notes": "",
+    "set": "group_12",
+    "time": "13:03",
+    "source_cue": 87,
     "confidence": 5
   },
   {
@@ -4005,13 +5629,13 @@
   },
   {
     "front": "Veracity",
-    "back": "the truth, informity to truth or accuracy",
+    "back": "Conformity to truth or accuracy",
     "synonyms": [
       "exactness",
       "authenticity",
       "fidelity"
     ],
-    "notes": "the truth, informity to truth or accuracy. The facts, the journalists question the veracity of the politician's claims. You might also see it in the adjective form of voracious",
+    "notes": "The journalist questioned the veracity of the article.",
     "set": "group_15",
     "time": "12:56",
     "source_cue": 90,
@@ -4027,20 +5651,75 @@
     "source_cue": 31
   },
   {
-    "front": "Versatile",
-    "back": "you can do a lot of things",
+    "front": "Verisimiltude",
+    "back": "Realism",
     "synonyms": [],
-    "notes": "Versatile You're like a, a wonder man or woman. You're, you're amazing, right? Some synonyms are adaptable, multifaceted protein. He's a versatile actor who has played roles in both comedies and dramas. Think of, what's his name? the guy who played Commissioner Gordon? And Batman begins, why is his name Gary Oldman? There we go. Gary Oldman. He's a versatile actor, right? He could do a million thi",
+    "notes": "That painting exhibits verisimiltude, meaning it looks like a photograph.",
+    "set": "group_12",
+    "time": "13:03",
+    "source_cue": 87,
+    "confidence": 5
+  },
+  {
+    "front": "Veritable",
+    "back": "(used to emphasize) true, genuine",
+    "synonyms": [
+      "legitimate",
+      "undeniable",
+      "indisputable"
+    ],
+    "notes": "VER prefix. So this is, this has a couple of meetingsif you say somebody is a veritable gambler, that means like they're really a gambler. Like, like they, they love gambling, but it can also mean true or genuine. The forest was a veritable paradise for nature lovers.",
+    "set": "group_18",
+    "time": "13:28",
+    "source_cue": 97,
+    "confidence": 2
+  },
+  {
+    "front": "Versatile",
+    "back": "Capable of doing a lot of things",
+    "synonyms": [],
+    "notes": "Versatile You're like a, a wonder man or woman. You're, you're amazing, right? ",
     "set": "group_14",
     "time": "14:30",
     "source_cue": 103,
     "confidence": 1
   },
   {
+    "front": "Vexation",
+    "back": "The state of being irritated, incensed",
+    "synonyms": [
+      "wrath",
+      "exasperation",
+      "chagrin"
+    ],
+    "notes": "you are vexed, you're very annoyed. So vation is the state of being irritated or angered. The delays caused much vation among the passengers. . Hope you guys enjoyed this",
+    "set": "group_17",
+    "time": "14:17",
+    "source_cue": 102,
+    "confidence": 2
+  },
+  {
+    "front": "Viable",
+    "back": "capable of succeeding, feasible",
+    "synonyms": [
+      "attainable",
+      "realizable",
+      "practical"
+    ],
+    "notes": "With limited funds, only a few options are viable.",
+    "set": "group_19",
+    "time": "14:12",
+    "source_cue": 103,
+    "confidence": 1
+  },
+  {
     "front": "Virulent",
     "back": "extremely hostile or malicious",
-    "synonyms": [],
-    "notes": "I always have a prob problem saying this. Virulent, ve vere. Yeah, it's like, it's like a, it's like a word puzzle for me. Ent, Vitriolic, malevolent, spiteful. The article had a virulent tone. Let's actually look up how to spell that. Actually, gimme one second. I think I said spell. I meant pronounce. I don't know if you're gonna be able to hear this, but let's see. Virulent. Virulent. Okay, vir",
+    "synonyms": [
+      "Malevolent",
+      "Spiteful"
+    ],
+    "notes": "The article had a virulent tone, attacking everyone with a different opinion.",
     "set": "group_15",
     "time": "13:20",
     "source_cue": 92,
@@ -4062,12 +5741,12 @@
   },
   {
     "front": "Vitiate",
-    "back": "to impair or corrupt the quality of something to make it worse",
+    "back": "to spoil, impair, or to corrup the quality of something to make it worse",
     "synonyms": [
       "taint",
       "contaminate"
     ],
-    "notes": "to impair or corrupt the quality of something to make it worse. As you can see from the picture, all the smog in the air, . Solely excessive use of cliches will vitiate the effectiveness of a speech. So don't use too many cliches",
+    "notes": "",
     "set": "group_12",
     "time": "13:18",
     "source_cue": 89,
@@ -4090,14 +5769,12 @@
   },
   {
     "front": "Volatile",
-    "back": "or as some people say, volatile, likely to change unpredictably",
+    "back": "Likely to change unpredictably",
     "synonyms": [
       "explosive",
-      "fraught",
-      "and",
       "turbulent"
     ],
-    "notes": "or as some people say, volatile, likely to change unpredictably. You can look at this poor guy trying to walk on the red arrow. The situation at the border remained volatile with tensions rising daily. That seems kind of topical. Actually. I don't know who wrote that sentence. Maybe we wrote it a long time ago. you might see it in the noun form of volatility. . So that is group number 15. I hope y",
+    "notes": "You can look at this poor guy trying to walk on the red arrow. The situation at the border remained volatile with tensions rising daily.",
     "set": "group_15",
     "time": "14:00",
     "source_cue": 96,
@@ -4111,6 +5788,20 @@
     "set": "group_1",
     "time": "03:59",
     "source_cue": 29
+  },
+  {
+    "front": "Wayward",
+    "back": "Obstinate, contrary, and unpredictable",
+    "synonyms": [
+      "Bullheaded",
+      "Dogged",
+      "Incalcitrant"
+    ],
+    "notes": "the wayward child often disobeyed and wandered off.",
+    "set": "group_14",
+    "time": "03:27",
+    "source_cue": 25,
+    "confidence": 1
   },
   {
     "front": "Weary",
