@@ -1,12 +1,5 @@
-// ORDER OF OPERATIONS
-// 1. Navigate to desired vocab page: (i.e. https://prepswift.gregmat.com/content/group-4a-vocab-in-detail)
-// 2. Open transcript tab
-// 3. Paste into DEVTOOLS CONSOLE (F12), may have to type allow pasting
-// 4. Save transcript.json (overwrite is fine) to the folder with code in it
-// 5. run 'python build_flashcards.py transcript.json flashcards.json' in VSCODE console
-
-// 6. When setup, run 'python -m http.server 8000' in VSCODE console to run local server
-// 7. In either chrome or edge, visit http://localhost:8000/study.html to use application.
+// Saves a PrepSwift lesson transcript as transcript.json.
+// Full steps: see README.md, Step 1.
 
 // PASTE INTO CONSOLE with the Transcript tab open. (F12)
 (async function extractTranscript() {

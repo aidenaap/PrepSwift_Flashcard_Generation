@@ -2,10 +2,11 @@
 build_flashcards.py  (v2 — anti-skip parser)
 
 Usage:
-    python build_flashcards.py transcript.json group-11 [--expect 30] [--report]
+    python build_flashcards2.py transcript.json group_11 [--expect 30] [--report]
 """
 import difflib, json, os, re, sys, urllib.request
 from collections import Counter
+from build_flashcards import load_cues
 
 CORRECTIONS_FILE = "corrections.json"
 WORDLIST_FILE = "words.txt"
@@ -302,13 +303,14 @@ def update_master(cards):
 
 def main():
     if len(sys.argv) < 3:
-        sys.exit("Usage: python build_flashcards.py <transcript.json> <set-name> [--expect N] [--report]")
+        sys.exit("Usage: python build_flashcards2.py <transcript.json or .txt> <set-name> [--expect N] [--report]")
     src, set_name = sys.argv[1], sys.argv[2]
+    if set_name.lower() == "master":
+        sys.exit('"master" is reserved. Pick another set name (e.g. group_5).')
     expect = int(sys.argv[sys.argv.index("--expect") + 1]) if "--expect" in sys.argv else None
     report = "--report" in sys.argv
     os.makedirs("sets", exist_ok=True)
-    with open(src, encoding="utf-8") as f:
-        cues = json.load(f)
+    cues = load_cues(src)
     if expect is None:
         m = COUNT_HINT.search(" ".join(c["text"] for c in cues[:4]))
         expect = int(m.group(1)) if m else 30

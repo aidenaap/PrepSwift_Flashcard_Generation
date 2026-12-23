@@ -1,0 +1,11 @@
+# Course content: stays on your computer
+sets/
+transcripts/
+transcript*.json
+transcript*.txt
+
+# Python and system files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

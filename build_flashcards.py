@@ -34,6 +34,26 @@ SKIP = {"which", "something", "someone", "somebody", "that", "this", "one",
 
 # ---------- word cleanup ----------
 
+def load_cues(path):
+    """Read transcript.json, or a plain .txt transcript pasted from any video."""
+    with open(path, encoding="utf-8-sig") as f:
+        raw = f.read()
+    if path.lower().endswith(".json"):
+        return json.loads(raw)
+    cues, time = [], None
+    for line in raw.splitlines():
+        m = re.match(r"\s*((?:\d+:)?\d{1,2}:\d{2})\b\s*(.*)", line)      # "1:05" or "1:05 some text"
+        if m:
+            time, line = m.groups()
+        if re.fullmatch(r"\s*(\d+ (hour|minute|second)s?[, ]*)+", line):  # spoken-style timestamp
+            continue
+        if line.strip():
+            cues.append({"index": len(cues), "time": time, "text": line.strip()})
+    if not cues:
+        sys.exit(f"{path} has no text in it.")
+    return cues
+
+
 def load_corrections():
     if os.path.exists(CORRECTIONS_FILE):
         with open(CORRECTIONS_FILE, encoding="utf-8") as f:
@@ -209,7 +229,8 @@ def check_order(cards, corrections, wordlist):
         if fix.lower() == "d":
             drop.add(i)
         elif fix:
-            corrections[keys[i]] = fix.capitalize()
+            if not wordlist or keys[i] not in wordlist:   # never remap a real word everywhere
+                corrections[keys[i]] = fix.capitalize()
             cards[i]["front"] = fix.capitalize()
     return [c for i, c in enumerate(cards) if i not in drop]
 
@@ -238,15 +259,14 @@ def update_master(cards):
 
 def main():
     if len(sys.argv) < 3:
-        sys.exit("Usage: python build_flashcards.py <transcript.json> <set-name>")
+        sys.exit("Usage: python build_flashcards.py <transcript.json or .txt> <set-name>")
     src, set_name = sys.argv[1], sys.argv[2]
     if set_name.lower() == "master":
         sys.exit('"master" is reserved — pick another set name (e.g. group-4b).')
 
     os.makedirs("sets", exist_ok=True)   # master.json now lives here too
 
-    with open(src, encoding="utf-8") as f:
-        cues = json.load(f)
+    cues = load_cues(src)
 
     corrections = load_corrections()
     wordlist = load_wordlist()

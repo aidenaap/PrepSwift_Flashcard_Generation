@@ -118,6 +118,7 @@
     <p>Open your <strong>sets/</strong> folder to study <em>and</em> save edits.</p>
     <button id="btn-folder">Open sets folder…</button>
     <p class="fineprint">Or load a single file (edits must be downloaded manually).</p>
+    <button id="btn-file">Load a single file…</button>
   </div>
 
   <select id="set-picker"></select>
@@ -268,6 +269,7 @@ on("btn-folder",  "click",  pickFolder);
 on("set-picker",  "change", (e) => loadFromFolder(e.target.value));
 on("file",        "change", (e) => { loadSet(e.target.files[0]); e.target.value = ""; });
 on("btn-swap",    "click",  () => $("file").click());
+on("btn-file",    "click",  () => $("file").click());
 on("card",        "click",  flip);
 on("btn-right",   "click",  () => grade(true));
 on("btn-wrong",   "click",  () => grade(false));
