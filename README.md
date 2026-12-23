@@ -127,11 +127,13 @@ For any video, you can also add missing words yourself in Step 4.
 | Key | What it does |
 |---|---|
 | Space | Flip the card |
-| 1 | Missed it (the card comes back later) |
-| 2 | Got it |
+| 1 | Missed it (its progress starts over) |
+| 2 | Got it (two in a row retires the card) |
 | B | Look at the previous card |
 | E | Edit the card |
 | D | Delete the card |
+
+Each card comes back until you get it right twice in a row. The session ends when every card is retired.
 
 When you are done, close the browser tab and the command window. To study again, repeat this step.
 
@@ -167,7 +169,6 @@ When you are done, close the browser tab and the command window. To study again,
 | `Address already in use` | Another window is already running it. Close that one and try again. |
 | I use Firefox or Safari | Click **Load a single file…** instead. After editing, press **E**, then **Download set**, to keep your changes. |
 | I kept a misspelling by accident | Open `corrections.json`, fix the word on the right-hand side, save and run Step 2 again. |
-| The "retired" number stays at 0 | This is a known issue. It doesn't affect studying or your scores. |
 
 ## What each file does
 
@@ -185,3 +186,7 @@ When you are done, close the browser tab and the command window. To study again,
 ## About the content
 
 This is an independent project and is not affiliated with GregMat or PrepSwift. Lesson content belongs to its owners, so transcripts and card sets are not included here. Please keep the ones you make for your own study.
+
+## License
+
+The code is available under the [MIT License](LICENSE). It does not cover lesson content or `words.txt`, which comes from [dwyl/english-words](https://github.com/dwyl/english-words).

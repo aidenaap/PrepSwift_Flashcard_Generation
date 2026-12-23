@@ -295,8 +295,8 @@ function startSession() {
 function next() {
   updateStats();
   if (!queue.length) {
-    const missed = cards.filter((c) => c.box === 0);
-    if (missed.length) queue = shuffle(missed);
+    const pending = cards.filter((c) => c.box < 2);   // repeat until correct twice in a row
+    if (pending.length) queue = shuffle(pending);
     else return endSession();
   }
   reviewing = false;
