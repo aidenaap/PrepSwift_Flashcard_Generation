@@ -5,8 +5,8 @@ Turn a vocabulary video into flashcards you can study, edit and track on your ow
 **No coding needed.** You copy and paste a few commands. Your cards stay on your computer.
 
 ```
-video transcript  →  flashcards  →  study in your browser  →  edits save to your files
-    (Step 1)          (Step 2)            (Step 3)                   (Step 4)
+video transcript  →  flashcards  →  study in your browser  →  edits saves
+    (Step 1)          (Step 2)            (Step 3)              (Step 4)
 ```
 
 | Your video | How you get the transcript | Results |
